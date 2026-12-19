@@ -13,8 +13,8 @@ export function OpenActions({ clusterId }: { clusterId?: string }) {
   const list = state.actions.filter((a) => !clusterId || a.clusterId === clusterId);
   const open = list.filter((a) => a.status === "open").length;
   return (
-    <section aria-labelledby="open-actions" className="rounded-xl border bg-card p-4">
-      <h2 id="open-actions" className="text-lg font-semibold">Open actions ({hydrated ? open : 0})</h2>
+    <section aria-labelledby="open-actions" className="rounded-[22px] bg-card p-5">
+      <h2 id="open-actions" className="text-[17px] font-medium tracking-tight">Open actions ({hydrated ? open : 0})</h2>
       {!hydrated ? null : list.length === 0 ? (
         <p className="mt-2 text-sm text-muted-foreground">No actions yet. Use an action button above to assign an owner or create a task.</p>
       ) : (

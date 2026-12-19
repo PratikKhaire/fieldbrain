@@ -10,7 +10,7 @@ export function KpiCard({ label, value, delta, deltaLabel = "vs previous period"
   const body = (
     <>
       <span className="text-sm text-muted-foreground">{label}</span>
-      <span className="text-[32px] leading-tight font-semibold tabular-nums">{display ?? formatNumber(value)}</span>
+      <span className="text-[32px] leading-tight font-medium tracking-tight tabular-nums">{display ?? formatNumber(value)}</span>
       {delta === null || delta === undefined ? (
         <span className="text-xs text-muted-foreground">Full year shown</span>
       ) : (
@@ -21,8 +21,8 @@ export function KpiCard({ label, value, delta, deltaLabel = "vs previous period"
     </>
   );
   const cls = cn(
-    "flex flex-col gap-1 rounded-xl border bg-card p-4 text-left transition-colors hover:border-brand/50 focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-    active && "border-brand ring-1 ring-brand",
+    "flex flex-col gap-1 rounded-[22px] bg-card p-5 text-left transition-shadow hover:shadow-[0_0_0_1px_var(--border)] focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+    active && "ring-2 ring-highlight",
   );
   if (href) return <Link href={href} className={cls}>{body}</Link>;
   if (onClick) return <button type="button" onClick={onClick} aria-pressed={active} className={cls}>{body}</button>;

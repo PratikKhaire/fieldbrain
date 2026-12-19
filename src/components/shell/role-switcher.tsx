@@ -27,7 +27,7 @@ export function RoleSwitcher({ className }: { className?: string }) {
   const active = pathname.startsWith("/jobs") ? "technician" : parseRole(params.get("role"));
   const switchRole = useSwitchRole();
   return (
-    <div role="radiogroup" aria-label="Role" className={cn("inline-flex items-center rounded-lg border bg-muted/50 p-0.5", className)}
+    <div role="radiogroup" aria-label="Role" className={cn("inline-flex items-center rounded-full bg-surface p-1", className)}
       onKeyDown={(e) => {
         if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
         e.preventDefault();
@@ -39,8 +39,8 @@ export function RoleSwitcher({ className }: { className?: string }) {
       {ROLES.map((r) => (
         <button key={r.id} id={`role-${r.id}`} type="button" role="radio" aria-checked={active === r.id} tabIndex={active === r.id ? 0 : -1}
           onClick={() => switchRole(r.id)}
-          className={cn("h-7 rounded-md px-2.5 text-xs font-medium whitespace-nowrap transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-            active === r.id ? "bg-card text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground")}>
+          className={cn("h-8 rounded-full px-3 text-xs font-medium whitespace-nowrap transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+            active === r.id ? "bg-foreground text-background" : "text-muted-foreground hover:text-foreground")}>
           {r.label}
         </button>
       ))}
