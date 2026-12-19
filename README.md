@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FieldBrain: concept prototype
 
-## Getting Started
+**Every service visit should make the next one smarter, and FieldBrain is where that happens.**
 
-First, run the development server:
+A clickable, 5-screen prototype of Industrility's service flow and a redesigned FieldBrain, built with sample data for the fictional OEM *Nordair Compression*. Concept prototype by Pratik Khaire. Not affiliated with Industrility.
+
+| # | Route | Screen |
+| --- | --- | --- |
+| 0 | `/flow` | End-to-end flow map: 6 steps and the 5 places knowledge gets lost |
+| 1 | `/fieldbrain?role=leader` | FieldBrain home, with a different first view for Leader, Engineering, Sales and Technician |
+| 2 | `/fieldbrain/clusters/valve-seat-wear` | Problem cluster detail: phrasings, trend, customers, parts, evidence, actions |
+| 3 | `/fieldbrain/ask?q=high+vibration+and+bearing+wear` | Plain-English search with exact source sentences |
+| 4 | `/jobs/job-1` | Technician job card with the FieldBrain pre-visit brief (mobile-first) |
+
+## The 5 gaps it closes
+
+1. **Schedule → Prepare:** the supervisor's note never reaches TwinAgent. *Fix:* an automatic pre-visit brief with similar past issues.
+2. **Prepare → Inspect:** the handoff is email-only, with no acknowledgement. *Fix:* a push notification and accept/decline status.
+3. **Inspect → Report:** a voice note saying "replace coupling" stays plain text. *Fix:* a confirm card with finding · part · urgency.
+4. **Report → Sell:** opportunities have no owner, and the technician gets no credit. *Fix:* an owner, a pipeline status and "your finding became an order".
+5. **Learn → Schedule:** FieldBrain insights stop at a dashboard. *Fix:* feed insights into the next job's brief.
+
+## Run it
+
+Requires Node 20+ (tested on Node 24).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Dev server |
+| `npm run build && npm start` | Production build and serve |
+| `npm test` | Unit tests (vitest): data integrity, selectors, search |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | TypeScript, no emit |
+| `npm run gen` | Regenerate `src/data/*.json` from the seeded generator (deterministic) |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+No environment variables are needed: there is no backend, auth or external API. `.env.example` is intentionally empty.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How it works
 
-## Learn More
+- **Data:** `scripts/generate-data.ts` (faker seed 42) writes 8 customers, 36 assets, 6 technicians, 12 parts, 220 reports, 211 findings, 6 clusters and 3 jobs to `src/data`. Every finding sentence appears word for word in its report's notes.
+- **Selectors:** `src/lib/data.ts` computes every derived number (KPIs, risk scores, trends, part values, the job brief), so all screens agree.
+- **Search:** `src/lib/search.ts` is a Fuse.js index plus a small synonym map (vibration → play, noise…; leak → weep, drip…). No LLM.
+- **State:** the URL holds role, filters, query and sort. Actions, saved searches, accepted jobs and ticked parts persist in localStorage.
+- **Stack:** Next.js 15 App Router (fully static), TypeScript, Tailwind v4, shadcn/ui (Base UI), Recharts, Fuse.js, next-themes, framer-motion, date-fns.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See `docs/ARCHITECTURE.md` and `docs/PROGRESS.md` for details and decisions, and `docs/DEPLOY.md` to deploy.
