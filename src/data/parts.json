@@ -1,0 +1,86 @@
+[
+  {
+    "id": "part-valve-seat-kit",
+    "sku": "NA-VSK-350",
+    "name": "Valve seat kit",
+    "unitPriceEur": 420,
+    "family": "compressor"
+  },
+  {
+    "id": "part-valve-plate",
+    "sku": "NA-VPL-350",
+    "name": "Valve plate",
+    "unitPriceEur": 680,
+    "family": "compressor"
+  },
+  {
+    "id": "part-main-bearing",
+    "sku": "NA-MBR-200",
+    "name": "Main bearing",
+    "unitPriceEur": 1250,
+    "family": "compressor"
+  },
+  {
+    "id": "part-crank-bearing",
+    "sku": "NA-CBR-200",
+    "name": "Crank bearing",
+    "unitPriceEur": 890,
+    "family": "compressor"
+  },
+  {
+    "id": "part-drive-coupling",
+    "sku": "NA-DCP-500",
+    "name": "Drive coupling",
+    "unitPriceEur": 1800,
+    "family": "compressor"
+  },
+  {
+    "id": "part-coupling-insert",
+    "sku": "NA-CIN-500",
+    "name": "Coupling insert",
+    "unitPriceEur": 95,
+    "family": "compressor"
+  },
+  {
+    "id": "part-shaft-seal",
+    "sku": "NP-SSL-080",
+    "name": "Shaft seal",
+    "unitPriceEur": 310,
+    "family": "pump"
+  },
+  {
+    "id": "part-gasket-set",
+    "sku": "NA-GSK-350",
+    "name": "Gasket set",
+    "unitPriceEur": 65,
+    "family": "compressor"
+  },
+  {
+    "id": "part-oil-filter",
+    "sku": "NP-OFL-040",
+    "name": "Oil filter",
+    "unitPriceEur": 40,
+    "family": "pump"
+  },
+  {
+    "id": "part-air-filter",
+    "sku": "NA-AFL-350",
+    "name": "Air filter",
+    "unitPriceEur": 55,
+    "family": "compressor"
+  },
+  {
+    "id": "part-cooling-fan",
+    "sku": "NA-CFN-500",
+    "name": "Cooling fan",
+    "unitPriceEur": 760,
+    "family": "compressor"
+  },
+  {
+    "id": "part-pressure-switch",
+    "sku": "NA-PSW-200",
+    "name": "Pressure switch",
+    "unitPriceEur": 180,
+    "family": "compressor"
+  }
+]

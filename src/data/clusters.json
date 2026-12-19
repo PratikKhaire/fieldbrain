@@ -1,0 +1,699 @@
+[
+  {
+    "id": "valve-seat-wear",
+    "name": "Valve seat wear",
+    "family": "compressor",
+    "component": "Valves",
+    "phrasings": [
+      {
+        "text": "valve seat worn",
+        "count": 13
+      },
+      {
+        "text": "seat erosion on discharge valve",
+        "count": 12
+      },
+      {
+        "text": "valve not sealing, seat damaged",
+        "count": 11
+      },
+      {
+        "text": "pitting on valve seat",
+        "count": 10
+      }
+    ],
+    "confidence": "high",
+    "findingIds": [
+      "fnd-0004",
+      "fnd-0005",
+      "fnd-0012",
+      "fnd-0022",
+      "fnd-0024",
+      "fnd-0029",
+      "fnd-0031",
+      "fnd-0032",
+      "fnd-0044",
+      "fnd-0050",
+      "fnd-0056",
+      "fnd-0058",
+      "fnd-0064",
+      "fnd-0067",
+      "fnd-0072",
+      "fnd-0074",
+      "fnd-0085",
+      "fnd-0087",
+      "fnd-0089",
+      "fnd-0098",
+      "fnd-0100",
+      "fnd-0108",
+      "fnd-0128",
+      "fnd-0132",
+      "fnd-0133",
+      "fnd-0134",
+      "fnd-0136",
+      "fnd-0139",
+      "fnd-0140",
+      "fnd-0148",
+      "fnd-0150",
+      "fnd-0155",
+      "fnd-0156",
+      "fnd-0160",
+      "fnd-0163",
+      "fnd-0164",
+      "fnd-0169",
+      "fnd-0170",
+      "fnd-0181",
+      "fnd-0183",
+      "fnd-0189",
+      "fnd-0191",
+      "fnd-0196",
+      "fnd-0204",
+      "fnd-0205",
+      "fnd-0207"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 2
+      },
+      {
+        "month": "2026-02",
+        "count": 3
+      },
+      {
+        "month": "2026-03",
+        "count": 3
+      },
+      {
+        "month": "2026-04",
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "count": 3
+      },
+      {
+        "month": "2026-06",
+        "count": 3
+      },
+      {
+        "month": "2026-07",
+        "count": 3
+      },
+      {
+        "month": "2026-08",
+        "count": 3
+      },
+      {
+        "month": "2026-09",
+        "count": 7
+      },
+      {
+        "month": "2026-10",
+        "count": 5
+      },
+      {
+        "month": "2026-11",
+        "count": 6
+      },
+      {
+        "month": "2026-12",
+        "count": 6
+      }
+    ],
+    "likelyRootCause": "Carry-over of condensate and fine particulates into the discharge valve after dryer bypass, accelerating seat erosion on NA-350 units running above 85% load.",
+    "recommendedCheck": "Inspect discharge valve seats for pitting or erosion; measure seat wear depth and record it. Replace the valve seat kit if wear exceeds 0.25 mm.",
+    "partIds": [
+      "part-valve-seat-kit",
+      "part-valve-plate",
+      "part-gasket-set"
+    ],
+    "trendPct": 31
+  },
+  {
+    "id": "bearing-wear",
+    "name": "Bearing wear",
+    "family": "compressor",
+    "component": "Crankcase",
+    "phrasings": [
+      {
+        "text": "main bearing noise",
+        "count": 14
+      },
+      {
+        "text": "high vibration at bearing",
+        "count": 13
+      },
+      {
+        "text": "bearing play observed",
+        "count": 8
+      },
+      {
+        "text": "bearing running hot",
+        "count": 3
+      }
+    ],
+    "confidence": "high",
+    "findingIds": [
+      "fnd-0008",
+      "fnd-0011",
+      "fnd-0015",
+      "fnd-0020",
+      "fnd-0025",
+      "fnd-0028",
+      "fnd-0035",
+      "fnd-0046",
+      "fnd-0048",
+      "fnd-0057",
+      "fnd-0060",
+      "fnd-0065",
+      "fnd-0068",
+      "fnd-0075",
+      "fnd-0083",
+      "fnd-0084",
+      "fnd-0090",
+      "fnd-0096",
+      "fnd-0103",
+      "fnd-0106",
+      "fnd-0117",
+      "fnd-0120",
+      "fnd-0123",
+      "fnd-0127",
+      "fnd-0141",
+      "fnd-0144",
+      "fnd-0146",
+      "fnd-0147",
+      "fnd-0157",
+      "fnd-0167",
+      "fnd-0175",
+      "fnd-0176",
+      "fnd-0178",
+      "fnd-0184",
+      "fnd-0194",
+      "fnd-0197",
+      "fnd-0203",
+      "fnd-0206"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 2
+      },
+      {
+        "month": "2026-02",
+        "count": 3
+      },
+      {
+        "month": "2026-03",
+        "count": 2
+      },
+      {
+        "month": "2026-04",
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "count": 3
+      },
+      {
+        "month": "2026-06",
+        "count": 2
+      },
+      {
+        "month": "2026-07",
+        "count": 4
+      },
+      {
+        "month": "2026-08",
+        "count": 3
+      },
+      {
+        "month": "2026-09",
+        "count": 4
+      },
+      {
+        "month": "2026-10",
+        "count": 4
+      },
+      {
+        "month": "2026-11",
+        "count": 5
+      },
+      {
+        "month": "2026-12",
+        "count": 4
+      }
+    ],
+    "likelyRootCause": "Lubricant degradation from extended oil-change intervals combined with soft-foot on the motor base, raising bearing load on NA-350 crankcases.",
+    "recommendedCheck": "Record vibration velocity at the main bearing (DE and NDE); if above 4.5 mm/s check oil condition and soft-foot before replacing the bearing.",
+    "partIds": [
+      "part-main-bearing",
+      "part-crank-bearing",
+      "part-gasket-set"
+    ],
+    "trendPct": 18
+  },
+  {
+    "id": "coupling-wear",
+    "name": "Coupling wear",
+    "family": "compressor",
+    "component": "Drive",
+    "phrasings": [
+      {
+        "text": "coupling shows visible wear",
+        "count": 9
+      },
+      {
+        "text": "insert cracked",
+        "count": 7
+      },
+      {
+        "text": "misalignment at coupling",
+        "count": 7
+      },
+      {
+        "text": "drive coupling worn",
+        "count": 6
+      }
+    ],
+    "confidence": "high",
+    "findingIds": [
+      "fnd-0009",
+      "fnd-0014",
+      "fnd-0038",
+      "fnd-0049",
+      "fnd-0059",
+      "fnd-0073",
+      "fnd-0086",
+      "fnd-0088",
+      "fnd-0091",
+      "fnd-0104",
+      "fnd-0110",
+      "fnd-0112",
+      "fnd-0115",
+      "fnd-0121",
+      "fnd-0126",
+      "fnd-0129",
+      "fnd-0131",
+      "fnd-0145",
+      "fnd-0151",
+      "fnd-0154",
+      "fnd-0162",
+      "fnd-0172",
+      "fnd-0174",
+      "fnd-0180",
+      "fnd-0182",
+      "fnd-0188",
+      "fnd-0190",
+      "fnd-0193",
+      "fnd-0208"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 1
+      },
+      {
+        "month": "2026-02",
+        "count": 1
+      },
+      {
+        "month": "2026-03",
+        "count": 1
+      },
+      {
+        "month": "2026-04",
+        "count": 1
+      },
+      {
+        "month": "2026-05",
+        "count": 1
+      },
+      {
+        "month": "2026-06",
+        "count": 1
+      },
+      {
+        "month": "2026-07",
+        "count": 3
+      },
+      {
+        "month": "2026-08",
+        "count": 4
+      },
+      {
+        "month": "2026-09",
+        "count": 4
+      },
+      {
+        "month": "2026-10",
+        "count": 4
+      },
+      {
+        "month": "2026-11",
+        "count": 4
+      },
+      {
+        "month": "2026-12",
+        "count": 4
+      }
+    ],
+    "likelyRootCause": "Angular misalignment after motor replacement or base settling; elastomer inserts age faster in hot compressor rooms.",
+    "recommendedCheck": "Check coupling alignment with a laser tool and inspect the elastomer insert for cracks; replace the insert if any crack is visible.",
+    "partIds": [
+      "part-coupling-insert",
+      "part-drive-coupling"
+    ],
+    "trendPct": 9
+  },
+  {
+    "id": "shaft-seal-leak",
+    "name": "Shaft seal leak",
+    "family": "pump",
+    "component": "Seal",
+    "phrasings": [
+      {
+        "text": "oil weep at shaft",
+        "count": 10
+      },
+      {
+        "text": "seal leaking",
+        "count": 7
+      },
+      {
+        "text": "drip at seal housing",
+        "count": 4
+      },
+      {
+        "text": "mechanical seal failure",
+        "count": 3
+      }
+    ],
+    "confidence": "high",
+    "findingIds": [
+      "fnd-0002",
+      "fnd-0018",
+      "fnd-0027",
+      "fnd-0036",
+      "fnd-0041",
+      "fnd-0062",
+      "fnd-0069",
+      "fnd-0082",
+      "fnd-0092",
+      "fnd-0093",
+      "fnd-0111",
+      "fnd-0114",
+      "fnd-0119",
+      "fnd-0130",
+      "fnd-0135",
+      "fnd-0138",
+      "fnd-0152",
+      "fnd-0159",
+      "fnd-0161",
+      "fnd-0166",
+      "fnd-0186",
+      "fnd-0187",
+      "fnd-0195",
+      "fnd-0202"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 1
+      },
+      {
+        "month": "2026-02",
+        "count": 1
+      },
+      {
+        "month": "2026-03",
+        "count": 2
+      },
+      {
+        "month": "2026-04",
+        "count": 1
+      },
+      {
+        "month": "2026-05",
+        "count": 1
+      },
+      {
+        "month": "2026-06",
+        "count": 1
+      },
+      {
+        "month": "2026-07",
+        "count": 3
+      },
+      {
+        "month": "2026-08",
+        "count": 3
+      },
+      {
+        "month": "2026-09",
+        "count": 3
+      },
+      {
+        "month": "2026-10",
+        "count": 3
+      },
+      {
+        "month": "2026-11",
+        "count": 3
+      },
+      {
+        "month": "2026-12",
+        "count": 2
+      }
+    ],
+    "likelyRootCause": "Dry running during start-up on pumps without flooded suction, damaging mechanical seal faces.",
+    "recommendedCheck": "Check the seal housing for drips during start-up and confirm the suction line is flooded before the pump runs.",
+    "partIds": [
+      "part-shaft-seal",
+      "part-gasket-set"
+    ],
+    "trendPct": -11
+  },
+  {
+    "id": "overheating",
+    "name": "Overheating",
+    "family": "compressor",
+    "component": "Cooling",
+    "phrasings": [
+      {
+        "text": "discharge temp high",
+        "count": 7
+      },
+      {
+        "text": "thermal trip",
+        "count": 6
+      },
+      {
+        "text": "runs hot under load",
+        "count": 6
+      },
+      {
+        "text": "fan not keeping up",
+        "count": 2
+      }
+    ],
+    "confidence": "medium",
+    "findingIds": [
+      "fnd-0010",
+      "fnd-0016",
+      "fnd-0034",
+      "fnd-0043",
+      "fnd-0045",
+      "fnd-0054",
+      "fnd-0063",
+      "fnd-0071",
+      "fnd-0078",
+      "fnd-0097",
+      "fnd-0099",
+      "fnd-0116",
+      "fnd-0122",
+      "fnd-0142",
+      "fnd-0143",
+      "fnd-0149",
+      "fnd-0168",
+      "fnd-0179",
+      "fnd-0192",
+      "fnd-0200",
+      "fnd-0201"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 1
+      },
+      {
+        "month": "2026-02",
+        "count": 1
+      },
+      {
+        "month": "2026-03",
+        "count": 1
+      },
+      {
+        "month": "2026-04",
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "count": 2
+      },
+      {
+        "month": "2026-06",
+        "count": 2
+      },
+      {
+        "month": "2026-07",
+        "count": 1
+      },
+      {
+        "month": "2026-08",
+        "count": 2
+      },
+      {
+        "month": "2026-09",
+        "count": 2
+      },
+      {
+        "month": "2026-10",
+        "count": 2
+      },
+      {
+        "month": "2026-11",
+        "count": 2
+      },
+      {
+        "month": "2026-12",
+        "count": 3
+      }
+    ],
+    "likelyRootCause": "Blocked cooler fins and undersized room ventilation; fan motors on older units cannot keep discharge temperature below the trip point.",
+    "recommendedCheck": "Measure discharge temperature at full load and clean cooler fins; check cooling fan current against nameplate.",
+    "partIds": [
+      "part-cooling-fan",
+      "part-pressure-switch",
+      "part-air-filter"
+    ],
+    "trendPct": 40
+  },
+  {
+    "id": "filter-clogging",
+    "name": "Filter clogging",
+    "family": "pump",
+    "component": "Intake",
+    "phrasings": [
+      {
+        "text": "filter blocked",
+        "count": 14
+      },
+      {
+        "text": "intake restricted",
+        "count": 8
+      },
+      {
+        "text": "dP across filter high",
+        "count": 6
+      },
+      {
+        "text": "filter overdue",
+        "count": 5
+      }
+    ],
+    "confidence": "high",
+    "findingIds": [
+      "fnd-0003",
+      "fnd-0006",
+      "fnd-0007",
+      "fnd-0013",
+      "fnd-0019",
+      "fnd-0021",
+      "fnd-0023",
+      "fnd-0037",
+      "fnd-0039",
+      "fnd-0040",
+      "fnd-0051",
+      "fnd-0052",
+      "fnd-0053",
+      "fnd-0055",
+      "fnd-0061",
+      "fnd-0066",
+      "fnd-0077",
+      "fnd-0080",
+      "fnd-0081",
+      "fnd-0094",
+      "fnd-0095",
+      "fnd-0102",
+      "fnd-0109",
+      "fnd-0113",
+      "fnd-0124",
+      "fnd-0137",
+      "fnd-0153",
+      "fnd-0158",
+      "fnd-0177",
+      "fnd-0185",
+      "fnd-0198",
+      "fnd-0210",
+      "fnd-0211"
+    ],
+    "monthlyCounts": [
+      {
+        "month": "2026-01",
+        "count": 3
+      },
+      {
+        "month": "2026-02",
+        "count": 4
+      },
+      {
+        "month": "2026-03",
+        "count": 3
+      },
+      {
+        "month": "2026-04",
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "count": 3
+      },
+      {
+        "month": "2026-06",
+        "count": 3
+      },
+      {
+        "month": "2026-07",
+        "count": 3
+      },
+      {
+        "month": "2026-08",
+        "count": 3
+      },
+      {
+        "month": "2026-09",
+        "count": 2
+      },
+      {
+        "month": "2026-10",
+        "count": 2
+      },
+      {
+        "month": "2026-11",
+        "count": 2
+      },
+      {
+        "month": "2026-12",
+        "count": 3
+      }
+    ],
+    "likelyRootCause": "Filter change intervals not adjusted for dusty plant environments.",
+    "recommendedCheck": "Read dP across the intake filter and replace the filter when it exceeds the limit or is past its interval.",
+    "partIds": [
+      "part-oil-filter"
+    ],
+    "trendPct": -12
+  }
+]

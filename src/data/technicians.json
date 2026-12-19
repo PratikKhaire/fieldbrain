@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tech-1",
+    "name": "Suresh Patil",
+    "seniority": "senior",
+    "skills": [
+      "compressors",
+      "vibration analysis",
+      "valves"
+    ]
+  },
+  {
+    "id": "tech-2",
+    "name": "Marco Bianchi",
+    "seniority": "senior",
+    "skills": [
+      "compressors",
+      "pumps",
+      "alignment"
+    ]
+  },
+  {
+    "id": "tech-3",
+    "name": "Priya Nair",
+    "seniority": "mid",
+    "skills": [
+      "pumps",
+      "seals"
+    ]
+  },
+  {
+    "id": "tech-4",
+    "name": "Jonas Berg",
+    "seniority": "mid",
+    "skills": [
+      "compressors",
+      "cooling"
+    ]
+  },
+  {
+    "id": "tech-5",
+    "name": "Aman Verma",
+    "seniority": "junior",
+    "skills": [
+      "filters",
+      "preventive maintenance"
+    ]
+  },
+  {
+    "id": "tech-6",
+    "name": "Sofie Larsen",
+    "seniority": "junior",
+    "skills": [
+      "pumps",
+      "preventive maintenance"
+    ]
+  }
+]

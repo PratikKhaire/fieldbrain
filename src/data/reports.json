@@ -1,0 +1,4113 @@
+[
+  {
+    "id": "rep-0001",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-01-04",
+    "summary": "Repair of NA-350 NA350-25-9004: 1 finding, lead issue controller.",
+    "notes": "General inspection of unit and auxiliaries. Display shows intermittent sensor fault code E14. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0001"
+    ]
+  },
+  {
+    "id": "rep-0002",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-01-09",
+    "summary": "Repair of NP-80 NP80-23-3144: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft at NDE. Recommend shaft seal replacement. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0002"
+    ]
+  },
+  {
+    "id": "rep-0003",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-01-10",
+    "summary": "Repair of NP-40 NP40-20-9082: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked on suction side. Filter replaced. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0003"
+    ]
+  },
+  {
+    "id": "rep-0004",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-01-11",
+    "summary": "Preventive of NA-200 NA200-22-8074: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged found during teardown. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0004"
+    ]
+  },
+  {
+    "id": "rep-0005",
+    "assetId": "ast-na500-22-1196",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-01-12",
+    "summary": "Preventive of NA-500 NA500-22-1196: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0006",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-01-15",
+    "summary": "Repair of NA-500 NA500-22-1410: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat on stage 1 discharge. Recommend valve seat kit replacement at next stop. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0005"
+    ]
+  },
+  {
+    "id": "rep-0007",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "sales_walkthrough",
+    "date": "2026-01-15",
+    "summary": "Sales walkthrough of NP-40 NP40-20-9082: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0008",
+    "assetId": "ast-na350-23-6335",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-01-16",
+    "summary": "Inspection of NA-350 NA350-23-6335: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0009",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-01-18",
+    "summary": "Preventive of NP-80 NP80-21-4561: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted, changed on site. Filter replaced. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0006"
+    ]
+  },
+  {
+    "id": "rep-0010",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-01-21",
+    "summary": "Inspection of NP-80 NP80-20-6452: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter overdue. Filter replaced. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0007"
+    ]
+  },
+  {
+    "id": "rep-0011",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-01-23",
+    "summary": "Inspection of NA-200 NA200-24-3046: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise. Oil sample taken for analysis. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0008"
+    ]
+  },
+  {
+    "id": "rep-0012",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-01-26",
+    "summary": "Inspection of NA-350 NA350-23-3636: 2 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Runs hot under load in afternoon shift. Coupling insert to be ordered. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      },
+      {
+        "partId": "part-cooling-fan",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0009",
+      "fnd-0010"
+    ]
+  },
+  {
+    "id": "rep-0013",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-01-27",
+    "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0011"
+    ]
+  },
+  {
+    "id": "rep-0014",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "sales_walkthrough",
+    "date": "2026-01-27",
+    "summary": "Sales walkthrough of NA-350 NA350-23-3636: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0015",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-01-27",
+    "summary": "Sales walkthrough of NA-500 NA500-22-1410: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0016",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-02-03",
+    "summary": "Repair of NA-500 NA500-23-8172: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn, approx 0.3 mm wear. Recommend valve seat kit replacement at next stop. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0012"
+    ]
+  },
+  {
+    "id": "rep-0017",
+    "assetId": "ast-np80-20-6721",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-02-08",
+    "summary": "Repair of NP-80 NP80-20-6721: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. DP across filter high, changed on site. Filter replaced. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0013"
+    ]
+  },
+  {
+    "id": "rep-0018",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-02-10",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Drive coupling worn after 9k running hours. Recommend replacing coupling within 4 weeks. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0014"
+    ]
+  },
+  {
+    "id": "rep-0019",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-02-11",
+    "summary": "Preventive of NA-500 NA500-25-8324: 2 findings, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Thermal trip. Oil sample taken for analysis. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      },
+      {
+        "partId": "part-cooling-fan",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0015",
+      "fnd-0016"
+    ]
+  },
+  {
+    "id": "rep-0020",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-02-11",
+    "summary": "Repair of NP-40 NP40-21-8180: 1 finding, lead issue gauge.",
+    "notes": "General inspection of unit and auxiliaries. Pressure gauge glass cracked, reading still ok. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0017"
+    ]
+  },
+  {
+    "id": "rep-0021",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-02-14",
+    "summary": "Preventive of NP-80 NP80-20-6452: 2 findings, lead issue seal.",
+    "notes": "Inspected pump and seal area. Seal leaking. DP across filter high. Seal kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0018",
+      "fnd-0019"
+    ]
+  },
+  {
+    "id": "rep-0022",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-02-15",
+    "summary": "Preventive of NA-350 NA350-25-5979: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Oil sample taken for analysis. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0020"
+    ]
+  },
+  {
+    "id": "rep-0023",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-02-19",
+    "summary": "Inspection of NP-80 NP80-22-5227: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked (last change 14 months ago). Filter replaced. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0021"
+    ]
+  },
+  {
+    "id": "rep-0024",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-02-20",
+    "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0022"
+    ]
+  },
+  {
+    "id": "rep-0025",
+    "assetId": "ast-np40-20-5487",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-02-21",
+    "summary": "Preventive of NP-40 NP40-20-5487: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0026",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-02-23",
+    "summary": "Repair of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted on suction side. Filter replaced. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0023"
+    ]
+  },
+  {
+    "id": "rep-0027",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-02-26",
+    "summary": "Inspection of NA-350 NA350-23-3636: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged. Recommend valve seat kit replacement at next stop. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0024"
+    ]
+  },
+  {
+    "id": "rep-0028",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-02-27",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing at DE side. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0025"
+    ]
+  },
+  {
+    "id": "rep-0029",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-03-05",
+    "summary": "Inspection of NA-350 NA350-23-3636: 1 finding, lead issue belt guard.",
+    "notes": "General inspection of unit and auxiliaries. Belt guard rattling, one screw missing. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0026"
+    ]
+  },
+  {
+    "id": "rep-0030",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-03-08",
+    "summary": "Repair of NP-80 NP80-20-6452: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft on pump 2. Recommend shaft seal replacement. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0027"
+    ]
+  },
+  {
+    "id": "rep-0031",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-03-12",
+    "summary": "Inspection of NA-350 NA350-19-6075: 2 findings, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing. Valve seat worn found during teardown. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      },
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0028",
+      "fnd-0029"
+    ]
+  },
+  {
+    "id": "rep-0032",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-03-15",
+    "summary": "Inspection of NA-350 NA350-20-0581: 2 findings, lead issue piping.",
+    "notes": "General inspection of unit and auxiliaries. Small air leak at quick coupler on outlet. Seat erosion on discharge valve on cylinder head side. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0030",
+      "fnd-0031"
+    ]
+  },
+  {
+    "id": "rep-0033",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "sales_walkthrough",
+    "date": "2026-03-17",
+    "summary": "Sales walkthrough of NA-350 NA350-19-6075: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0034",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-03-18",
+    "summary": "Inspection of NA-350 NA350-25-5979: 3 findings, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged at cyl 2. Display shows intermittent sensor fault code E14. Fan not keeping up twice this week. Valve seat kit to be quoted. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0032",
+      "fnd-0033",
+      "fnd-0034"
+    ]
+  },
+  {
+    "id": "rep-0035",
+    "assetId": "ast-np40-22-5467",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-03-19",
+    "summary": "Preventive of NP-40 NP40-22-5467: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0036",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-3",
+    "type": "sales_walkthrough",
+    "date": "2026-03-19",
+    "summary": "Sales walkthrough of NP-80 NP80-22-5227: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0037",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-03-20",
+    "summary": "Preventive of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Recommend main bearing replacement within 4 weeks. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0035"
+    ]
+  },
+  {
+    "id": "rep-0038",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-03-24",
+    "summary": "Repair of NP-40 NP40-20-9082: 2 findings, lead issue seal.",
+    "notes": "Inspected pump and seal area. Seal leaking on pump 2. Filter blocked on suction side. Seal kit to be quoted. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-shaft-seal",
+        "action": "replaced",
+        "qty": 1
+      },
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0036",
+      "fnd-0037"
+    ]
+  },
+  {
+    "id": "rep-0039",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-03-26",
+    "summary": "Inspection of NA-200 NA200-21-2849: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling, needs alignment check. Recommend replacing coupling within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0038"
+    ]
+  },
+  {
+    "id": "rep-0040",
+    "assetId": "ast-np80-25-6064",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-03-27",
+    "summary": "Preventive of NP-80 NP80-25-6064: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0039"
+    ]
+  },
+  {
+    "id": "rep-0041",
+    "assetId": "ast-na500-22-1196",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-1",
+    "type": "sales_walkthrough",
+    "date": "2026-03-28",
+    "summary": "Sales walkthrough of NA-500 NA500-22-1196: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0042",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-03-28",
+    "summary": "Inspection of NP-40 NP40-21-8180: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0040"
+    ]
+  },
+  {
+    "id": "rep-0043",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-04-01",
+    "summary": "Inspection of NP-40 NP40-24-2288: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Seal leaking, approx 3 drops/min. Seal kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0041"
+    ]
+  },
+  {
+    "id": "rep-0044",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-04-02",
+    "summary": "Preventive of NA-500 NA500-25-8324: 1 finding, lead issue drain line.",
+    "notes": "General inspection of unit and auxiliaries. Hose clamp corroded on condensate drain line. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0042"
+    ]
+  },
+  {
+    "id": "rep-0045",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-04-07",
+    "summary": "Repair of NA-350 NA350-25-5979: 2 findings, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high in afternoon shift. Seat erosion on discharge valve on cylinder head side. Recommend cooler cleaning and fan check. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-cooling-fan",
+        "action": "ordered",
+        "qty": 1
+      },
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0043",
+      "fnd-0044"
+    ]
+  },
+  {
+    "id": "rep-0046",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-04-08",
+    "summary": "Inspection of NA-350 NA350-22-0344: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0047",
+    "assetId": "ast-np40-19-3110",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-04-09",
+    "summary": "Inspection of NP-40 NP40-19-3110: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0048",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-04-09",
+    "summary": "Preventive of NP-40 NP40-24-2288: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0049",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-04-11",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Runs hot under load, cooler fins dirty. Customer to improve room ventilation. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0045"
+    ]
+  },
+  {
+    "id": "rep-0050",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-04-15",
+    "summary": "Preventive of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing running hot on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0046"
+    ]
+  },
+  {
+    "id": "rep-0051",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-04-15",
+    "summary": "Inspection of NA-350 NA350-25-9004: 1 finding, lead issue drain valve.",
+    "notes": "General inspection of unit and auxiliaries. Auto drain valve sticking open now and then. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0047"
+    ]
+  },
+  {
+    "id": "rep-0052",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-04-17",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise on crankcase. Oil sample taken for analysis. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0048"
+    ]
+  },
+  {
+    "id": "rep-0053",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-04-20",
+    "summary": "Inspection of NP-40 NP40-24-2288: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0054",
+    "assetId": "ast-np80-20-6721",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-3",
+    "type": "sales_walkthrough",
+    "date": "2026-04-20",
+    "summary": "Sales walkthrough of NP-80 NP80-20-6721: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0055",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-04-21",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear on motor side. Recommend replacing coupling within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0049"
+    ]
+  },
+  {
+    "id": "rep-0056",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-04-23",
+    "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve at cyl 2. Recommend valve seat kit replacement at next stop. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0050"
+    ]
+  },
+  {
+    "id": "rep-0057",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-04-25",
+    "summary": "Sales walkthrough of NP-80 NP80-21-4561: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0058",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-3",
+    "type": "repair",
+    "date": "2026-04-26",
+    "summary": "Repair of NP-40 NP40-21-8180: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked on suction side. Filter replaced. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0051"
+    ]
+  },
+  {
+    "id": "rep-0059",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-04-28",
+    "summary": "Repair of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter overdue, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0052"
+    ]
+  },
+  {
+    "id": "rep-0060",
+    "assetId": "ast-np80-19-3585",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-05-01",
+    "summary": "Preventive of NP-80 NP80-19-3585: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0061",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-05-02",
+    "summary": "Preventive of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked, changed on site. Advised customer to shorten filter interval. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0053"
+    ]
+  },
+  {
+    "id": "rep-0062",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-05-03",
+    "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Runs hot under load twice this week. Recommend cooler cleaning and fan check. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0054"
+    ]
+  },
+  {
+    "id": "rep-0063",
+    "assetId": "ast-np80-20-6721",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-3",
+    "type": "repair",
+    "date": "2026-05-04",
+    "summary": "Repair of NP-80 NP80-20-6721: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted on suction side. Advised customer to shorten filter interval. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "adjusted",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0055"
+    ]
+  },
+  {
+    "id": "rep-0064",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-05-05",
+    "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve at cyl 2. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0056"
+    ]
+  },
+  {
+    "id": "rep-0065",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-05-07",
+    "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing under full load. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0057"
+    ]
+  },
+  {
+    "id": "rep-0066",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-05-08",
+    "summary": "Repair of NA-350 NA350-21-3887: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Valve seat kit to be quoted. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0058"
+    ]
+  },
+  {
+    "id": "rep-0067",
+    "assetId": "ast-na500-22-1196",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-05-10",
+    "summary": "Inspection of NA-500 NA500-22-1196: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling. Coupling insert to be ordered. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0059"
+    ]
+  },
+  {
+    "id": "rep-0068",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-05-13",
+    "summary": "Inspection of NA-500 NA500-23-8172: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing, vibration 7.1 mm/s. Recommend main bearing replacement within 4 weeks. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0060"
+    ]
+  },
+  {
+    "id": "rep-0069",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-05-13",
+    "summary": "Repair of NP-80 NP80-22-5227: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. DP across filter high, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0061"
+    ]
+  },
+  {
+    "id": "rep-0070",
+    "assetId": "ast-np80-19-3585",
+    "customerId": "cus-torque",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-05-16",
+    "summary": "Inspection of NP-80 NP80-19-3585: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "ordered",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0062"
+    ]
+  },
+  {
+    "id": "rep-0071",
+    "assetId": "ast-na350-23-6335",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-05-18",
+    "summary": "Inspection of NA-350 NA350-23-6335: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Runs hot under load, cooler fins dirty. Customer to improve room ventilation. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0063"
+    ]
+  },
+  {
+    "id": "rep-0072",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-05-27",
+    "summary": "Inspection of NA-350 NA350-22-0344: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0064"
+    ]
+  },
+  {
+    "id": "rep-0073",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-05-27",
+    "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0065"
+    ]
+  },
+  {
+    "id": "rep-0074",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "sales_walkthrough",
+    "date": "2026-05-28",
+    "summary": "Sales walkthrough of NA-350 NA350-25-5979: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0075",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-06-02",
+    "summary": "Preventive of NP-40 NP40-20-9082: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter overdue. Advised customer to shorten filter interval. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0066"
+    ]
+  },
+  {
+    "id": "rep-0076",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-06-04",
+    "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on stage 1 discharge. Valve seat kit to be quoted. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0067"
+    ]
+  },
+  {
+    "id": "rep-0077",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-06-04",
+    "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0068"
+    ]
+  },
+  {
+    "id": "rep-0078",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-06-04",
+    "summary": "Inspection of NP-80 NP80-20-6452: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Seal leaking on pump 2. Recommend shaft seal replacement. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-shaft-seal",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0069"
+    ]
+  },
+  {
+    "id": "rep-0079",
+    "assetId": "ast-na500-20-0408",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-06-07",
+    "summary": "Inspection of NA-500 NA500-20-0408: 1 finding, lead issue oil level.",
+    "notes": "General inspection of unit and auxiliaries. Oil level slightly below min mark, topped up. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0070"
+    ]
+  },
+  {
+    "id": "rep-0080",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-06-07",
+    "summary": "Repair of NA-500 NA500-22-1410: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high, 108 °C measured. Recommend cooler cleaning and fan check. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0071"
+    ]
+  },
+  {
+    "id": "rep-0081",
+    "assetId": "ast-np40-19-3411",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-06-07",
+    "summary": "Preventive of NP-40 NP40-19-3411: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0082",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-06-10",
+    "summary": "Inspection of NP-80 NP80-21-4561: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0083",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-06-12",
+    "summary": "Inspection of NA-200 NA200-22-8074: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve on cylinder head side. Recommend valve seat kit replacement at next stop. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0072"
+    ]
+  },
+  {
+    "id": "rep-0084",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-06-12",
+    "summary": "Repair of NA-500 NA500-25-8324: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Drive coupling worn, abnormal vibration observed at DE. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0073"
+    ]
+  },
+  {
+    "id": "rep-0085",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "preventive",
+    "date": "2026-06-14",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0074"
+    ]
+  },
+  {
+    "id": "rep-0086",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-06-14",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing. Oil sample taken for analysis. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0075"
+    ]
+  },
+  {
+    "id": "rep-0087",
+    "assetId": "ast-np80-25-6064",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-3",
+    "type": "preventive",
+    "date": "2026-06-15",
+    "summary": "Preventive of NP-80 NP80-25-6064: 1 finding, lead issue base frame.",
+    "notes": "General inspection of unit and auxiliaries. Anchor bolt missing on base frame. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0076"
+    ]
+  },
+  {
+    "id": "rep-0088",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-06-17",
+    "summary": "Preventive of NP-80 NP80-21-4561: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted, changed on site. Filter replaced. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0077"
+    ]
+  },
+  {
+    "id": "rep-0089",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-06-19",
+    "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Customer to improve room ventilation. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-cooling-fan",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0078"
+    ]
+  },
+  {
+    "id": "rep-0090",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-06-19",
+    "summary": "Preventive of NP-40 NP40-24-2288: 2 findings, lead issue cable.",
+    "notes": "General inspection of unit and auxiliaries. Motor cable insulation worn near gland. Filter blocked (last change 14 months ago). Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0079",
+      "fnd-0080"
+    ]
+  },
+  {
+    "id": "rep-0091",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-07-01",
+    "summary": "Preventive of NP-40 NP40-21-8180: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. DP across filter high (last change 14 months ago). Oil weep at shaft after restart. Filter replaced. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      },
+      {
+        "partId": "part-shaft-seal",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0081",
+      "fnd-0082"
+    ]
+  },
+  {
+    "id": "rep-0092",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-07-02",
+    "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Oil sample taken for analysis. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0083"
+    ]
+  },
+  {
+    "id": "rep-0093",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-07-05",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0084"
+    ]
+  },
+  {
+    "id": "rep-0094",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-07-05",
+    "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat on cylinder head side. Recommend valve seat kit replacement at next stop. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0085"
+    ]
+  },
+  {
+    "id": "rep-0095",
+    "assetId": "ast-na350-23-6335",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-1",
+    "type": "commissioning",
+    "date": "2026-07-08",
+    "summary": "Commissioning of NA-350 NA350-23-6335: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0096",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-3",
+    "type": "commissioning",
+    "date": "2026-07-08",
+    "summary": "Commissioning of NP-40 NP40-20-9082: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0097",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-07-09",
+    "summary": "Preventive of NA-350 NA350-25-9004: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0098",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-07-10",
+    "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked on motor side. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0086"
+    ]
+  },
+  {
+    "id": "rep-0099",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-07-11",
+    "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve on stage 1 discharge. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0087"
+    ]
+  },
+  {
+    "id": "rep-0100",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-07-12",
+    "summary": "Sales walkthrough of NP-40 NP40-20-9082: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0101",
+    "assetId": "ast-na350-23-6335",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-07-13",
+    "summary": "Preventive of NA-350 NA350-23-6335: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0088"
+    ]
+  },
+  {
+    "id": "rep-0102",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-07-13",
+    "summary": "Preventive of NA-350 NA350-25-5979: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve at cyl 2. Recommend valve seat kit replacement at next stop. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0089"
+    ]
+  },
+  {
+    "id": "rep-0103",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-07-13",
+    "summary": "Repair of NA-500 NA500-25-8324: 2 findings, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Coupling shows visible wear after 9k running hours. Oil sample taken for analysis. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0090",
+      "fnd-0091"
+    ]
+  },
+  {
+    "id": "rep-0104",
+    "assetId": "ast-np40-19-3411",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-07-15",
+    "summary": "Inspection of NP-40 NP40-19-3411: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0092"
+    ]
+  },
+  {
+    "id": "rep-0105",
+    "assetId": "ast-np40-19-3110",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-07-17",
+    "summary": "Inspection of NP-40 NP40-19-3110: 2 findings, lead issue seal.",
+    "notes": "Inspected pump and seal area. Mechanical seal failure on pump 2. Filter blocked, changed on site. Seal kit to be quoted. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0093",
+      "fnd-0094"
+    ]
+  },
+  {
+    "id": "rep-0106",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-07-20",
+    "summary": "Preventive of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked (last change 14 months ago). Filter replaced. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0095"
+    ]
+  },
+  {
+    "id": "rep-0107",
+    "assetId": "ast-np80-25-6064",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-3",
+    "type": "commissioning",
+    "date": "2026-07-22",
+    "summary": "Commissioning of NP-80 NP80-25-6064: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0108",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-07-24",
+    "summary": "Sales walkthrough of NA-200 NA200-21-2849: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0109",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-07-26",
+    "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0096"
+    ]
+  },
+  {
+    "id": "rep-0110",
+    "assetId": "ast-na350-20-1199",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-07-28",
+    "summary": "Preventive of NA-350 NA350-20-1199: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Fan not keeping up, 108 °C measured. Customer to improve room ventilation. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0097"
+    ]
+  },
+  {
+    "id": "rep-0111",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-08-06",
+    "summary": "Inspection of NA-200 NA200-24-3046: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat. Recommend valve seat kit replacement at next stop. Customer informed.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0098"
+    ]
+  },
+  {
+    "id": "rep-0112",
+    "assetId": "ast-na500-20-0408",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-08-06",
+    "summary": "Inspection of NA-500 NA500-20-0408: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0113",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-08-07",
+    "summary": "Inspection of NA-200 NA200-22-8074: 2 findings, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Valve seat worn on cylinder head side. Customer to improve room ventilation. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0099",
+      "fnd-0100"
+    ]
+  },
+  {
+    "id": "rep-0114",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "preventive",
+    "date": "2026-08-08",
+    "summary": "Preventive of NA-350 NA350-21-3887: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0115",
+    "assetId": "ast-np80-19-3585",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-08-10",
+    "summary": "Inspection of NP-80 NP80-19-3585: 2 findings, lead issue cable.",
+    "notes": "General inspection of unit and auxiliaries. Motor cable insulation worn near gland. DP across filter high. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0101",
+      "fnd-0102"
+    ]
+  },
+  {
+    "id": "rep-0116",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-08-11",
+    "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing under full load. Oil sample taken for analysis. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0103"
+    ]
+  },
+  {
+    "id": "rep-0117",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-08-13",
+    "summary": "Inspection of NA-350 NA350-21-3887: 3 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Drive coupling worn. Loose terminal in control panel, tightened. Bearing running hot confirmed with stethoscope. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0104",
+      "fnd-0105",
+      "fnd-0106"
+    ]
+  },
+  {
+    "id": "rep-0118",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-08-14",
+    "summary": "Repair of NA-200 NA200-21-2849: 1 finding, lead issue enclosure.",
+    "notes": "General inspection of unit and auxiliaries. Paint damage on enclosure side panel, cosmetic only. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0107"
+    ]
+  },
+  {
+    "id": "rep-0119",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "technicianId": "tech-4",
+    "type": "preventive",
+    "date": "2026-08-16",
+    "summary": "Preventive of NA-200 NA200-24-3046: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve, approx 0.3 mm wear. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0108"
+    ]
+  },
+  {
+    "id": "rep-0120",
+    "assetId": "ast-np40-22-4320",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-08-16",
+    "summary": "Inspection of NP-40 NP40-22-4320: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter overdue on suction side. Filter replaced. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0109"
+    ]
+  },
+  {
+    "id": "rep-0121",
+    "assetId": "ast-na200-24-6334",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-08-17",
+    "summary": "Preventive of NA-200 NA200-24-6334: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear, needs alignment check. Recommend replacing coupling within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0110"
+    ]
+  },
+  {
+    "id": "rep-0122",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-3",
+    "type": "repair",
+    "date": "2026-08-17",
+    "summary": "Repair of NP-80 NP80-22-5227: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Seal leaking, approx 3 drops/min. Recommend shaft seal replacement. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "adjusted",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0111"
+    ]
+  },
+  {
+    "id": "rep-0123",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-08-18",
+    "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0112"
+    ]
+  },
+  {
+    "id": "rep-0124",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-08-18",
+    "summary": "Inspection of NP-80 NP80-22-5227: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked on suction side. Seal leaking, approx 3 drops/min. Advised customer to shorten filter interval. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0113",
+      "fnd-0114"
+    ]
+  },
+  {
+    "id": "rep-0125",
+    "assetId": "ast-na500-20-0408",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-08-20",
+    "summary": "Inspection of NA-500 NA500-20-0408: 2 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Drive coupling worn, needs alignment check. Runs hot under load, 108 °C measured. Coupling insert to be ordered. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      },
+      {
+        "partId": "part-pressure-switch",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0115",
+      "fnd-0116"
+    ]
+  },
+  {
+    "id": "rep-0126",
+    "assetId": "ast-na500-22-1196",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-08-20",
+    "summary": "Inspection of NA-500 NA500-22-1196: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise, vibration 7.1 mm/s. Oil sample taken for analysis. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0117"
+    ]
+  },
+  {
+    "id": "rep-0127",
+    "assetId": "ast-np40-20-5487",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-08-25",
+    "summary": "Inspection of NP-40 NP40-20-5487: 1 finding, lead issue gauge.",
+    "notes": "General inspection of unit and auxiliaries. Pressure gauge glass cracked, reading still ok. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0118"
+    ]
+  },
+  {
+    "id": "rep-0128",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-08-27",
+    "summary": "Inspection of NP-40 NP40-24-2288: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft after restart. Seal kit to be quoted. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0119"
+    ]
+  },
+  {
+    "id": "rep-0129",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-09-01",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0120"
+    ]
+  },
+  {
+    "id": "rep-0130",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-09-02",
+    "summary": "Inspection of NA-200 NA200-20-0056: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked on motor side. Recommend replacing coupling within 4 weeks. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0121"
+    ]
+  },
+  {
+    "id": "rep-0131",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-09-03",
+    "summary": "Inspection of NA-200 NA200-20-0056: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Thermal trip, cooler fins dirty. Customer to improve room ventilation. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-cooling-fan",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0122"
+    ]
+  },
+  {
+    "id": "rep-0132",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-09-03",
+    "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0123"
+    ]
+  },
+  {
+    "id": "rep-0133",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-09-03",
+    "summary": "Inspection of NP-40 NP40-21-8180: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted (last change 14 months ago). Advised customer to shorten filter interval. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0124"
+    ]
+  },
+  {
+    "id": "rep-0134",
+    "assetId": "ast-na350-20-1199",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-09-04",
+    "summary": "Inspection of NA-350 NA350-20-1199: 1 finding, lead issue drain line.",
+    "notes": "General inspection of unit and auxiliaries. Hose clamp corroded on condensate drain line. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0125"
+    ]
+  },
+  {
+    "id": "rep-0135",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-09-10",
+    "summary": "Sales walkthrough of NA-500 NA500-25-8324: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0136",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-09-12",
+    "summary": "Inspection of NA-200 NA200-21-2849: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear on motor side. Recommend replacing coupling within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0126"
+    ]
+  },
+  {
+    "id": "rep-0137",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-09-12",
+    "summary": "Inspection of NA-500 NA500-22-1410: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0138",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-09-13",
+    "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing at DE side. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0127"
+    ]
+  },
+  {
+    "id": "rep-0139",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "sales_walkthrough",
+    "date": "2026-09-18",
+    "summary": "Sales walkthrough of NA-350 NA350-24-0187: no findings.",
+    "notes": "Walkthrough with plant team for upgrade options. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0140",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-09-18",
+    "summary": "Inspection of NA-500 NA500-25-8324: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0141",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-09-20",
+    "summary": "Repair of NA-350 NA350-24-0187: 2 findings, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Drive coupling worn, abnormal vibration observed at DE. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0128",
+      "fnd-0129"
+    ]
+  },
+  {
+    "id": "rep-0142",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-09-20",
+    "summary": "Repair of NP-80 NP80-22-5227: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Drip at seal housing after restart. Seal kit to be quoted. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0130"
+    ]
+  },
+  {
+    "id": "rep-0143",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-09-21",
+    "summary": "Inspection of NA-500 NA500-23-8172: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear on motor side. Coupling insert to be ordered. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0131"
+    ]
+  },
+  {
+    "id": "rep-0144",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-09-22",
+    "summary": "Inspection of NA-200 NA200-25-8870: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0132"
+    ]
+  },
+  {
+    "id": "rep-0145",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-09-22",
+    "summary": "Inspection of NA-350 NA350-23-3636: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn at cyl 2. Recommend valve seat kit replacement at next stop. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0133"
+    ]
+  },
+  {
+    "id": "rep-0146",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-09-22",
+    "summary": "Inspection of NA-350 NA350-25-9004: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Recommend valve seat kit replacement at next stop. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0134"
+    ]
+  },
+  {
+    "id": "rep-0147",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-09-22",
+    "summary": "Inspection of NP-40 NP40-24-2288: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-shaft-seal",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0135"
+    ]
+  },
+  {
+    "id": "rep-0148",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-09-23",
+    "summary": "Repair of NA-350 NA350-19-6075: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on stage 1 discharge. Recommend valve seat kit replacement at next stop. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0136"
+    ]
+  },
+  {
+    "id": "rep-0149",
+    "assetId": "ast-np40-22-5467",
+    "customerId": "cus-medline",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-09-23",
+    "summary": "Inspection of NP-40 NP40-22-5467: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter overdue (last change 14 months ago). Mechanical seal failure at NDE. Filter replaced. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0137",
+      "fnd-0138"
+    ]
+  },
+  {
+    "id": "rep-0150",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-09-24",
+    "summary": "Repair of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat on cylinder head side. Recommend valve seat kit replacement at next stop. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0139"
+    ]
+  },
+  {
+    "id": "rep-0151",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "preventive",
+    "date": "2026-09-25",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Valve seat kit to be quoted. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0140"
+    ]
+  },
+  {
+    "id": "rep-0152",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-09-25",
+    "summary": "Repair of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing at DE side. Oil sample taken for analysis. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0141"
+    ]
+  },
+  {
+    "id": "rep-0153",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-09-25",
+    "summary": "Inspection of NP-40 NP40-20-9082: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0154",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-09-27",
+    "summary": "Preventive of NA-350 NA350-22-0344: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Recommend cooler cleaning and fan check. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0142"
+    ]
+  },
+  {
+    "id": "rep-0155",
+    "assetId": "ast-na350-20-1199",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-10-03",
+    "summary": "Preventive of NA-350 NA350-20-1199: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Thermal trip, cooler fins dirty. Recommend cooler cleaning and fan check. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0143"
+    ]
+  },
+  {
+    "id": "rep-0156",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "commissioning",
+    "date": "2026-10-03",
+    "summary": "Commissioning of NA-350 NA350-25-5979: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0157",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-10-04",
+    "summary": "Preventive of NA-350 NA350-22-0344: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Oil sample taken for analysis. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0144"
+    ]
+  },
+  {
+    "id": "rep-0158",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-10-05",
+    "summary": "Preventive of NA-500 NA500-22-1410: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked, abnormal vibration observed at DE. Coupling insert to be ordered. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0145"
+    ]
+  },
+  {
+    "id": "rep-0159",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-10-05",
+    "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise, vibration 7.1 mm/s. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0146"
+    ]
+  },
+  {
+    "id": "rep-0160",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-10-10",
+    "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Oil sample taken for analysis. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0147"
+    ]
+  },
+  {
+    "id": "rep-0161",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-10-10",
+    "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve. Recommend valve seat kit replacement at next stop. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0148"
+    ]
+  },
+  {
+    "id": "rep-0162",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-10-14",
+    "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high twice this week. Recommend cooler cleaning and fan check. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0149"
+    ]
+  },
+  {
+    "id": "rep-0163",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-10-14",
+    "summary": "Inspection of NA-350 NA350-23-3636: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on stage 1 discharge. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0150"
+    ]
+  },
+  {
+    "id": "rep-0164",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "preventive",
+    "date": "2026-10-15",
+    "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear. Coupling insert to be ordered. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0151"
+    ]
+  },
+  {
+    "id": "rep-0165",
+    "assetId": "ast-np80-25-6064",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-10-16",
+    "summary": "Repair of NP-80 NP80-25-6064: 2 findings, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft on pump 2. Filter blocked. Recommend shaft seal replacement. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-shaft-seal",
+        "action": "installed",
+        "qty": 1
+      },
+      {
+        "partId": "part-oil-filter",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0152",
+      "fnd-0153"
+    ]
+  },
+  {
+    "id": "rep-0166",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "preventive",
+    "date": "2026-10-17",
+    "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Drive coupling worn on motor side. Recommend replacing coupling within 4 weeks. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0154"
+    ]
+  },
+  {
+    "id": "rep-0167",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-10-17",
+    "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat. Recommend valve seat kit replacement at next stop. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0155"
+    ]
+  },
+  {
+    "id": "rep-0168",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-10-19",
+    "summary": "Preventive of NA-350 NA350-22-0344: 2 findings, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn at cyl 2. Main bearing noise at DE side. Valve seat kit to be quoted. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0156",
+      "fnd-0157"
+    ]
+  },
+  {
+    "id": "rep-0169",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-10-19",
+    "summary": "Repair of NP-80 NP80-23-3144: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked. Drip at seal housing after restart. Advised customer to shorten filter interval. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0158",
+      "fnd-0159"
+    ]
+  },
+  {
+    "id": "rep-0170",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-3",
+    "type": "commissioning",
+    "date": "2026-10-20",
+    "summary": "Commissioning of NP-40 NP40-24-2288: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0171",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-10-26",
+    "summary": "Repair of NA-500 NA500-23-8172: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Recommend valve seat kit replacement at next stop. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0160"
+    ]
+  },
+  {
+    "id": "rep-0172",
+    "assetId": "ast-np40-21-8180",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-5",
+    "type": "repair",
+    "date": "2026-10-26",
+    "summary": "Repair of NP-40 NP40-21-8180: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft on pump 2. Recommend shaft seal replacement. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0161"
+    ]
+  },
+  {
+    "id": "rep-0173",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-10-27",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling, abnormal vibration observed at DE. Coupling insert to be ordered. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0162"
+    ]
+  },
+  {
+    "id": "rep-0174",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-3",
+    "type": "preventive",
+    "date": "2026-10-28",
+    "summary": "Preventive of NP-80 NP80-20-6452: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0175",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-11-02",
+    "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0163"
+    ]
+  },
+  {
+    "id": "rep-0176",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-03",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Recommend valve seat kit replacement at next stop. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0164"
+    ]
+  },
+  {
+    "id": "rep-0177",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-11-06",
+    "summary": "Inspection of NA-200 NA200-22-8074: 1 finding, lead issue control panel.",
+    "notes": "General inspection of unit and auxiliaries. Loose terminal in control panel, tightened. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0165"
+    ]
+  },
+  {
+    "id": "rep-0178",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-11-06",
+    "summary": "Inspection of NP-80 NP80-21-4561: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Mechanical seal failure. Seal kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0166"
+    ]
+  },
+  {
+    "id": "rep-0179",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-11-10",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed, vibration 7.1 mm/s. Oil sample taken for analysis. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0167"
+    ]
+  },
+  {
+    "id": "rep-0180",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-11-10",
+    "summary": "Repair of NA-500 NA500-22-1410: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Thermal trip. Customer to improve room ventilation. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0168"
+    ]
+  },
+  {
+    "id": "rep-0181",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-11",
+    "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0169"
+    ]
+  },
+  {
+    "id": "rep-0182",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "repair",
+    "date": "2026-11-11",
+    "summary": "Repair of NA-350 NA350-25-9004: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0170"
+    ]
+  },
+  {
+    "id": "rep-0183",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-12",
+    "summary": "Inspection of NA-350 NA350-21-3887: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0184",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-11-12",
+    "summary": "Inspection of NA-500 NA500-23-8172: 1 finding, lead issue enclosure.",
+    "notes": "General inspection of unit and auxiliaries. Paint damage on enclosure side panel, cosmetic only. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0171"
+    ]
+  },
+  {
+    "id": "rep-0185",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-11-13",
+    "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0172"
+    ]
+  },
+  {
+    "id": "rep-0186",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-11-14",
+    "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue drain valve.",
+    "notes": "General inspection of unit and auxiliaries. Auto drain valve sticking open now and then. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0173"
+    ]
+  },
+  {
+    "id": "rep-0187",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-11-16",
+    "summary": "Inspection of NA-200 NA200-24-3046: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear, needs alignment check. Coupling insert to be ordered. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0174"
+    ]
+  },
+  {
+    "id": "rep-0188",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-11-16",
+    "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing play observed. Recommend main bearing replacement within 4 weeks. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0175"
+    ]
+  },
+  {
+    "id": "rep-0189",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-11-18",
+    "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0176"
+    ]
+  },
+  {
+    "id": "rep-0190",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-21",
+    "summary": "Inspection of NP-80 NP80-22-5227: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted. Advised customer to shorten filter interval. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0177"
+    ]
+  },
+  {
+    "id": "rep-0191",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-23",
+    "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Bearing running hot. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0178"
+    ]
+  },
+  {
+    "id": "rep-0192",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-11-24",
+    "summary": "Repair of NA-350 NA350-19-6075: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Thermal trip, 108 °C measured. Recommend cooler cleaning and fan check. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0179"
+    ]
+  },
+  {
+    "id": "rep-0193",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-11-25",
+    "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear, abnormal vibration observed at DE. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0180"
+    ]
+  },
+  {
+    "id": "rep-0194",
+    "assetId": "ast-na350-23-3636",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-11-26",
+    "summary": "Preventive of NA-350 NA350-23-3636: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve, approx 0.3 mm wear. Valve seat kit to be quoted. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0181"
+    ]
+  },
+  {
+    "id": "rep-0195",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-1",
+    "type": "repair",
+    "date": "2026-11-26",
+    "summary": "Repair of NA-500 NA500-25-8324: 2 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling on motor side. Valve seat worn found during teardown. Coupling insert to be ordered. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0182",
+      "fnd-0183"
+    ]
+  },
+  {
+    "id": "rep-0196",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-11-28",
+    "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0184"
+    ]
+  },
+  {
+    "id": "rep-0197",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-11-28",
+    "summary": "Inspection of NP-40 NP40-24-2288: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. DP across filter high on suction side. Seal leaking after restart. Advised customer to shorten filter interval. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0185",
+      "fnd-0186"
+    ]
+  },
+  {
+    "id": "rep-0198",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-11-28",
+    "summary": "Inspection of NP-80 NP80-22-5227: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-shaft-seal",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0187"
+    ]
+  },
+  {
+    "id": "rep-0199",
+    "assetId": "ast-np40-20-9082",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-12-01",
+    "summary": "Preventive of NP-40 NP40-20-9082: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0200",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-12-02",
+    "summary": "Inspection of NA-200 NA200-24-3046: 2 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling on motor side. Valve seat worn. Coupling insert to be ordered. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-drive-coupling",
+        "action": "adjusted",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0188",
+      "fnd-0189"
+    ]
+  },
+  {
+    "id": "rep-0201",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-12-02",
+    "summary": "Inspection of NA-350 NA350-24-0187: 2 findings, lead issue drive.",
+    "notes": "Inspected drive assembly. Misalignment at coupling, abnormal vibration observed at DE. Seat erosion on discharge valve found during teardown. Coupling insert to be ordered. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "ordered",
+        "qty": 1
+      },
+      {
+        "partId": "part-valve-plate",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0190",
+      "fnd-0191"
+    ]
+  },
+  {
+    "id": "rep-0202",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-12-02",
+    "summary": "Inspection of NA-500 NA500-22-1410: no findings.",
+    "notes": "Routine check of unit, oil and filters. No abnormal noise or vibration. All parameters within limits. Customer signed off.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0203",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-12-03",
+    "summary": "Preventive of NA-200 NA200-22-8074: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Thermal trip twice this week. Customer to improve room ventilation. Discussed with maintenance head.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0192"
+    ]
+  },
+  {
+    "id": "rep-0204",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-6",
+    "type": "preventive",
+    "date": "2026-12-08",
+    "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue drive.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear after 9k running hours. Recommend replacing coupling within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-coupling-insert",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0193"
+    ]
+  },
+  {
+    "id": "rep-0205",
+    "assetId": "ast-np40-19-3411",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-5",
+    "type": "commissioning",
+    "date": "2026-12-09",
+    "summary": "Commissioning of NP-40 NP40-19-3411: no findings.",
+    "notes": "Commissioning checks completed. No abnormal noise or vibration. All parameters within limits. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": []
+  },
+  {
+    "id": "rep-0206",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "technicianId": "tech-5",
+    "type": "preventive",
+    "date": "2026-12-10",
+    "summary": "Preventive of NA-350 NA350-22-0344: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise on crankcase. Recommend main bearing replacement within 4 weeks. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-crank-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0194"
+    ]
+  },
+  {
+    "id": "rep-0207",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-12-11",
+    "summary": "Preventive of NP-80 NP80-23-3144: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Drip at seal housing on pump 2. Recommend shaft seal replacement. Photos attached in FieldPro.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0195"
+    ]
+  },
+  {
+    "id": "rep-0208",
+    "assetId": "ast-na500-22-1410",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-12-12",
+    "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0196"
+    ]
+  },
+  {
+    "id": "rep-0209",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "technicianId": "tech-1",
+    "type": "inspection",
+    "date": "2026-12-14",
+    "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise confirmed with stethoscope. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0197"
+    ]
+  },
+  {
+    "id": "rep-0210",
+    "assetId": "ast-np80-20-6452",
+    "customerId": "cus-fjord",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-12-14",
+    "summary": "Inspection of NP-80 NP80-20-6452: 2 findings, lead issue intake.",
+    "notes": "Routine check of pump intake. Intake restricted, changed on site. Safety label faded, needs replacement. Filter replaced. Unit returned to service.",
+    "partsUsed": [],
+    "language": "en",
+    "findingIds": [
+      "fnd-0198",
+      "fnd-0199"
+    ]
+  },
+  {
+    "id": "rep-0211",
+    "assetId": "ast-na200-20-0056",
+    "customerId": "cus-torque",
+    "technicianId": "tech-4",
+    "type": "repair",
+    "date": "2026-12-15",
+    "summary": "Repair of NA-200 NA200-20-0056: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Customer to improve room ventilation. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-cooling-fan",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0200"
+    ]
+  },
+  {
+    "id": "rep-0212",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "technicianId": "tech-5",
+    "type": "inspection",
+    "date": "2026-12-16",
+    "summary": "Inspection of NA-200 NA200-21-2849: 1 finding, lead issue cooling.",
+    "notes": "Checked cooling circuit and temperatures. Runs hot under load twice this week. Customer to improve room ventilation. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-pressure-switch",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0201"
+    ]
+  },
+  {
+    "id": "rep-0213",
+    "assetId": "ast-np40-20-5487",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-12-16",
+    "summary": "Inspection of NP-40 NP40-20-5487: 1 finding, lead issue seal.",
+    "notes": "Inspected pump and seal area. Drip at seal housing at NDE. Recommend shaft seal replacement. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-gasket-set",
+        "action": "ordered",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0202"
+    ]
+  },
+  {
+    "id": "rep-0214",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-12-17",
+    "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing on crankcase. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0203"
+    ]
+  },
+  {
+    "id": "rep-0215",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-6",
+    "type": "repair",
+    "date": "2026-12-17",
+    "summary": "Repair of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat on stage 1 discharge. Recommend valve seat kit replacement at next stop. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0204"
+    ]
+  },
+  {
+    "id": "rep-0216",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-2",
+    "type": "inspection",
+    "date": "2026-12-18",
+    "summary": "Inspection of NA-200 NA200-25-8870: 1 finding, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on cylinder head side. Valve seat kit to be quoted. Unit returned to service.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-plate",
+        "action": "installed",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0205"
+    ]
+  },
+  {
+    "id": "rep-0217",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "technicianId": "tech-2",
+    "type": "preventive",
+    "date": "2026-12-18",
+    "summary": "Preventive of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-main-bearing",
+        "action": "replaced",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0206"
+    ]
+  },
+  {
+    "id": "rep-0218",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "technicianId": "tech-4",
+    "type": "inspection",
+    "date": "2026-12-18",
+    "summary": "Inspection of NA-500 NA500-23-8172: 2 findings, lead issue valves.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn at cyl 2. Misalignment at coupling after 9k running hours. Valve seat kit to be quoted. Customer signed off.",
+    "partsUsed": [
+      {
+        "partId": "part-valve-seat-kit",
+        "action": "replaced",
+        "qty": 1
+      },
+      {
+        "partId": "part-coupling-insert",
+        "action": "ordered",
+        "qty": 1
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0207",
+      "fnd-0208"
+    ]
+  },
+  {
+    "id": "rep-0219",
+    "assetId": "ast-np40-22-5467",
+    "customerId": "cus-medline",
+    "technicianId": "tech-3",
+    "type": "inspection",
+    "date": "2026-12-18",
+    "summary": "Inspection of NP-40 NP40-22-5467: 2 findings, lead issue base frame.",
+    "notes": "General inspection of unit and auxiliaries. Anchor bolt missing on base frame. Filter blocked. Customer informed.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0209",
+      "fnd-0210"
+    ]
+  },
+  {
+    "id": "rep-0220",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "technicianId": "tech-6",
+    "type": "inspection",
+    "date": "2026-12-18",
+    "summary": "Inspection of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
+    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "partsUsed": [
+      {
+        "partId": "part-oil-filter",
+        "action": "replaced",
+        "qty": 2
+      }
+    ],
+    "language": "en",
+    "findingIds": [
+      "fnd-0211"
+    ]
+  }
+]

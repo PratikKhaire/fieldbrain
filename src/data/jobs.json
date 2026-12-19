@@ -1,0 +1,29 @@
+[
+  {
+    "id": "job-1",
+    "assetId": "ast-na350-24-0187",
+    "technicianId": "tech-5",
+    "date": "2026-12-20T10:00:00",
+    "type": "inspection",
+    "supervisorNote": "Customer reports intermittent vibration.",
+    "status": "assigned"
+  },
+  {
+    "id": "job-2",
+    "assetId": "ast-na350-19-6075",
+    "technicianId": "tech-4",
+    "date": "2026-12-22T09:30:00",
+    "type": "preventive",
+    "supervisorNote": "Discharge valve noisy on start-up, check valve seats.",
+    "status": "assigned"
+  },
+  {
+    "id": "job-3",
+    "assetId": "ast-np40-20-9082",
+    "technicianId": "tech-6",
+    "date": "2026-12-23T14:00:00",
+    "type": "inspection",
+    "supervisorNote": "Operator noticed a drip under the pump.",
+    "status": "assigned"
+  }
+]

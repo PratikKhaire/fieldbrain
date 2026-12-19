@@ -1,0 +1,30 @@
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+import { formatNumber, formatSigned } from "@/lib/format";
+
+/** KPI number card. With href it is a link; with onClick a button; `active` shows it is filtering. */
+export function KpiCard({ label, value, delta, deltaLabel = "vs previous period", href, onClick, active, invertDelta, display }: {
+  label: string; value: number; delta?: number | null; deltaLabel?: string; href?: string; onClick?: () => void; active?: boolean; invertDelta?: boolean; display?: string;
+}) {
+  const good = delta === null || delta === undefined ? null : invertDelta ? delta > 0 : delta < 0;
+  const body = (
+    <>
+      <span className="text-sm text-muted-foreground">{label}</span>
+      <span className="text-[32px] leading-tight font-semibold tabular-nums">{display ?? formatNumber(value)}</span>
+      {delta === null || delta === undefined ? (
+        <span className="text-xs text-muted-foreground">Full year shown</span>
+      ) : (
+        <span className="text-xs text-muted-foreground">
+          <span className={cn("font-medium tabular-nums", delta === 0 ? "" : good ? "text-ok" : "text-risk-high")}>{formatSigned(delta)}</span> {deltaLabel}
+        </span>
+      )}
+    </>
+  );
+  const cls = cn(
+    "flex flex-col gap-1 rounded-xl border bg-card p-4 text-left transition-colors hover:border-brand/50 focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+    active && "border-brand ring-1 ring-brand",
+  );
+  if (href) return <Link href={href} className={cls}>{body}</Link>;
+  if (onClick) return <button type="button" onClick={onClick} aria-pressed={active} className={cls}>{body}</button>;
+  return <div className={cls}>{body}</div>;
+}

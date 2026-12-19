@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cus-kaveri",
+    "name": "Kaveri Foods",
+    "city": "Pune",
+    "country": "India",
+    "plantType": "food",
+    "accountOwner": "Rohan Mehta"
+  },
+  {
+    "id": "cus-medline",
+    "name": "Medline Pharma",
+    "city": "Hyderabad",
+    "country": "India",
+    "plantType": "pharma",
+    "accountOwner": "Ananya Rao"
+  },
+  {
+    "id": "cus-torque",
+    "name": "Torque Auto Parts",
+    "city": "Chennai",
+    "country": "India",
+    "plantType": "automotive",
+    "accountOwner": "Karthik Iyer"
+  },
+  {
+    "id": "cus-bluewave",
+    "name": "Bluewave Chemicals",
+    "city": "Bharuch",
+    "country": "India",
+    "plantType": "chemicals",
+    "accountOwner": "Rohan Mehta"
+  },
+  {
+    "id": "cus-silkline",
+    "name": "Silkline Textiles",
+    "city": "Surat",
+    "country": "India",
+    "plantType": "textiles",
+    "accountOwner": "Ananya Rao"
+  },
+  {
+    "id": "cus-alpen",
+    "name": "Alpen Dairy",
+    "city": "Verona",
+    "country": "Italy",
+    "plantType": "food",
+    "accountOwner": "Giulia Romano"
+  },
+  {
+    "id": "cus-fjord",
+    "name": "Fjord Pharma",
+    "city": "Aarhus",
+    "country": "Denmark",
+    "plantType": "pharma",
+    "accountOwner": "Mads Nielsen"
+  },
+  {
+    "id": "cus-rhein",
+    "name": "Rhein Auto",
+    "city": "Stuttgart",
+    "country": "Germany",
+    "plantType": "automotive",
+    "accountOwner": "Lena Fischer"
+  }
+]

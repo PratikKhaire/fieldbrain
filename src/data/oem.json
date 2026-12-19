@@ -1,0 +1,10 @@
+[
+  {
+    "id": "oem-1",
+    "name": "Nordair Compression",
+    "families": [
+      "compressor",
+      "pump"
+    ]
+  }
+]
