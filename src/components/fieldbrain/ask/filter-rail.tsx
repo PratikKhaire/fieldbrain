@@ -14,8 +14,8 @@ export const FILTER_LABELS: { key: keyof SearchFilters; title: string }[] = [
 function Group({ title, options, selected, onToggle }: { title: string; options: FacetOption[]; selected?: string; onToggle: (v: string) => void }) {
   return (
     <fieldset className="space-y-1">
-      <legend className="mb-1 text-xs font-medium tracking-wide text-muted-foreground uppercase">{title}</legend>
-      <ul className="flex flex-col gap-0.5">
+      <legend className="mb-2 text-[13px] font-medium">{title}</legend>
+      <ul className="flex flex-col gap-1">
         {options.map((o) => {
           const on = selected === o.value;
           return (
@@ -25,22 +25,17 @@ function Group({ title, options, selected, onToggle }: { title: string; options:
                 aria-pressed={on}
                 onClick={() => onToggle(o.value)}
                 className={cn(
-                  "flex w-full items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left text-sm hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-                  on && "bg-muted font-medium",
+                  "flex w-full items-center justify-between gap-2 rounded-full px-3 py-1.5 text-left text-sm hover:bg-surface focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+                  on && "bg-foreground font-medium text-background hover:bg-foreground",
                 )}
               >
-                <span className="flex items-center gap-2">
-                  <span aria-hidden className={cn("flex size-3.5 items-center justify-center rounded-full border", on && "border-brand")}>
-                    {on ? <span className="size-2 rounded-full bg-brand" /> : null}
-                  </span>
-                  {o.label}
-                </span>
-                <span className="text-xs text-muted-foreground tabular-nums">{o.count}</span>
+                <span>{o.label}</span>
+                <span className={cn("rounded-full px-2 py-0.5 text-xs tabular-nums", on ? "bg-background/20 text-background" : "bg-surface text-muted-foreground")}>{o.count}</span>
               </button>
             </li>
           );
         })}
-        {!options.length ? <li className="px-2 text-xs text-muted-foreground">No options</li> : null}
+        {!options.length ? <li className="px-3 text-xs text-muted-foreground">No options</li> : null}
       </ul>
     </fieldset>
   );
@@ -54,7 +49,7 @@ export function FilterPanel({ facets, filters, onChange, onClear }: { facets: Fa
         <Group key={key} title={title} options={facets[key]} selected={filters[key]} onToggle={(v) => onChange(key, filters[key] === v ? null : v)} />
       ))}
       {active ? (
-        <button type="button" onClick={onClear} className="text-sm text-brand underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
+        <button type="button" onClick={onClear} className="text-sm font-medium text-foreground underline underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
           Clear filters
         </button>
       ) : null}

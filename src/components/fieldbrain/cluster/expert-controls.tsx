@@ -49,7 +49,7 @@ function ControlDialog({ mode, name, phrasings, others }: { mode: Mode; name: st
             ) : (
               <>
                 <Label htmlFor={`${id}-f`}>{mode === "split" ? "Phrasing to split out" : "Merge into"}</Label>
-                <select id={`${id}-f`} className="h-9 rounded-lg border border-input bg-background px-2 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+                <select id={`${id}-f`} className="h-10 rounded-full bg-surface px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
                   value={mode === "split" ? phrasing : target} onChange={(e) => (mode === "split" ? setPhrasing(e.target.value) : setTarget(e.target.value))}>
                   {mode === "split" ? phrasings.map((p) => <option key={p} value={p}>{p}</option>) : others.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}
                 </select>
@@ -71,7 +71,7 @@ function ControlDialog({ mode, name, phrasings, others }: { mode: Mode; name: st
 export function ExpertControls(props: { name: string; phrasings: string[]; others: { id: string; name: string }[] }) {
   return (
     <div className="space-y-2">
-      <h3 className="text-sm font-medium">Expert controls</h3>
+      <h3 className="text-xs text-muted-foreground">Expert controls</h3>
       <div className="flex flex-wrap gap-2">
         {(["rename", "split", "merge"] as const).map((m) => <ControlDialog key={m} mode={m} {...props} />)}
       </div>

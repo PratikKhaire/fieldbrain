@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Panel } from "@/components/shared/panel";
 import { OpenActions } from "@/components/shared/open-actions";
 import { TrendBadge } from "@/components/shared/badges";
 import { ActionBar } from "@/components/fieldbrain/cluster/action-bar";
@@ -27,9 +28,9 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
     ["Assets affected", formatNumber(s.assetsAffected)],
     ["Estimated parts value", formatEur(s.estimatedPartsValueEur)],
   ];
-  const chip = "inline-flex h-6 items-center rounded-full border bg-muted px-2.5 text-xs font-medium";
+  const chip = "inline-flex h-7 items-center rounded-full bg-surface px-3 text-xs font-medium";
   return (
-    <div className="space-y-6">
+    <div className="space-y-3">
       <header className="space-y-2">
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
           <ol className="flex flex-wrap items-center gap-1.5">
@@ -40,7 +41,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
             <li aria-current="page" className="text-foreground">{c.name}</li>
           </ol>
         </nav>
-        <h1 className="text-[28px] leading-tight font-semibold tracking-tight">{c.name}</h1>
+        <h1 className="text-[28px] leading-tight font-medium tracking-tight sm:text-[34px]">{c.name}</h1>
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <span className={chip}>{capitalize(c.family)}</span>
           <span className={chip}>{capitalize(c.component)}</span>
@@ -53,14 +54,14 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
 
       <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {stats.map(([label, value]) => (
-          <div key={label} className="rounded-xl border bg-card p-4">
+          <div key={label} className="rounded-[22px] bg-card p-5">
             <dt className="text-sm text-muted-foreground">{label}</dt>
-            <dd className="mt-1 text-[32px] leading-none font-semibold tabular-nums">{value}</dd>
+            <dd className="mt-2 text-[32px] leading-none font-medium tracking-tight tabular-nums">{value}</dd>
           </div>
         ))}
       </dl>
 
-      <div className="grid gap-4 lg:grid-cols-12">
+      <div className="grid gap-3 lg:grid-cols-12">
         <div className="lg:col-span-8">
           <TrendChart
             name={c.name}
@@ -68,12 +69,11 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
             byCustomer={s.findings.length >= SPLIT_MIN_FINDINGS ? clusterMonthlyByCustomer(id) : undefined}
           />
         </div>
-        <section aria-labelledby="phr-h" className="space-y-4 rounded-xl border bg-card p-4 lg:col-span-4">
-          <h2 id="phr-h" className="text-lg font-semibold">How technicians described it</h2>
+        <Panel id="phr" title="How technicians described it" className="lg:col-span-4" bodyClassName="space-y-4">
           <PhrasingList phrasings={c.phrasings} />
           <p className="text-sm text-muted-foreground">FieldBrain grouped these because they describe the same component and failure.</p>
           <ExpertControls name={c.name} phrasings={c.phrasings.map((p) => p.text)} others={clusters.filter((o) => o.id !== id).map((o) => ({ id: o.id, name: o.name }))} />
-        </section>
+        </Panel>
       </div>
 
       <RootCauseCard clusterId={id} rootCause={c.likelyRootCause} check={c.recommendedCheck} model={topModel(s.findings)} />

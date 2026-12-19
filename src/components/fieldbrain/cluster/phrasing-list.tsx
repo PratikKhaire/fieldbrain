@@ -3,14 +3,14 @@ export function PhrasingList({ phrasings }: { phrasings: { text: string; count: 
   const max = Math.max(1, ...phrasings.map((p) => p.count));
   return (
     <ul className="space-y-3" aria-label="Phrasings and counts">
-      {phrasings.map((p) => (
+      {phrasings.map((p, i) => (
         <li key={p.text} className="space-y-1">
           <div className="flex items-baseline justify-between gap-3 text-sm">
             <span>“{p.text}”</span>
-            <span className="font-semibold tabular-nums">{p.count}</span>
+            <span className="font-medium tabular-nums">{p.count}</span>
           </div>
-          <div className="h-2 rounded-full bg-muted" aria-hidden>
-            <div className="h-2 rounded-full bg-brand" style={{ width: `${(p.count / max) * 100}%` }} />
+          <div className="h-2.5 rounded-full bg-surface" aria-hidden>
+            <div className={`h-2.5 rounded-full ${i === 0 ? "bg-hatch" : "bg-foreground/15"}`} style={{ width: `${(p.count / max) * 100}%` }} />
           </div>
         </li>
       ))}

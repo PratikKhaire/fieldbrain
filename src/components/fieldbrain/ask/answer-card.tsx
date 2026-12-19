@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 import { Sparkles } from "lucide-react";
+import { IconCircle, Panel } from "@/components/shared/panel";
 import { getAsset, getCustomer } from "@/lib/data";
 import { formatDate } from "@/lib/format";
 import type { Answer, SearchResult } from "@/lib/search";
@@ -19,10 +20,7 @@ export function AnswerCard({ answer, results }: { answer: Answer; results: Searc
     .map((id) => results.find((r) => r.finding.id === id)?.finding)
     .filter((f) => !!f);
   return (
-    <section aria-labelledby="answer-label" className="rounded-xl border bg-card p-4">
-      <p id="answer-label" className="mb-2 flex items-center gap-1.5 text-xs font-medium tracking-wide text-muted-foreground uppercase">
-        <Sparkles aria-hidden className="size-3.5 text-brand" /> Summary from matching reports
-      </p>
+    <Panel id="answer" title={<span className="flex items-center gap-2.5"><IconCircle className="size-8 border-0 bg-highlight text-highlight-foreground"><Sparkles /></IconCircle>Summary from matching reports</span>}>
       <p className="text-sm leading-relaxed">
         {answer.lines.map((l, i) => (
           <Fragment key={i}>{i > 0 ? " " : null}<Rich text={l} /></Fragment>
@@ -39,6 +37,6 @@ export function AnswerCard({ answer, results }: { answer: Answer; results: Searc
           ))}
         </ul>
       </div>
-    </section>
+    </Panel>
   );
 }

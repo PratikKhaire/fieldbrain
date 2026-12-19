@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useMemo, useState } from "react";
+import { Panel } from "@/components/shared/panel";
 import { EmptyState } from "@/components/shared/empty-state";
 import { SourceSentence } from "@/components/shared/source-sentence";
 import { Button } from "@/components/ui/button";
@@ -9,7 +10,7 @@ import { SEVERITY_LABEL } from "@/lib/format";
 import type { Finding, Severity } from "@/types";
 
 const PAGE = 10;
-const sel = "h-9 rounded-lg border border-input bg-background px-2 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
+const sel = "h-9 rounded-full bg-surface px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
 
 /** Evidence list: exact source sentences, filter by customer and severity, 10 per page. */
 export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: string[] }) {
@@ -28,9 +29,7 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
   const shown = rows.slice(from, from + PAGE);
 
   return (
-    <section aria-labelledby="ev-h" className="rounded-xl border bg-card p-4">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 id="ev-h" className="text-lg font-semibold">Source sentences</h2>
+    <Panel id="ev" title="Source sentences" actions={
         <div className="flex flex-wrap gap-3">
           <div className="grid gap-1">
             <label htmlFor={`${id}-c`} className="text-xs text-muted-foreground">Customer</label>
@@ -47,9 +46,9 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
             </select>
           </div>
         </div>
-      </div>
+      }>
       {rows.length === 0 ? (
-        <div className="mt-3"><EmptyState title="No findings match these filters" body="Try another customer or severity." /></div>
+        <div><EmptyState title="No findings match these filters" body="Try another customer or severity." /></div>
       ) : (
         <>
           <ul className="mt-2">{shown.map((f) => <SourceSentence key={f.id} finding={f} highlight={terms} />)}</ul>
@@ -62,6 +61,6 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
           </nav>
         </>
       )}
-    </section>
+    </Panel>
   );
 }

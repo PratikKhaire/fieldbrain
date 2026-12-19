@@ -4,10 +4,12 @@ import { cn } from "@/lib/utils";
 /** Table that becomes stacked cards below 640px (each cell shows its label via data-label). */
 export function RTable({ caption, children }: { caption: string; children: ReactNode }) {
   return (
-    <table className="w-full text-sm max-sm:block">
-      <caption className="sr-only">{caption}</caption>
-      {children}
-    </table>
+    <div className="max-w-full overflow-x-auto">
+      <table className="w-full text-sm max-sm:block">
+        <caption className="sr-only">{caption}</caption>
+        {children}
+      </table>
+    </div>
   );
 }
 

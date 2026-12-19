@@ -40,6 +40,13 @@
 | R17 | README with what, how to run, the 5 gaps (§12) | `README.md` | – |
 | R18 | Deploy to Vercel, Loom, email (§1, §12) | `docs/DEPLOY.md` | **not done: needs the owner's accounts** |
 
+## Redesign (2026-12-19): reference "Dashboard Overview" design system
+- Tokens: white cards, #E9E9E9 grey pills, #F3F3F3 canvas, #FFCB5B yellow accent, #101010 black primary, Inter; light by default, dark kept. Rules are in `docs/DESIGN.md`.
+- Shell: icon rail (clusters and saved searches in flyout menus), pill search, round icon buttons, a floating black tab bar on mobile.
+- Home is rebuilt as the reference bento: promo card, Findings overview chart, Cluster status gauge, Top clusters (hatched), Customers at risk, Next job countdown, Account owners. All PRD §7 content is kept below it.
+- This supersedes PRD §5's blue brand colour: the user asked for the reference design. Risk colours were darkened in light mode for contrast.
+- Verified: tsc, lint and 17 tests pass; build passes; Lighthouse a11y, best practices and SEO are 100 on all 5 screens; no overflow at 375px; dark mode checked.
+
 ## Decisions
 - Next 15.5 + shadcn "base-nova" (Base UI primitives, `render` prop).
 - Data "today" is fixed at 2026-12-19 (`AS_OF`), so numbers never drift.

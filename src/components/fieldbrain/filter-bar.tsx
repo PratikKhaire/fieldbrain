@@ -12,16 +12,16 @@ const GROUPS: { key: Key; label: string; options: { value: string; label: string
   { key: "severity", label: "Severity", options: [{ value: "all", label: "All" }, { value: "high", label: "High+" }] },
 ];
 
-/** Equipment family, period and severity filters, stored in the URL (`family`, `period`, `severity`). */
+/** Equipment family, period and severity filters (grey pill segmented controls), stored in the URL (`family`, `period`, `severity`). */
 export function FilterBar({ filters }: { filters: Filters }) {
   const { set } = useUrlState();
   const id = useId();
   return (
-    <div className="flex flex-wrap items-end gap-x-4 gap-y-2" role="group" aria-label="Filters">
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2" role="group" aria-label="Filters">
       {GROUPS.map((g) => (
-        <div key={g.key} role="radiogroup" aria-labelledby={`${id}-${g.key}`} className="flex flex-col gap-1">
+        <div key={g.key} className="flex items-center gap-2">
           <span id={`${id}-${g.key}`} className="text-xs text-muted-foreground">{g.label}</span>
-          <div className="inline-flex rounded-lg border bg-card p-0.5">
+          <div role="radiogroup" aria-labelledby={`${id}-${g.key}`} className="inline-flex rounded-full bg-surface p-1">
             {g.options.map((o) => {
               const active = filters[g.key] === o.value;
               return (
@@ -32,8 +32,8 @@ export function FilterBar({ filters }: { filters: Filters }) {
                   aria-checked={active}
                   onClick={() => set({ [g.key]: o.value === "all" || (g.key === "period" && o.value === "12m") ? null : o.value })}
                   className={cn(
-                    "h-7 rounded-md px-2.5 text-sm transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-                    active ? "bg-brand text-primary-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground",
+                    "h-7 rounded-full px-3 text-sm transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+                    active ? "bg-foreground text-background" : "text-muted-foreground hover:text-foreground",
                   )}
                 >
                   {o.label}
