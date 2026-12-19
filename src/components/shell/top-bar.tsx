@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Command as CommandIcon, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -26,14 +26,14 @@ export function TopBar() {
           <kbd className="pointer-events-none absolute top-1/2 right-2 -translate-y-1/2 rounded border bg-muted px-1.5 text-[10px] text-muted-foreground">⌘K</kbd>
         </form>
         <div className="ml-auto flex items-center gap-1 md:ml-2">
-          <RoleSwitcher className="hidden sm:inline-flex" />
+          <Suspense fallback={<div className="hidden h-9 w-[282px] sm:block" aria-hidden />}><RoleSwitcher className="hidden sm:inline-flex" /></Suspense>
           <Button variant="ghost" size="icon" aria-label="Open command menu (Ctrl or Command + K)" onClick={() => setMenuOpen(true)}>
             <CommandIcon aria-hidden />
           </Button>
           <ThemeToggle />
         </div>
       </div>
-      <div className="flex justify-center border-t px-4 py-1.5 sm:hidden"><RoleSwitcher /></div>
+      <div className="flex justify-center border-t px-4 py-1.5 sm:hidden"><Suspense fallback={<div className="h-9 w-[282px]" aria-hidden />}><RoleSwitcher /></Suspense></div>
       <CommandMenu open={menuOpen} onOpenChange={setMenuOpen} />
     </header>
   );

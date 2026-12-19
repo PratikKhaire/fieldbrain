@@ -56,7 +56,9 @@ describe("search", () => {
     const out = search("high vibration and bearing wear");
     const ans = buildAnswer(out.results);
     const top = groupByCluster(out.results)[0];
-    expect(ans.lines[0]).toContain(`(${top.results.length} of ${out.total})`);
+    const onNa350 = top.results.filter((r) => getAsset(r.finding.assetId)!.model === "NA-350").length;
+    expect(ans.lines[0]).toContain("**NA-350**");
+    expect(ans.lines[0]).toContain(`(${onNa350} of ${out.total})`);
     expect(ans.lines[0]).toContain("**Bearing wear**");
     const model = getAsset(top.results[0].finding.assetId)!.model;
     expect(ans.lines.join(" ")).toContain(model);

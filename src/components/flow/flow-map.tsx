@@ -17,13 +17,13 @@ function GapButton({ gap, selected, onSelect, className }: { gap: FlowGap; selec
       aria-pressed={selected}
       aria-label={`Gap ${gap.label}: ${gap.breaks}`}
       className={cn(
-        "inline-flex min-h-10 items-center justify-center gap-1 rounded-full border border-risk-high/40 bg-risk-high/10 px-2.5 py-1 text-xs font-semibold text-risk-high outline-none transition-colors hover:bg-risk-high/20 focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-risk-high aria-pressed:text-white",
+        "inline-flex min-h-10 items-center justify-center gap-1 rounded-full border border-risk-high/40 bg-risk-high/10 px-2.5 py-1 text-xs font-semibold text-risk-high outline-none transition-colors hover:bg-risk-high/20 focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-risk-high aria-pressed:text-background",
         "xl:size-11 xl:min-h-0 xl:flex-col xl:gap-0 xl:px-0 xl:text-[10px]",
         className,
       )}
     >
       <AlertTriangle aria-hidden className="size-3.5 shrink-0" />
-      <span aria-hidden>Gap {gap.label}</span>
+      <span aria-hidden className="whitespace-nowrap"><span className="xl:hidden">Gap </span>{gap.label}</span>
     </button>
   );
 }
@@ -58,7 +58,7 @@ export function FlowMap() {
                 )}
               >
                 <span className="flex items-center gap-2">
-                  <span className={cn("flex size-8 shrink-0 items-center justify-center rounded-lg", step.highlight ? "bg-brand text-white" : "bg-muted text-foreground")}>
+                  <span className={cn("flex size-8 shrink-0 items-center justify-center rounded-lg", step.highlight ? "bg-brand text-primary-foreground" : "bg-muted text-foreground")}>
                     <Icon aria-hidden className="size-4" />
                   </span>
                   <span className="text-xs font-medium text-muted-foreground tabular-nums">Step {i + 1}</span>

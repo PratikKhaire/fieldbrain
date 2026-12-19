@@ -5,12 +5,11 @@ import { Providers } from "./providers";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"], display: "swap" });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap" });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap", preload: false });
 
 export const metadata: Metadata = {
   title: { default: "FieldBrain · concept prototype", template: "%s · FieldBrain concept" },
   description: "Every service visit should make the next one smarter. A concept prototype of FieldBrain with sample data. Not affiliated with Industrility.",
-  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
@@ -22,8 +21,8 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${geistSans.variable} ${geistMono.variable} text-sm antialiased`}>
+    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="font-sans text-sm antialiased">
         <Providers>
           <AppShell>{children}</AppShell>
         </Providers>

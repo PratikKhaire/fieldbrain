@@ -33,7 +33,7 @@ export function FilterBar({ filters }: { filters: Filters }) {
                   onClick={() => set({ [g.key]: o.value === "all" || (g.key === "period" && o.value === "12m") ? null : o.value })}
                   className={cn(
                     "h-7 rounded-md px-2.5 text-sm transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-                    active ? "bg-brand text-white" : "text-muted-foreground hover:bg-muted hover:text-foreground",
+                    active ? "bg-brand text-primary-foreground" : "text-muted-foreground hover:bg-muted hover:text-foreground",
                   )}
                 >
                   {o.label}

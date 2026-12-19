@@ -200,9 +200,9 @@ export function buildAnswer(results: SearchResult[]): Answer {
       const a = getAsset(r.finding.assetId)!;
       models.set(a.model, (models.get(a.model) ?? 0) + 1);
     }
-    const [model] = Array.from(models.entries()).sort((a, b) => b[1] - a[1])[0];
+    const [model, modelCount] = Array.from(models.entries()).sort((a, b) => b[1] - a[1])[0];
     const family = getAsset(top.results[0].finding.assetId)!.family;
-    lines.push(`Most matches are **${top.name}** on **${model}** ${family === "pump" ? "pumps" : "compressors"} (${top.results.length} of ${list.length}).`);
+    lines.push(`Most matches are **${top.name}** on **${model}** ${family === "pump" ? "pumps" : "compressors"} (${modelCount} of ${list.length}).`);
   } else {
     lines.push(`${plural(list.length, "matching finding")} ${list.length === 1 ? "has" : "have"} no problem cluster yet.`);
   }
