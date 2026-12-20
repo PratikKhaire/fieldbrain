@@ -4,7 +4,6 @@ import { Bar, BarChart, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } fro
 
 export interface BarSeries { key: string; label: string; color: string }
 
-/** Horizontal bar chart (no grid, rounded bars) with a fixed height and a text summary for assistive tech. */
 export function HBarChart({ data, series, summary, rowHeight = 32 }: {
   data: Record<string, string | number>[]; series: BarSeries[]; summary: string; rowHeight?: number;
 }) {

@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-/** Table that becomes stacked cards below 640px (each cell shows its label via data-label). */
 export function RTable({ caption, children }: { caption: string; children: ReactNode }) {
   return (
     <div className="max-w-full overflow-x-auto">
