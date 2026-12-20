@@ -1,9 +1,6 @@
 import { Fragment } from "react";
-import { Sparkles } from "lucide-react";
-import { IconCircle, Panel } from "@/components/shared/panel";
-import { getAsset, getCustomer } from "@/lib/data";
-import { formatDate } from "@/lib/format";
-import type { Answer, SearchResult } from "@/lib/search";
+import { Panel } from "@/components/shared/panel";
+import type { Answer } from "@/lib/search";
 
 function Rich({ text }: { text: string }) {
   return (
@@ -13,30 +10,17 @@ function Rich({ text }: { text: string }) {
   );
 }
 
-/** Data-built summary (no LLM) with the findings it is based on. */
-export function AnswerCard({ answer, results }: { answer: Answer; results: SearchResult[] }) {
+export function AnswerCard({ answer, total }: { answer: Answer; total: number }) {
   if (!answer.lines.length) return null;
-  const sources = answer.sourceIds
-    .map((id) => results.find((r) => r.finding.id === id)?.finding)
-    .filter((f) => !!f);
+  const focusResults = () => document.getElementById("results")?.focus();
   return (
-    <Panel id="answer" title={<span className="flex items-center gap-2.5"><IconCircle className="size-8 border-0 bg-highlight text-highlight-foreground"><Sparkles /></IconCircle>Summary from matching reports</span>}>
-      <p className="text-sm leading-relaxed">
-        {answer.lines.map((l, i) => (
-          <Fragment key={i}>{i > 0 ? " " : null}<Rich text={l} /></Fragment>
-        ))}
-      </p>
-      <div className="mt-3 text-xs text-muted-foreground">
-        <span className="font-medium">Sources: </span>
-        <ul className="inline">
-          {sources.map((f, i) => (
-            <li key={f.id} className="inline">
-              {i > 0 ? "; " : null}
-              <span className="font-mono">{getAsset(f.assetId)!.serial}</span>, {getCustomer(f.customerId)!.name}, {formatDate(f.date)}
-            </li>
-          ))}
-        </ul>
-      </div>
+    <Panel id="answer" title="Summary from matching reports" subtitle="Sample answer, built from the matching findings">
+      {answer.lines.map((l, i) => (
+        <p key={i} className="text-sm leading-relaxed"><Rich text={l} /></p>
+      ))}
+      <a href="#results" onClick={focusResults} className="mt-3 inline-block text-sm font-medium text-brand underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
+        Based on {total} {total === 1 ? "finding" : "findings"}
+      </a>
     </Panel>
   );
 }
