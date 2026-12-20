@@ -13,6 +13,10 @@ export default function Page() {
         subtitle="Industrility’s service flow today, and the 5 places where knowledge gets lost."
         actions={<Button render={<Link href="/fieldbrain" />}>Open FieldBrain →</Button>}
       />
+      <blockquote className="border-l-2 border-brand pl-4 text-sm">
+        <p>“Your service technicians are the best salespeople you’re not listening to.”</p>
+        <footer className="mt-1 text-xs text-muted-foreground">From the Industrility webinar</footer>
+      </blockquote>
       <FlowMap />
     </div>
   );
