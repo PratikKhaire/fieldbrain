@@ -3,7 +3,6 @@
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback } from "react";
 
-/** URL is the source of truth for role, filters, query and sort (PRD section 11). */
 export function useUrlState() {
   const params = useSearchParams();
   const router = useRouter();

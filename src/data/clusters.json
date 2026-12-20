@@ -7,7 +7,7 @@
     "phrasings": [
       {
         "text": "valve seat worn",
-        "count": 13
+        "count": 14
       },
       {
         "text": "seat erosion on discharge valve",
@@ -15,7 +15,7 @@
       },
       {
         "text": "valve not sealing, seat damaged",
-        "count": 11
+        "count": 10
       },
       {
         "text": "pitting on valve seat",
@@ -121,8 +121,8 @@
         "count": 6
       }
     ],
-    "likelyRootCause": "Carry-over of condensate and fine particulates into the discharge valve after dryer bypass, accelerating seat erosion on NA-350 units running above 85% load.",
-    "recommendedCheck": "Inspect discharge valve seats for pitting or erosion; measure seat wear depth and record it. Replace the valve seat kit if wear exceeds 0.25 mm.",
+    "likelyRootCause": "Wet air after dryer bypass, NA-350s running near full load.",
+    "recommendedCheck": "Measure seat wear; replace the kit above 0.25 mm.",
     "partIds": [
       "part-valve-seat-kit",
       "part-valve-plate",
@@ -244,8 +244,8 @@
         "count": 4
       }
     ],
-    "likelyRootCause": "Lubricant degradation from extended oil-change intervals combined with soft-foot on the motor base, raising bearing load on NA-350 crankcases.",
-    "recommendedCheck": "Record vibration velocity at the main bearing (DE and NDE); if above 4.5 mm/s check oil condition and soft-foot before replacing the bearing.",
+    "likelyRootCause": "Oil changes stretched too long; soft foot on the base.",
+    "recommendedCheck": "Log vibration at DE and NDE; above 4.5 mm/s check oil and soft foot.",
     "partIds": [
       "part-main-bearing",
       "part-crank-bearing",
@@ -358,8 +358,8 @@
         "count": 4
       }
     ],
-    "likelyRootCause": "Angular misalignment after motor replacement or base settling; elastomer inserts age faster in hot compressor rooms.",
-    "recommendedCheck": "Check coupling alignment with a laser tool and inspect the elastomer insert for cracks; replace the insert if any crack is visible.",
+    "likelyRootCause": "Misalignment after motor swaps; inserts age fast in hot rooms.",
+    "recommendedCheck": "Laser-align the coupling; replace the insert if cracked.",
     "partIds": [
       "part-coupling-insert",
       "part-drive-coupling"
@@ -374,11 +374,11 @@
     "phrasings": [
       {
         "text": "oil weep at shaft",
-        "count": 10
+        "count": 9
       },
       {
         "text": "seal leaking",
-        "count": 7
+        "count": 8
       },
       {
         "text": "drip at seal housing",
@@ -466,8 +466,8 @@
         "count": 2
       }
     ],
-    "likelyRootCause": "Dry running during start-up on pumps without flooded suction, damaging mechanical seal faces.",
-    "recommendedCheck": "Check the seal housing for drips during start-up and confirm the suction line is flooded before the pump runs.",
+    "likelyRootCause": "Pumps run dry at start-up when suction isn't flooded.",
+    "recommendedCheck": "Check for drips at start-up; confirm flooded suction.",
     "partIds": [
       "part-shaft-seal",
       "part-gasket-set"
@@ -571,8 +571,8 @@
         "count": 3
       }
     ],
-    "likelyRootCause": "Blocked cooler fins and undersized room ventilation; fan motors on older units cannot keep discharge temperature below the trip point.",
-    "recommendedCheck": "Measure discharge temperature at full load and clean cooler fins; check cooling fan current against nameplate.",
+    "likelyRootCause": "Dirty cooler fins and poor room ventilation.",
+    "recommendedCheck": "Clean cooler fins; check discharge temp at full load.",
     "partIds": [
       "part-cooling-fan",
       "part-pressure-switch",
@@ -588,7 +588,7 @@
     "phrasings": [
       {
         "text": "filter blocked",
-        "count": 14
+        "count": 15
       },
       {
         "text": "intake restricted",
@@ -600,7 +600,7 @@
       },
       {
         "text": "filter overdue",
-        "count": 5
+        "count": 4
       }
     ],
     "confidence": "high",
@@ -689,8 +689,8 @@
         "count": 3
       }
     ],
-    "likelyRootCause": "Filter change intervals not adjusted for dusty plant environments.",
-    "recommendedCheck": "Read dP across the intake filter and replace the filter when it exceeds the limit or is past its interval.",
+    "likelyRootCause": "Filter intervals not shortened for dusty plants.",
+    "recommendedCheck": "Read filter dP; replace when high or overdue.",
     "partIds": [
       "part-oil-filter"
     ],

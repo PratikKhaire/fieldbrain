@@ -71,10 +71,11 @@
     "assetId": "ast-np80-20-6452",
     "customerId": "cus-fjord",
     "component": "Intake",
-    "sentence": "Filter overdue",
+    "sentence": "Filter blocked on suction side",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-01-21"
+    "date": "2026-01-21",
+    "originalSentence": "Filter blokeret på sugesiden"
   },
   {
     "id": "fnd-0008",
@@ -258,10 +259,11 @@
     "assetId": "ast-na350-23-3636",
     "customerId": "cus-alpen",
     "component": "Valves",
-    "sentence": "Valve not sealing, seat damaged",
+    "sentence": "Valve seat worn on discharge side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-02-26"
+    "date": "2026-02-26",
+    "originalSentence": "Sede valvola usurata sul lato mandata"
   },
   {
     "id": "fnd-0025",
@@ -291,10 +293,11 @@
     "assetId": "ast-np80-20-6452",
     "customerId": "cus-fjord",
     "component": "Seal",
-    "sentence": "Oil weep at shaft on pump 2",
+    "sentence": "Seal leaking at NDE",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-03-08"
+    "date": "2026-03-08",
+    "originalSentence": "Tætningen lækker ved NDE"
   },
   {
     "id": "fnd-0028",

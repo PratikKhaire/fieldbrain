@@ -18,13 +18,15 @@ export interface Asset {
   runningHours: number;
 }
 
-export interface Technician { id: string; name: string; seniority: "junior" | "mid" | "senior"; skills: string[] }
+export interface Technician { id: string; name: string; seniority: "junior" | "mid" | "senior"; skills: string[]; region: "india" | "europe" }
 
 export interface ServiceReport {
   id: string; assetId: string; customerId: string; technicianId: string;
   type: ServiceType; date: string;
   summary: string;
   notes: string;
+  // English text when the technician wrote in Danish or Italian.
+  notesEn?: string;
   findingIds: string[];
   partsUsed: { partId: string; action: PartAction; qty: number }[];
   language: "en" | "da" | "it";
@@ -34,6 +36,7 @@ export interface Finding {
   id: string; reportId: string; assetId: string; customerId: string;
   component: string;
   sentence: string;
+  originalSentence?: string;
   severity: Severity;
   clusterId: string | null;
   date: string;

@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
+  assets, technicians, technicianCredit,
   clusters, clusterSummary, computeTrendPct, customerRiskRows, customersAtRisk, DEFAULT_FILTERS, filterFindings,
   findings, getKpis, jobBrief, monthlyCounts, reports,
 } from "@/lib/data";
 
-describe("sample data (PRD section 4)", () => {
+describe("sample data", () => {
   it("has the PRD counts", () => {
     expect(reports).toHaveLength(220);
     expect(findings).toHaveLength(211);
@@ -13,7 +14,12 @@ describe("sample data (PRD section 4)", () => {
     expect(reports.filter((r) => r.findingIds.length === 0)).toHaveLength(40);
   });
   it("puts every finding sentence word for word in its report notes", () => {
-    for (const f of findings) expect(reports.find((r) => r.id === f.reportId)!.notes).toContain(f.sentence);
+    for (const f of findings) {
+      const r = reports.find((x) => x.id === f.reportId)!;
+      expect(r.notesEn ?? r.notes).toContain(f.sentence);
+      if (f.originalSentence) expect(r.notes).toContain(f.originalSentence);
+    }
+    expect(reports.filter((r) => r.language !== "en").length).toBe(3);
   });
   it("stores cluster aggregates that match the findings", () => {
     for (const c of clusters) {
@@ -47,6 +53,27 @@ describe("selectors", () => {
     expect(kpis.find((k) => k.key === "clusters")!.value).toBe(6);
     const pumps = getKpis({ ...DEFAULT_FILTERS, family: "pump" });
     expect(pumps.find((k) => k.key === "findings")!.value).toBe(filterFindings({ ...DEFAULT_FILTERS, family: "pump" }).length);
+  });
+  it("sends Indian technicians to Indian sites and European ones to Europe", () => {
+    const europe = new Set(["cus-alpen", "cus-fjord", "cus-rhein"]);
+    for (const r of reports) {
+      const tech = technicians.find((t) => t.id === r.technicianId)!;
+      expect(tech.region).toBe(europe.has(r.customerId) ? "europe" : "india");
+    }
+  });
+  it("credits technicians only for findings that led to an order", () => {
+    const credit = technicianCredit();
+    expect(credit.reduce((a, c) => a + c.findings, 0)).toBe(211);
+    for (const c of credit) expect(c.orders).toBeLessThanOrEqual(c.findings);
+  });
+  it("filters to the NA-350 pilot", () => {
+    const pilot = filterFindings({ ...DEFAULT_FILTERS, model: "NA-350" });
+    expect(pilot.length).toBeGreaterThan(0);
+    expect(pilot.every((f) => assets.find((a) => a.id === f.assetId)!.model === "NA-350")).toBe(true);
+  });
+  it("shows no KPI delta for the full year", () => {
+    expect(getKpis(DEFAULT_FILTERS).every((k) => k.deltaPct === null)).toBe(true);
+    expect(getKpis({ ...DEFAULT_FILTERS, period: "3m" }).find((k) => k.key === "findings")!.deltaLabel).toBe("vs last quarter");
   });
   it("summarises valve seat wear", () => {
     const s = clusterSummary("valve-seat-wear");

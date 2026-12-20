@@ -3,7 +3,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { ActionItem } from "@/types";
 
-/** Client state that survives reloads (PRD section 11): actions, saved searches, jobs, ticked parts. */
 export interface SavedSearch { id: string; name: string; query: string; params: string; alert: boolean; createdAt: string }
 export interface AppState {
   actions: ActionItem[];

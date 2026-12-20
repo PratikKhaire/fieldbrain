@@ -1,7 +1,3 @@
-/**
- * Seeded sample-data generator (PRD section 4).
- * Run with `npm run gen`. Output is deterministic (faker.seed(42)) and committed to src/data.
- */
 import { faker } from "@faker-js/faker";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -16,7 +12,6 @@ const OUT = join(__dirname, "..", "src", "data");
 const MONTHS = Array.from({ length: 12 }, (_, i) => `2026-${String(i + 1).padStart(2, "0")}`);
 const AS_OF_DAY_DEC = 18; // data is "as of" 2026-12-19; December findings stop on the 18th
 
-// ---------- Fixed lists ----------
 const oem: Oem[] = [{ id: "oem-1", name: "Nordair Compression", families: ["compressor", "pump"] }];
 
 const customers: Customer[] = [
@@ -31,13 +26,14 @@ const customers: Customer[] = [
 ];
 
 const technicians: Technician[] = [
-  { id: "tech-1", name: "Suresh Patil", seniority: "senior", skills: ["compressors", "vibration analysis", "valves"] },
-  { id: "tech-2", name: "Marco Bianchi", seniority: "senior", skills: ["compressors", "pumps", "alignment"] },
-  { id: "tech-3", name: "Priya Nair", seniority: "mid", skills: ["pumps", "seals"] },
-  { id: "tech-4", name: "Jonas Berg", seniority: "mid", skills: ["compressors", "cooling"] },
-  { id: "tech-5", name: "Aman Verma", seniority: "junior", skills: ["filters", "preventive maintenance"] },
-  { id: "tech-6", name: "Sofie Larsen", seniority: "junior", skills: ["pumps", "preventive maintenance"] },
+  { id: "tech-1", name: "Suresh Patil", seniority: "senior", skills: ["compressors", "vibration analysis", "valves"], region: "india" },
+  { id: "tech-2", name: "Marco Bianchi", seniority: "senior", skills: ["compressors", "pumps", "alignment"], region: "europe" },
+  { id: "tech-3", name: "Priya Nair", seniority: "mid", skills: ["pumps", "seals"], region: "india" },
+  { id: "tech-4", name: "Jonas Berg", seniority: "mid", skills: ["compressors", "cooling"], region: "europe" },
+  { id: "tech-5", name: "Aman Verma", seniority: "junior", skills: ["filters", "preventive maintenance"], region: "india" },
+  { id: "tech-6", name: "Sofie Larsen", seniority: "junior", skills: ["pumps", "preventive maintenance"], region: "europe" },
 ];
+const EUROPE = new Set(["cus-alpen", "cus-fjord", "cus-rhein"]);
 
 const parts: Part[] = [
   { id: "part-valve-seat-kit", sku: "NA-VSK-350", name: "Valve seat kit", unitPriceEur: 420, family: "compressor" },
@@ -54,7 +50,6 @@ const parts: Part[] = [
   { id: "part-pressure-switch", sku: "NA-PSW-200", name: "Pressure switch", unitPriceEur: 180, family: "compressor" },
 ];
 
-// Assets per customer: [model, ...]. NA350-24-0187 at Kaveri is the demo job asset.
 const assetPlan: Record<string, string[]> = {
   "cus-kaveri": ["NA-350", "NA-350", "NA-500", "NP-40", "NP-80"],
   "cus-medline": ["NA-350", "NA-200", "NA-350", "NP-40"],
@@ -91,7 +86,6 @@ for (const c of customers) {
 }
 const DEMO_ASSET = assets.find((a) => a.serial === "NA350-24-0187")!;
 
-// ---------- Clusters ----------
 type SevMix = [number, number, number, number]; // low, medium, high, critical
 interface ClusterSpec {
   id: string; name: string; family: EquipmentFamily; component: string;
@@ -118,8 +112,8 @@ const specs: ClusterSpec[] = [
     customerWeights: W({ "cus-kaveri": 4, "cus-medline": 3, "cus-torque": 3, "cus-rhein": 2, "cus-alpen": 2 }),
     suffixes: [" on stage 1 discharge", " at cyl 2", ", approx 0.3 mm wear", " on cylinder head side", " found during teardown", ""],
     partIds: ["part-valve-seat-kit", "part-valve-plate", "part-gasket-set"],
-    likelyRootCause: "Carry-over of condensate and fine particulates into the discharge valve after dryer bypass, accelerating seat erosion on NA-350 units running above 85% load.",
-    recommendedCheck: "Inspect discharge valve seats for pitting or erosion; measure seat wear depth and record it. Replace the valve seat kit if wear exceeds 0.25 mm.",
+    likelyRootCause: "Wet air after dryer bypass, NA-350s running near full load.",
+    recommendedCheck: "Measure seat wear; replace the kit above 0.25 mm.",
     intro: "Opened valve covers on stage 1 and 2.", recommend: ["Recommend valve seat kit replacement at next stop.", "Valve seat kit to be quoted."],
   },
   {
@@ -132,8 +126,8 @@ const specs: ClusterSpec[] = [
     modelQuota: { model: "NA-350", count: 24 },
     suffixes: [" at DE side", ", vibration 7.1 mm/s", " on crankcase", " under full load", " confirmed with stethoscope", ""],
     partIds: ["part-main-bearing", "part-crank-bearing", "part-gasket-set"],
-    likelyRootCause: "Lubricant degradation from extended oil-change intervals combined with soft-foot on the motor base, raising bearing load on NA-350 crankcases.",
-    recommendedCheck: "Record vibration velocity at the main bearing (DE and NDE); if above 4.5 mm/s check oil condition and soft-foot before replacing the bearing.",
+    likelyRootCause: "Oil changes stretched too long; soft foot on the base.",
+    recommendedCheck: "Log vibration at DE and NDE; above 4.5 mm/s check oil and soft foot.",
     intro: "Checked crankcase and running gear.", recommend: ["Recommend main bearing replacement within 4 weeks.", "Oil sample taken for analysis."],
   },
   {
@@ -146,8 +140,8 @@ const specs: ClusterSpec[] = [
     modelQuota: { model: "NA-350", count: 11 },
     suffixes: [", abnormal vibration observed at DE", " on motor side", ", needs alignment check", " after 9k running hours", ""],
     partIds: ["part-coupling-insert", "part-drive-coupling"],
-    likelyRootCause: "Angular misalignment after motor replacement or base settling; elastomer inserts age faster in hot compressor rooms.",
-    recommendedCheck: "Check coupling alignment with a laser tool and inspect the elastomer insert for cracks; replace the insert if any crack is visible.",
+    likelyRootCause: "Misalignment after motor swaps; inserts age fast in hot rooms.",
+    recommendedCheck: "Laser-align the coupling; replace the insert if cracked.",
     intro: "Inspected drive assembly.", recommend: ["Recommend replacing coupling within 4 weeks.", "Coupling insert to be ordered."],
   },
   {
@@ -159,8 +153,8 @@ const specs: ClusterSpec[] = [
     customerWeights: W({ "cus-bluewave": 4, "cus-fjord": 3, "cus-alpen": 2 }),
     suffixes: [" on pump 2", ", approx 3 drops/min", " at NDE", " after restart", ""],
     partIds: ["part-shaft-seal", "part-gasket-set"],
-    likelyRootCause: "Dry running during start-up on pumps without flooded suction, damaging mechanical seal faces.",
-    recommendedCheck: "Check the seal housing for drips during start-up and confirm the suction line is flooded before the pump runs.",
+    likelyRootCause: "Pumps run dry at start-up when suction isn't flooded.",
+    recommendedCheck: "Check for drips at start-up; confirm flooded suction.",
     intro: "Inspected pump and seal area.", recommend: ["Recommend shaft seal replacement.", "Seal kit to be quoted."],
   },
   {
@@ -172,8 +166,8 @@ const specs: ClusterSpec[] = [
     customerWeights: W({ "cus-torque": 3, "cus-silkline": 3, "cus-kaveri": 2 }),
     suffixes: [", 108 °C measured", " in afternoon shift", ", cooler fins dirty", " twice this week", ""],
     partIds: ["part-cooling-fan", "part-pressure-switch", "part-air-filter"],
-    likelyRootCause: "Blocked cooler fins and undersized room ventilation; fan motors on older units cannot keep discharge temperature below the trip point.",
-    recommendedCheck: "Measure discharge temperature at full load and clean cooler fins; check cooling fan current against nameplate.",
+    likelyRootCause: "Dirty cooler fins and poor room ventilation.",
+    recommendedCheck: "Clean cooler fins; check discharge temp at full load.",
     intro: "Checked cooling circuit and temperatures.", recommend: ["Recommend cooler cleaning and fan check.", "Customer to improve room ventilation."],
   },
   {
@@ -185,8 +179,8 @@ const specs: ClusterSpec[] = [
     customerWeights: W({ "cus-bluewave": 3, "cus-silkline": 3, "cus-alpen": 2 }),
     suffixes: [" on suction side", ", changed on site", " (last change 14 months ago)", ""],
     partIds: ["part-oil-filter"],
-    likelyRootCause: "Filter change intervals not adjusted for dusty plant environments.",
-    recommendedCheck: "Read dP across the intake filter and replace the filter when it exceeds the limit or is past its interval.",
+    likelyRootCause: "Filter intervals not shortened for dusty plants.",
+    recommendedCheck: "Read filter dP; replace when high or overdue.",
     intro: "Routine check of pump intake.", recommend: ["Filter replaced.", "Advised customer to shorten filter interval."],
   },
 ];
@@ -206,7 +200,6 @@ const unclusteredSentences: { component: string; sentence: string; family: Equip
   { component: "Belt guard", sentence: "Belt guard rattling, one screw missing", family: "compressor" },
 ];
 
-// ---------- Helpers ----------
 const pickWeighted = <T,>(items: T[], weights: number[]): T =>
   faker.helpers.weightedArrayElement(items.map((value, i) => ({ value, weight: weights[i] })).filter((x) => x.weight > 0));
 const sevs: Severity[] = ["low", "medium", "high", "critical"];
@@ -216,14 +209,12 @@ const dayIn = (monthIdx: number) => {
   return `${MONTHS[monthIdx]}-${String(faker.number.int({ min: 1, max: maxDay })).padStart(2, "0")}`;
 };
 
-// ---------- Findings ----------
 interface DraftFinding { clusterId: string | null; spec?: ClusterSpec; asset: Asset; date: string; sentence: string; component: string; severity: Severity }
 const drafts: DraftFinding[] = [];
 
 for (const spec of specs) {
   const total = spec.months.reduce((a, b) => a + b, 0);
   const famAssets = assets.filter((a) => a.family === spec.family);
-  // Model quota: first N findings on the quota model, the rest on other models of the family.
   const quotaFlags = Array.from({ length: total }, (_, i) => (spec.modelQuota ? i < spec.modelQuota.count : null));
   const shuffledFlags = faker.helpers.shuffle(quotaFlags);
   let idx = 0;
@@ -245,7 +236,6 @@ for (let i = 0; i < 20; i++) {
   drafts.push({ clusterId: null, asset, date: dayIn(faker.number.int({ min: 0, max: 11 })), sentence: u.sentence, component: u.component, severity: pickWeighted(sevs, [0.6, 0.35, 0.05, 0]) });
 }
 
-// ---------- Pack findings into 180 reports (1 to 3 findings each) ----------
 const REPORTS_WITH_FINDINGS = 180;
 const order = faker.helpers.shuffle(drafts.map((_, i) => i));
 interface DraftReport { asset: Asset; date: string; findings: DraftFinding[] }
@@ -265,15 +255,13 @@ for (const f of extra) {
     open.filter((r) => r.asset.family === f.asset.family),
   ].find((c) => c.length)!;
   const target = faker.helpers.arrayElement(candidates);
-  // Join the existing visit: same asset and date as the report.
   f.asset = target.asset;
   f.date = target.date;
   target.findings.push(f);
 }
 
-// ---------- Build reports ----------
-const techFor = (family: EquipmentFamily) =>
-  faker.helpers.arrayElement(technicians.filter((t) => t.skills.some((s) => s === `${family}s`) || t.seniority === "junior"));
+const techFor = (asset: Asset) =>
+  faker.helpers.arrayElement(technicians.filter((t) => t.region === (EUROPE.has(asset.customerId) ? "europe" : "india")));
 const typeForFindings: ServiceType[] = ["inspection", "preventive", "repair"];
 const cleanTypes: ServiceType[] = ["preventive", "inspection", "commissioning", "sales_walkthrough"];
 const closings = ["Customer informed.", "Discussed with maintenance head.", "Unit returned to service.", "Photos attached in FieldPro.", "Customer signed off."];
@@ -283,7 +271,7 @@ interface Built { report: Omit<ServiceReport, "id" | "findingIds">; findings: Dr
 const built: Built[] = [];
 
 for (const r of draftReports) {
-  const tech = techFor(r.asset.family);
+  const tech = techFor(r.asset);
   const lead = r.findings[0];
   const intro = lead.spec ? lead.spec.intro : "General inspection of unit and auxiliaries.";
   const sentences = [intro, ...r.findings.map((f) => `${f.sentence}.`)];
@@ -303,7 +291,7 @@ for (const r of draftReports) {
 for (let i = 0; i < 40; i++) {
   const asset = faker.helpers.arrayElement(assets);
   const type = faker.helpers.arrayElement(cleanTypes);
-  const tech = techFor(asset.family);
+  const tech = techFor(asset);
   const notes = [
     type === "commissioning" ? "Commissioning checks completed." : type === "sales_walkthrough" ? "Walkthrough with plant team for upgrade options." : "Routine check of unit, oil and filters.",
     "No abnormal noise or vibration.", "All parameters within limits.", faker.helpers.arrayElement(closings),
@@ -326,7 +314,36 @@ built.forEach((b, i) => {
   reports.push({ id: reportId, ...b.report, findingIds });
 });
 
-// ---------- Cluster aggregates (computed from findings) ----------
+// Three single-finding visits are rewritten in the technician's language, with the English kept alongside.
+const translated: { customerId: string; clusterId: string; language: "da" | "it"; en: [string, string, string, string]; local: [string, string, string, string] }[] = [
+  {
+    customerId: "cus-fjord", clusterId: "shaft-seal-leak", language: "da",
+    en: ["Inspected pump and seal area.", "Seal leaking at NDE", "Recommend shaft seal replacement.", "Customer informed."],
+    local: ["Inspiceret pumpe og tætningsområde.", "Tætningen lækker ved NDE", "Anbefaler udskiftning af akseltætning.", "Kunden er informeret."],
+  },
+  {
+    customerId: "cus-fjord", clusterId: "filter-clogging", language: "da",
+    en: ["Routine check of pump intake.", "Filter blocked on suction side", "Filter replaced.", "Customer signed off."],
+    local: ["Rutinetjek af pumpeindtag.", "Filter blokeret på sugesiden", "Filter udskiftet.", "Kunden har kvitteret."],
+  },
+  {
+    customerId: "cus-alpen", clusterId: "valve-seat-wear", language: "it",
+    en: ["Opened valve covers on stage 1 and 2.", "Valve seat worn on discharge side", "Recommend valve seat kit replacement.", "Customer informed."],
+    local: ["Aperti i coperchi valvole, stadio 1 e 2.", "Sede valvola usurata sul lato mandata", "Consigliata sostituzione del kit sede valvola.", "Cliente informato."],
+  },
+];
+for (const t of translated) {
+  const report = reports.find((r) => r.customerId === t.customerId && r.language === "en" && r.findingIds.length === 1 &&
+    findings.find((f) => f.id === r.findingIds[0])!.clusterId === t.clusterId);
+  if (!report) throw new Error(`No ${t.clusterId} report at ${t.customerId} to translate`);
+  const finding = findings.find((f) => f.id === report.findingIds[0])!;
+  finding.sentence = t.en[1];
+  finding.originalSentence = t.local[1];
+  report.language = t.language;
+  report.notesEn = `${t.en[0]} ${t.en[1]}. ${t.en[2]} ${t.en[3]}`;
+  report.notes = `${t.local[0]} ${t.local[1]}. ${t.local[2]} ${t.local[3]}`;
+}
+
 const clusters: Cluster[] = specs.map((s) => {
   const fs = findings.filter((f) => f.clusterId === s.id);
   const monthlyCounts = MONTHS.map((month) => ({ month, count: fs.filter((f) => f.date.startsWith(month)).length }));
@@ -342,7 +359,6 @@ const clusters: Cluster[] = specs.map((s) => {
   };
 });
 
-// ---------- Jobs ----------
 const jobAsset = (customerId: string, model: string) => assets.find((a) => a.customerId === customerId && a.model === model)!;
 const jobs: Job[] = [
   { id: "job-1", assetId: DEMO_ASSET.id, technicianId: "tech-5", date: "2026-12-20T10:00:00", type: "inspection", supervisorNote: "Customer reports intermittent vibration.", status: "assigned" },
@@ -350,7 +366,6 @@ const jobs: Job[] = [
   { id: "job-3", assetId: jobAsset("cus-alpen", "NP-40").id, technicianId: "tech-6", date: "2026-12-23T14:00:00", type: "inspection", supervisorNote: "Operator noticed a drip under the pump.", status: "assigned" },
 ];
 
-// ---------- Write ----------
 mkdirSync(OUT, { recursive: true });
 const write = (name: string, data: unknown) => writeFileSync(join(OUT, `${name}.json`), JSON.stringify(data, null, 2) + "\n");
 write("oem", oem);

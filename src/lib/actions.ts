@@ -15,7 +15,6 @@ export const ACTION_VERB: Record<ActionItem["kind"], string> = {
   notify_customer: "Notify customers",
 };
 
-/** Toast text after saving an action, e.g. "Sales task created for Kaveri Foods · owner Rohan". */
 export function actionToast(a: Pick<ActionItem, "kind" | "clusterId" | "customerId" | "owner">): string {
   const target = a.customerId ? getCustomer(a.customerId)?.name : getCluster(a.clusterId)?.name;
   const first = a.owner.split(" ")[0];

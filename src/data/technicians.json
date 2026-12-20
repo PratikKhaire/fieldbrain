@@ -7,7 +7,8 @@
       "compressors",
       "vibration analysis",
       "valves"
-    ]
+    ],
+    "region": "india"
   },
   {
     "id": "tech-2",
@@ -17,7 +18,8 @@
       "compressors",
       "pumps",
       "alignment"
-    ]
+    ],
+    "region": "europe"
   },
   {
     "id": "tech-3",
@@ -26,7 +28,8 @@
     "skills": [
       "pumps",
       "seals"
-    ]
+    ],
+    "region": "india"
   },
   {
     "id": "tech-4",
@@ -35,7 +38,8 @@
     "skills": [
       "compressors",
       "cooling"
-    ]
+    ],
+    "region": "europe"
   },
   {
     "id": "tech-5",
@@ -44,7 +48,8 @@
     "skills": [
       "filters",
       "preventive maintenance"
-    ]
+    ],
+    "region": "india"
   },
   {
     "id": "tech-6",
@@ -53,6 +58,7 @@
     "skills": [
       "pumps",
       "preventive maintenance"
-    ]
+    ],
+    "region": "europe"
   }
 ]
