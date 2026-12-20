@@ -4,7 +4,6 @@ import { formatPct, SEVERITY_LABEL } from "@/lib/format";
 import { SEVERITIES } from "@/lib/data";
 import type { Severity } from "@/types";
 
-/** Trend with arrow + sign + colour (colour is never the only signal). Rising = risk red, falling = ok green. */
 export function TrendBadge({ pct, className, suffix }: { pct: number; className?: string; suffix?: string }) {
   const Icon = pct > 0 ? ArrowUpRight : pct < 0 ? ArrowDownRight : ArrowRight;
   return (
@@ -34,7 +33,6 @@ export function SeverityBadge({ severity, className }: { severity: Severity; cla
 
 const SEV_BAR: Record<Severity, string> = { critical: "bg-risk-high", high: "bg-risk-high/60", medium: "bg-risk-med", low: "bg-muted-foreground/40" };
 
-/** Stacked mini bar of severity counts, with a text summary for screen readers and a title on hover. */
 export function SeverityMixBar({ counts, className }: { counts: Record<Severity, number>; className?: string }) {
   const total = SEVERITIES.reduce((a, s) => a + counts[s], 0);
   const label = [...SEVERITIES].reverse().filter((s) => counts[s]).map((s) => `${counts[s]} ${SEVERITY_LABEL[s].toLowerCase()}`).join(", ");

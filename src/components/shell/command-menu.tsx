@@ -2,16 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { useTheme } from "next-themes";
-import { Brain, Briefcase, Map, Moon, Search, UserRound, Layers } from "lucide-react";
+import { Brain, Briefcase, Map, Search, Layers } from "lucide-react";
 import { Command, CommandDialog, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList, CommandSeparator } from "@/components/ui/command";
 import { clusters, jobs, getAsset, getCustomer } from "@/lib/data";
-import { ROLES } from "@/lib/roles";
 
-/** ⌘K / Ctrl+K: go to any screen or cluster, switch role, toggle theme, or ask a question. */
 export function CommandMenu({ open, onOpenChange }: { open: boolean; onOpenChange: (o: boolean) => void }) {
   const router = useRouter();
-  const { resolvedTheme, setTheme } = useTheme();
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -28,9 +24,9 @@ export function CommandMenu({ open, onOpenChange }: { open: boolean; onOpenChang
   const go = (href: string) => { onOpenChange(false); setQuery(""); router.push(href); };
 
   return (
-    <CommandDialog open={open} onOpenChange={onOpenChange} title="Command menu" description="Go to a screen or cluster, switch role or toggle theme">
+    <CommandDialog open={open} onOpenChange={onOpenChange} title="Command menu" description="Go to a screen or cluster">
       <Command>
-        <CommandInput placeholder="Type a screen, cluster, role or question…" value={query} onValueChange={setQuery} />
+        <CommandInput placeholder="Go to a screen or cluster…" value={query} onValueChange={setQuery} />
         <CommandList>
           <CommandEmpty>
             <button type="button" className="text-sm underline" onClick={() => go(`/fieldbrain/ask?q=${encodeURIComponent(query)}`)}>Ask FieldBrain “{query}”</button>
@@ -53,15 +49,6 @@ export function CommandMenu({ open, onOpenChange }: { open: boolean; onOpenChang
             {clusters.map((c) => (
               <CommandItem key={c.id} onSelect={() => go(`/fieldbrain/clusters/${c.id}`)}><Layers aria-hidden /> {c.name}</CommandItem>
             ))}
-          </CommandGroup>
-          <CommandSeparator />
-          <CommandGroup heading="Switch role">
-            {ROLES.map((r) => (
-              <CommandItem key={r.id} value={`role ${r.label}`} onSelect={() => go(`/fieldbrain?role=${r.id}`)}><UserRound aria-hidden /> View as {r.label}</CommandItem>
-            ))}
-          </CommandGroup>
-          <CommandGroup heading="Theme">
-            <CommandItem onSelect={() => { setTheme(resolvedTheme === "dark" ? "light" : "dark"); onOpenChange(false); }}><Moon aria-hidden /> Toggle light / dark theme</CommandItem>
           </CommandGroup>
         </CommandList>
       </Command>

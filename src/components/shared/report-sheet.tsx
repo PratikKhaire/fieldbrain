@@ -26,9 +26,15 @@ function ReportBody({ reportId, highlight }: { reportId: string; highlight?: str
       </dl>
       <section aria-labelledby={`notes-${report.id}`}>
         <h3 id={`notes-${report.id}`} className="mb-1 text-sm font-semibold">Technician notes</h3>
-        <p className="rounded-lg border bg-muted/40 p-3 text-sm leading-relaxed">
-          <Highlight text={report.notes} terms={highlight ? [highlight] : []} />
+        <p className="rounded-lg border bg-muted/40 p-3 text-sm leading-relaxed" lang={report.language}>
+          {report.notesEn ? report.notes : <Highlight text={report.notes} terms={highlight ? [highlight] : []} />}
         </p>
+        {report.notesEn ? (
+          <div className="mt-2 rounded-lg border p-3 text-sm leading-relaxed">
+            <p className="mb-1 text-[11px] font-medium tracking-wide text-muted-foreground uppercase">Translated from {report.language === "da" ? "Danish" : "Italian"}</p>
+            <Highlight text={report.notesEn} terms={highlight ? [highlight] : []} />
+          </div>
+        ) : null}
       </section>
       <section aria-labelledby={`findings-${report.id}`}>
         <h3 id={`findings-${report.id}`} className="mb-1 text-sm font-semibold">Findings ({report.findingIds.length})</h3>
@@ -71,7 +77,6 @@ function ReportHeader({ reportId }: { reportId: string }) {
   );
 }
 
-/** Controlled report sheet (PRD component: reportId, open, onClose). */
 export function ReportSheet({ reportId, open, onClose, highlight }: { reportId: string | null; open: boolean; onClose: () => void; highlight?: string }) {
   return (
     <Sheet open={open} onOpenChange={(o) => { if (!o) onClose(); }}>
@@ -82,7 +87,7 @@ export function ReportSheet({ reportId, open, onClose, highlight }: { reportId: 
   );
 }
 
-/** "Open report" button that owns its sheet, so Esc returns focus to this button. */
+// Each button owns its sheet so Esc returns focus to the button that opened it.
 export function OpenReportButton({ reportId, highlight, className, label = "Open report" }: { reportId: string; highlight?: string; className?: string; label?: string }) {
   const [open, setOpen] = useState(false);
   return (

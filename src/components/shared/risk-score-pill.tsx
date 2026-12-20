@@ -4,7 +4,6 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { RISK_HIGH, RISK_THRESHOLD, type RiskBreakdown } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
-/** 0-100 risk pill: red >= 75, amber 60-74. Tooltip shows the 4 weighted parts. */
 export function RiskScorePill({ score, breakdown, className }: { score: number; breakdown: RiskBreakdown; className?: string }) {
   const tone = score >= RISK_HIGH ? "bg-risk-high/15 text-risk-high border-risk-high/30" : score >= RISK_THRESHOLD ? "bg-risk-med/15 text-risk-med border-risk-med/30" : "bg-muted text-muted-foreground border-border";
   const level = score >= RISK_HIGH ? "high risk" : score >= RISK_THRESHOLD ? "at risk" : "low risk";

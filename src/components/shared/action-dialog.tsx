@@ -18,10 +18,6 @@ const DEFAULT_OWNER: Record<Kind, string> = {
 };
 const plusDays = (iso: string, d: number) => new Date(Date.parse(iso) + d * 86_400_000).toISOString().slice(0, 10);
 
-/**
- * Button + dialog to create an action (owner prefilled with the account owner, due date, note).
- * Save adds it to the persisted "Open actions" list and shows a toast.
- */
 export function ActionDialog({ kind, clusterId, customerId, children, title, variant = "outline", size = "sm", className, ownerOverride }: {
   kind: Kind; clusterId: string; customerId?: string; children: ReactNode; title?: string;
   variant?: "default" | "outline" | "secondary" | "ghost"; size?: "sm" | "default" | "xs"; className?: string; ownerOverride?: string;
