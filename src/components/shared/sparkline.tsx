@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 
+/** Tiny SVG trend line (fixed size, so no layout shift). */
 export function Sparkline({ data, className, label, rising }: { data: { count: number }[]; className?: string; label?: string; rising?: boolean }) {
   const w = 96, h = 28, pad = 2;
   const max = Math.max(1, ...data.map((d) => d.count));

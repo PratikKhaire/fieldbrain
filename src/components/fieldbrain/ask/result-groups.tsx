@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { Panel } from "@/components/shared/panel";
 import { Button } from "@/components/ui/button";
 import { SourceSentence } from "@/components/shared/source-sentence";
@@ -13,12 +12,8 @@ function Group({ group, highlight }: { group: ResultGroup; highlight: string[] }
   const [all, setAll] = useState(false);
   const shown = all ? group.results : group.results.slice(0, PREVIEW);
   return (
-    <Panel id={`grp-${group.clusterId}`} title={<>{group.name} <span className="text-sm font-normal text-muted-foreground tabular-nums">({group.results.length} findings)</span></>}
-      actions={group.clusterId !== UNCLASSIFIED ? (
-        <Link href={`/fieldbrain/clusters/${group.clusterId}`} className="text-sm font-medium text-brand underline-offset-4 hover:underline focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
-          Open cluster<span className="sr-only"> {group.name}</span>
-        </Link>
-      ) : undefined}>
+    <Panel id={`grp-${group.clusterId}`} title={<>{group.name} <span className="text-sm font-normal text-muted-foreground">({group.results.length})</span></>}
+      expandHref={group.clusterId !== UNCLASSIFIED ? `/fieldbrain/clusters/${group.clusterId}` : undefined} expandLabel={`Open cluster ${group.name}`}>
       <ul>
         {shown.map((r) => (
           <SourceSentence key={r.finding.id} finding={r.finding} highlight={highlight.length ? highlight : r.terms} />

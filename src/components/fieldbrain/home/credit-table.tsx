@@ -7,7 +7,7 @@ import { Section } from "./section";
 export function CreditTable({ list, focus }: { list: Finding[]; focus: string | null }) {
   const rows = technicianCredit(list);
   return (
-    <Section id="credit" title="Findings that became orders" subtitle="Per technician: findings whose visit ordered or replaced the cluster’s parts" focusKeys={["reports"]} focus={focus}>
+    <Section id="credit" title="Findings that became orders" subtitle="Per technician: findings whose visit ordered or replaced the cluster’s parts" focusKeys={["reports"]} focus={focus} className="md:col-span-2 lg:col-span-4">
       {rows.length === 0 ? <p className="text-sm text-muted-foreground">No findings for these filters.</p> : (
         <RTable caption="Findings that became orders, per technician">
           <RHead>

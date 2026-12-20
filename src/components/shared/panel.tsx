@@ -1,8 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { Maximize2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+/** Design-system card: white, 22px radius, no border, title row with optional round expand link. */
 export function Panel({ title, subtitle, expandHref, expandLabel, actions, children, className, id, headingLevel = 2, bodyClassName }: {
   title?: ReactNode; subtitle?: ReactNode; expandHref?: string; expandLabel?: string; actions?: ReactNode;
   children: ReactNode; className?: string; id?: string; headingLevel?: 2 | 3; bodyClassName?: string;
@@ -10,12 +11,12 @@ export function Panel({ title, subtitle, expandHref, expandLabel, actions, child
   const H = headingLevel === 2 ? "h2" : "h3";
   const headingId = id ? `${id}-title` : undefined;
   return (
-    <section id={id} aria-labelledby={title ? headingId : undefined} className={cn("flex min-w-0 flex-col rounded-xl border bg-card p-4 text-card-foreground sm:p-5", className)}>
+    <section id={id} aria-labelledby={title ? headingId : undefined} className={cn("flex min-w-0 flex-col rounded-[22px] bg-card p-5 text-card-foreground", className)}>
       {title || actions || expandHref ? (
-        <div className="mb-3 flex flex-wrap items-start justify-between gap-3">
-          <div className="min-w-[12rem] flex-1">
-            {title ? <H id={headingId} className="text-base font-semibold tracking-tight">{title}</H> : null}
-            {subtitle ? <p className="mt-0.5 text-xs text-muted-foreground">{subtitle}</p> : null}
+        <div className="mb-4 flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            {title ? <H id={headingId} className="text-[17px] leading-tight font-medium tracking-tight">{title}</H> : null}
+            {subtitle ? <p className="mt-1 text-xs text-muted-foreground">{subtitle}</p> : null}
           </div>
           <div className="flex shrink-0 items-center gap-2">
             {actions}
@@ -28,24 +29,42 @@ export function Panel({ title, subtitle, expandHref, expandLabel, actions, child
   );
 }
 
+/** Round grey "expand" button from the design (top-right of every card). */
 export function ExpandLink({ href, label }: { href: string; label: string }) {
   return (
     <Link href={href} aria-label={label} title={label}
-      className="grid size-8 place-items-center rounded-lg border text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
-      <ArrowUpRight aria-hidden className="size-4" />
+      className="grid size-8 place-items-center rounded-full bg-surface text-muted-foreground transition-colors hover:bg-foreground hover:text-background focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none">
+      <Maximize2 aria-hidden className="size-3.5" />
     </Link>
   );
 }
 
+/** Round grey icon tile (list rows in the design's "Active projects"). */
 export function IconCircle({ children, className }: { children: ReactNode; className?: string }) {
-  return <span aria-hidden className={cn("grid size-9 shrink-0 place-items-center rounded-lg border bg-muted text-foreground [&_svg]:size-4", className)}>{children}</span>;
+  return <span aria-hidden className={cn("grid size-9 shrink-0 place-items-center rounded-full border border-border bg-card text-foreground [&_svg]:size-4", className)}>{children}</span>;
 }
 
-export function ProgressLine({ value, tone = "brand", label }: { value: number; tone?: "brand" | "ok" | "risk" | "med"; label: string }) {
-  const color = { brand: "bg-brand", ok: "bg-ok", risk: "bg-risk-high", med: "bg-risk-med" }[tone];
+/** Thin progress line (design's project progress) — value 0..1. */
+export function ProgressLine({ value, tone = "highlight", label }: { value: number; tone?: "highlight" | "ok" | "risk" | "ink"; label: string }) {
+  const color = { highlight: "bg-highlight", ok: "bg-ok", risk: "bg-risk-high", ink: "bg-foreground" }[tone];
   return (
-    <div role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(value * 100)} className="h-1.5 w-full overflow-hidden rounded-full bg-surface">
+    <div role="meter" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(value * 100)} className="h-1 w-full overflow-hidden rounded-full bg-surface">
       <div className={cn("h-full rounded-full", color)} style={{ width: `${Math.max(0, Math.min(1, value)) * 100}%` }} />
     </div>
   );
+}
+
+/** Initials avatar (we have no real photos), optional yellow ring for the highlighted one. */
+export function InitialsAvatar({ name, highlighted, className }: { name: string; highlighted?: boolean; className?: string }) {
+  const initials = name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]!.toUpperCase()).join("");
+  return (
+    <span aria-hidden className={cn("grid size-11 shrink-0 place-items-center rounded-full border-2 border-card bg-surface text-xs font-semibold text-foreground", highlighted && "bg-highlight ring-2 ring-highlight ring-offset-2 ring-offset-card", className)}>
+      {initials}
+    </span>
+  );
+}
+
+/** Yellow pill tooltip/label used on charts and avatars. */
+export function HighlightPill({ children, className }: { children: ReactNode; className?: string }) {
+  return <span className={cn("inline-flex items-center rounded-lg bg-highlight px-2.5 py-1 text-xs font-semibold text-highlight-foreground tabular-nums shadow-sm", className)}>{children}</span>;
 }

@@ -13,7 +13,7 @@ export const FILTER_LABELS: { key: keyof SearchFilters; title: string }[] = [
 function Group({ title, options, selected, onToggle }: { title: string; options: FacetOption[]; selected?: string; onToggle: (v: string) => void }) {
   return (
     <fieldset className="space-y-1">
-      <legend className="mb-2 text-sm font-semibold">{title}</legend>
+      <legend className="mb-2 text-[13px] font-medium">{title}</legend>
       <ul className="flex flex-col gap-1">
         {options.map((o) => {
           const on = selected === o.value;
@@ -24,12 +24,12 @@ function Group({ title, options, selected, onToggle }: { title: string; options:
                 aria-pressed={on}
                 onClick={() => onToggle(o.value)}
                 className={cn(
-                  "flex w-full items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-left text-sm hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
-                  on && "bg-brand font-medium text-brand-foreground hover:bg-brand",
+                  "flex w-full items-center justify-between gap-2 rounded-full px-3 py-1.5 text-left text-sm hover:bg-surface focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none",
+                  on && "bg-foreground font-medium text-background hover:bg-foreground",
                 )}
               >
                 <span>{o.label}</span>
-                <span className={cn("text-xs tabular-nums", on ? "text-brand-foreground/80" : "text-muted-foreground")}>{o.count}</span>
+                <span className={cn("rounded-full px-2 py-0.5 text-xs tabular-nums", on ? "bg-background/20 text-background" : "bg-surface text-muted-foreground")}>{o.count}</span>
               </button>
             </li>
           );

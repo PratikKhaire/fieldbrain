@@ -23,12 +23,12 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   if (!c) notFound();
   const s = clusterSummary(id);
   const stats = [
-    ["Findings", formatNumber(s.findings.length), "findings"],
-    ["Customers affected", formatNumber(s.customersAffected), "customers"],
-    ["Assets affected", formatNumber(s.assetsAffected), "assets"],
-    ["Estimated parts value", formatEur(s.estimatedPartsValueEur), null],
-  ] as const;
-  const tag = "inline-flex h-6 items-center rounded border px-2 text-xs font-medium";
+    ["Findings", formatNumber(s.findings.length)],
+    ["Customers affected", formatNumber(s.customersAffected)],
+    ["Assets affected", formatNumber(s.assetsAffected)],
+    ["Estimated parts value", formatEur(s.estimatedPartsValueEur)],
+  ];
+  const chip = "inline-flex h-7 items-center rounded-full bg-surface px-3 text-xs font-medium";
   return (
     <div className="space-y-3">
       <header className="space-y-2">
@@ -41,11 +41,11 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
             <li aria-current="page" className="text-foreground">{c.name}</li>
           </ol>
         </nav>
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{c.name}</h1>
+        <h1 className="text-[28px] leading-tight font-medium tracking-tight sm:text-[34px]">{c.name}</h1>
         <div className="flex flex-wrap items-center gap-2 text-sm">
-          <span className={tag}>{capitalize(c.family)}</span>
-          <span className={tag}>{capitalize(c.component)}</span>
-          <span className={tag}>{capitalize(c.confidence)} confidence</span>
+          <span className={chip}>{capitalize(c.family)}</span>
+          <span className={chip}>{capitalize(c.component)}</span>
+          <span className={chip}>{capitalize(c.confidence)} confidence</span>
           <TrendBadge pct={s.trendPct} suffix="vs last quarter" />
         </div>
       </header>
@@ -53,30 +53,33 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
       <ActionBar clusterId={id} />
 
       <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        {stats.map(([label, value, unit]) => (
-          <div key={label} className="rounded-xl border bg-card p-4">
+        {stats.map(([label, value]) => (
+          <div key={label} className="rounded-[22px] bg-card p-5">
             <dt className="text-sm text-muted-foreground">{label}</dt>
-            <dd className="mt-1.5 text-2xl leading-none font-semibold tracking-tight tabular-nums">
-              {value}{unit ? <span className="ml-1.5 text-sm font-normal text-muted-foreground">{unit}</span> : null}
-            </dd>
+            <dd className="mt-2 text-[32px] leading-none font-medium tracking-tight tabular-nums">{value}</dd>
           </div>
         ))}
       </dl>
 
-      <TrendChart
-        name={c.name}
-        monthly={c.monthlyCounts}
-        byCustomer={s.findings.length >= SPLIT_MIN_FINDINGS ? clusterMonthlyByCustomer(id) : undefined}
-      />
-      <EvidenceList findings={s.findings} terms={c.phrasings.map((p) => p.text)} />
-      <Panel id="phr" title="How technicians described it" bodyClassName="space-y-4">
-        <PhrasingList phrasings={c.phrasings} />
-        <p className="text-sm text-muted-foreground">Same part, same failure, {c.phrasings.length} different ways of writing it.</p>
-        <ExpertControls name={c.name} others={clusters.filter((o) => o.id !== id).map((o) => ({ id: o.id, name: o.name }))} />
-      </Panel>
+      <div className="grid gap-3 lg:grid-cols-12">
+        <div className="lg:col-span-8">
+          <TrendChart
+            name={c.name}
+            monthly={c.monthlyCounts}
+            byCustomer={s.findings.length >= SPLIT_MIN_FINDINGS ? clusterMonthlyByCustomer(id) : undefined}
+          />
+        </div>
+        <Panel id="phr" title="How technicians described it" className="lg:col-span-4" bodyClassName="space-y-4">
+          <PhrasingList phrasings={c.phrasings} />
+          <p className="text-sm text-muted-foreground">Same part, same failure, {c.phrasings.length} different ways of writing it.</p>
+          <ExpertControls name={c.name} phrasings={c.phrasings.map((p) => p.text)} others={clusters.filter((o) => o.id !== id).map((o) => ({ id: o.id, name: o.name }))} />
+        </Panel>
+      </div>
+
       <RootCauseCard clusterId={id} rootCause={c.likelyRootCause} check={c.recommendedCheck} model={topModel(s.findings)} />
       <CustomerRiskTable rows={clusterCustomers(id)} clusterId={id} />
       <PartsBar usage={clusterPartUsage(id)} />
+      <EvidenceList findings={s.findings} terms={c.phrasings.map((p) => p.text)} />
       <OpenActions clusterId={id} />
     </div>
   );

@@ -7,15 +7,17 @@ import { getCluster, getCustomer } from "@/lib/data";
 import { formatDate } from "@/lib/format";
 import { useStore } from "@/lib/store";
 
+/** "Open actions (n)": actions created from dialogs, persisted in localStorage. */
 export function OpenActions({ clusterId }: { clusterId?: string }) {
   const { state, hydrated, toggleActionDone } = useStore();
   const list = state.actions.filter((a) => !clusterId || a.clusterId === clusterId);
   const open = list.filter((a) => a.status === "open").length;
-  if (!hydrated || list.length === 0) return null;
   return (
-    <section aria-labelledby="open-actions" className="rounded-xl border bg-card p-4 sm:p-5">
-      <h2 id="open-actions" className="text-base font-semibold tracking-tight">Open actions ({open})</h2>
-      {(
+    <section aria-labelledby="open-actions" className="rounded-[22px] bg-card p-5">
+      <h2 id="open-actions" className="text-[17px] font-medium tracking-tight">Open actions ({hydrated ? open : 0})</h2>
+      {!hydrated ? null : list.length === 0 ? (
+        <p className="mt-2 text-sm text-muted-foreground">No actions yet. Use an action button above to assign an owner or create a task.</p>
+      ) : (
         <ul className="mt-3 divide-y">
           {list.map((a) => (
             <li key={a.id} className="flex flex-wrap items-center justify-between gap-2 py-2 text-sm">

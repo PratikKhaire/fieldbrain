@@ -29,7 +29,7 @@ function Chips({ queries, onPick, icon }: { queries: readonly string[]; onPick: 
           <button
             type="button"
             onClick={() => onPick(q)}
-            className="inline-flex items-center gap-1.5 rounded-full border bg-card px-3.5 py-1.5 text-sm hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+            className="inline-flex items-center gap-1.5 rounded-full bg-surface px-3.5 py-1.5 text-sm hover:bg-surface/70 focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
           >
             {icon ? <Clock aria-hidden className="size-3.5 text-muted-foreground" /> : null}
             {q}
@@ -118,7 +118,7 @@ export function AskView() {
       <form role="search" onSubmit={(e) => { e.preventDefault(); commit(text); }} className="space-y-3">
         <label htmlFor="ask-input" className="sr-only">Ask about any problem across your installed base</label>
         <div className="relative flex items-center">
-          <Search aria-hidden className="pointer-events-none absolute top-1/2 left-3.5 size-5 -translate-y-1/2 text-muted-foreground" />
+          <Search aria-hidden className="pointer-events-none absolute top-1/2 left-5 size-5 -translate-y-1/2 text-muted-foreground" />
           <input
             id="ask-input"
             type="search"
@@ -126,9 +126,9 @@ export function AskView() {
             onChange={(e) => setText(e.target.value)}
             placeholder="Ask about any problem across your installed base…"
             autoComplete="off"
-            className="h-12 w-full rounded-lg border bg-card pr-24 pl-11 text-base outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring"
+            className="h-14 w-full rounded-full bg-surface pr-28 pl-13 text-base outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring"
           />
-          <Button type="submit" className="absolute right-1.5 h-9 px-5">Ask</Button>
+          <Button type="submit" className="absolute right-2 h-10 px-6">Ask</Button>
         </div>
         <div className="space-y-1">
           <p className="text-xs text-muted-foreground">Try:</p>
@@ -139,13 +139,13 @@ export function AskView() {
       {!active ? (
         recent.length ? (
           <section aria-labelledby="recent-h" className="space-y-2">
-            <h2 id="recent-h" className="text-base font-semibold">Recent searches</h2>
+            <h2 id="recent-h" className="text-[17px] font-medium tracking-tight">Recent searches</h2>
             <Chips queries={recent} onPick={commit} icon />
           </section>
         ) : null
       ) : (
         <div className="grid gap-3 lg:grid-cols-[260px_1fr]">
-          <aside aria-label="Filters" className="hidden self-start rounded-xl border bg-card p-5 lg:block">{panel}</aside>
+          <aside aria-label="Filters" className="hidden self-start rounded-[22px] bg-card p-5 lg:block">{panel}</aside>
           <div className="min-w-0 space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <p aria-live="polite" role="status" className="text-sm font-medium">{countText}</p>
@@ -165,7 +165,7 @@ export function AskView() {
                   <select
                     value={sort}
                     onChange={(e) => set({ sort: e.target.value === "relevance" ? null : e.target.value })}
-                    className="h-8 rounded-lg border bg-card px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
+                    className="h-8 rounded-full bg-surface px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
                   >
                     {SORTS.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
                   </select>

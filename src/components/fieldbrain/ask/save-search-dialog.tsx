@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Bookmark } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -13,10 +14,12 @@ export function SaveSearchDialog({ query, params }: { query: string; params: str
   const { saveSearch } = useStore();
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
+  const [alert, setAlert] = useState(false);
 
   function onOpenChange(next: boolean) {
     if (next) {
       setName(query.trim() || "Filtered findings");
+      setAlert(false);
     }
     setOpen(next);
   }
@@ -25,8 +28,8 @@ export function SaveSearchDialog({ query, params }: { query: string; params: str
     e.preventDefault();
     const finalName = name.trim();
     if (!finalName) return;
-    saveSearch({ name: finalName, query, params, alert: false });
-    toast.success("Search saved");
+    saveSearch({ name: finalName, query, params, alert });
+    toast.success(`Search saved${alert ? ". You will be alerted on new matches" : ""}`);
     setOpen(false);
   }
 
@@ -44,6 +47,10 @@ export function SaveSearchDialog({ query, params }: { query: string; params: str
           <div className="space-y-1.5">
             <Label htmlFor="save-search-name">Name</Label>
             <Input id="save-search-name" value={name} onChange={(e) => setName(e.target.value)} required maxLength={80} />
+          </div>
+          <div className="flex items-center gap-2">
+            <Checkbox id="save-search-alert" checked={alert} onCheckedChange={(v) => setAlert(v === true)} />
+            <Label htmlFor="save-search-alert">Alert me on new matches</Label>
           </div>
           <DialogFooter>
             <Button type="submit" disabled={!name.trim()}>Save</Button>
