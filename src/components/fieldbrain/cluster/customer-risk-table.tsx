@@ -8,7 +8,6 @@ import { formatDate } from "@/lib/format";
 const th = "px-3 py-2 text-left text-xs font-normal text-muted-foreground";
 const td = "flex items-center justify-between gap-3 px-3 py-1.5 text-sm before:text-xs before:text-muted-foreground before:content-[attr(data-label)] sm:table-cell sm:py-2.5 sm:before:content-none";
 
-/** Affected customers. Rows become stacked cards below 640px. */
 export function CustomerRiskTable({ rows, clusterId }: { rows: ClusterCustomerRow[]; clusterId: string }) {
   return (
     <Panel id="cust" title="Affected customers">
@@ -25,7 +24,7 @@ export function CustomerRiskTable({ rows, clusterId }: { rows: ClusterCustomerRo
           {rows.map((r) => {
             const risk = customerRisk(r.customer.id);
             return (
-              <tr key={r.customer.id} className="mb-3 block rounded-2xl bg-surface/60 py-1 sm:mb-0 sm:table-row sm:rounded-none sm:bg-transparent sm:border-b sm:border-border sm:py-0">
+              <tr key={r.customer.id} className="mb-3 block rounded-lg border bg-muted/40 py-1 sm:mb-0 sm:table-row sm:rounded-none sm:border-x-0 sm:border-t-0 sm:bg-transparent sm:py-0">
                 <th scope="row" className="block px-3 pt-1.5 text-left text-sm font-medium sm:table-cell sm:py-2.5">{r.customer.name}</th>
                 <td data-label="Assets" className={`${td} tabular-nums`}>{r.assets}</td>
                 <td data-label="Findings" className={`${td} tabular-nums`}>{r.findings}</td>

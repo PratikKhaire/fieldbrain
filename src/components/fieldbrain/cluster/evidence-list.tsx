@@ -10,9 +10,8 @@ import { SEVERITY_LABEL } from "@/lib/format";
 import type { Finding, Severity } from "@/types";
 
 const PAGE = 10;
-const sel = "h-9 rounded-full bg-surface px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
+const sel = "h-9 rounded-lg border bg-card px-3 text-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none";
 
-/** Evidence list: exact source sentences, filter by customer and severity, 10 per page. */
 export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: string[] }) {
   const id = useId();
   const [customer, setCustomer] = useState("all");
@@ -29,7 +28,7 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
   const shown = rows.slice(from, from + PAGE);
 
   return (
-    <Panel id="ev" title="Source sentences" actions={
+    <Panel id="ev" title="Evidence: source sentences" actions={
         <div className="flex flex-wrap gap-3">
           <div className="grid gap-1">
             <label htmlFor={`${id}-c`} className="text-xs text-muted-foreground">Customer</label>

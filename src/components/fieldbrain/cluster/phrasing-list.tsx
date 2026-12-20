@@ -1,4 +1,3 @@
-/** "How technicians described it": horizontal bars, one per phrasing, with counts. */
 export function PhrasingList({ phrasings }: { phrasings: { text: string; count: number }[] }) {
   const max = Math.max(1, ...phrasings.map((p) => p.count));
   return (
@@ -9,8 +8,8 @@ export function PhrasingList({ phrasings }: { phrasings: { text: string; count: 
             <span>“{p.text}”</span>
             <span className="font-medium tabular-nums">{p.count}</span>
           </div>
-          <div className="h-2.5 rounded-full bg-surface" aria-hidden>
-            <div className={`h-2.5 rounded-full ${i === 0 ? "bg-hatch" : "bg-foreground/15"}`} style={{ width: `${(p.count / max) * 100}%` }} />
+          <div className="h-2 rounded-sm bg-muted" aria-hidden>
+            <div className={`h-2 rounded-sm ${i === 0 ? "bg-brand" : "bg-chart-3"}`} style={{ width: `${(p.count / max) * 100}%` }} />
           </div>
         </li>
       ))}
