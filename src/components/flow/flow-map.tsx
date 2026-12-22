@@ -1,137 +1,169 @@
 "use client";
 
 import Link from "next/link";
-import { Fragment, useState } from "react";
-import { AlertTriangle, ArrowDown, ArrowRight, ArrowUp } from "lucide-react";
-import { motion } from "framer-motion";
+import { useState } from "react";
+import { ArrowRight, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { HighlightPill, IconCircle, Panel } from "@/components/shared/panel";
+import { Button } from "@/components/ui/button";
 import { GAPS, STEPS, type FlowGap } from "./flow-data";
 
 type Selection = { kind: "step"; index: number } | { kind: "gap"; id: string };
 
-function GapButton({ gap, selected, onSelect, className }: { gap: FlowGap; selected: boolean; onSelect: () => void; className?: string }) {
+const pad = (n: number) => String(n).padStart(2, "0");
+const between = (g: FlowGap) => {
+  const [a, b] = g.id.split("-").map((x) => STEPS[Number(x) - 1].title);
+  return `${a} → ${b}`;
+};
+const focusRing = "focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card focus-visible:outline-none";
+
+function GapMarker({ gap, selected, onSelect, className }: { gap: FlowGap; selected: boolean; onSelect: () => void; className?: string }) {
   return (
     <button
       type="button"
       onClick={onSelect}
       aria-pressed={selected}
-      aria-label={`Gap ${gap.label}: ${gap.breaks}`}
+      title={`Gap ${gap.n}: ${between(gap)}`}
       className={cn(
-        "inline-flex min-h-10 items-center justify-center gap-1 rounded-full bg-risk-high/10 px-3 py-1 text-xs font-semibold text-risk-high outline-none transition-colors hover:bg-risk-high/20 focus-visible:ring-2 focus-visible:ring-ring aria-pressed:bg-risk-high aria-pressed:text-background",
-        "xl:size-11 xl:min-h-0 xl:flex-col xl:gap-0 xl:rounded-full xl:px-0 xl:text-[10px]",
+        "z-10 inline-flex h-6 min-w-6 cursor-pointer items-center justify-center rounded-md border px-1.5 font-mono text-[11px] font-semibold tabular-nums transition-colors duration-200",
+        selected ? "border-risk-high bg-risk-high text-white dark:text-background" : "border-risk-high/40 bg-card text-risk-high hover:border-risk-high",
+        focusRing,
         className,
       )}
     >
-      <AlertTriangle aria-hidden className="size-3.5 shrink-0" />
-      <span aria-hidden className="whitespace-nowrap"><span className="xl:hidden">Gap </span>{gap.label}</span>
+      <span className="sr-only">Gap </span>G{gap.n}
+      <span className="sr-only">, {between(gap)}</span>
     </button>
   );
 }
 
+function Detail({ sel }: { sel: Selection }) {
+  if (sel.kind === "step") {
+    const s = STEPS[sel.index];
+    return (
+      <>
+        <p className="font-mono text-xs text-muted-foreground">Step {pad(sel.index + 1)} · {s.who}</p>
+        <h3 className="mt-1 text-lg font-medium tracking-tight">{s.title}</h3>
+        <p className="mt-2 text-sm text-muted-foreground">{s.what}</p>
+        <ul className="mt-4 space-y-2.5 border-t pt-4 text-sm leading-relaxed">
+          {s.bullets.map((b) => (
+            <li key={b} className="flex gap-2.5"><span aria-hidden className="mt-2 size-1 shrink-0 rounded-full bg-foreground" />{b}</li>
+          ))}
+        </ul>
+      </>
+    );
+  }
+  const g = GAPS.find((x) => x.id === sel.id)!;
+  return (
+    <>
+      <p className="font-mono text-xs text-risk-high">Gap {g.n} · steps {g.label}</p>
+      <h3 className="mt-1 text-lg font-medium tracking-tight">{between(g)}</h3>
+      <dl className="mt-4 divide-y border-t text-sm leading-relaxed">
+        <div className="py-3"><dt className="text-xs text-muted-foreground">What breaks today</dt><dd className="mt-1">{g.breaks}</dd></div>
+        <div className="py-3"><dt className="text-xs text-muted-foreground">Proposed fix</dt><dd className="mt-1">{g.fix}</dd></div>
+        <div className="py-3"><dt className="text-xs text-muted-foreground">In this prototype</dt><dd className="mt-1">{g.where}</dd></div>
+      </dl>
+      <Button className="mt-2 w-full" render={<Link href={g.href} />}>See it in the prototype <ArrowRight aria-hidden /></Button>
+    </>
+  );
+}
+
 export function FlowMap() {
-  const [sel, setSel] = useState<Selection>({ kind: "step", index: 5 });
-  const gapOf = (id: string) => GAPS.find((g) => g.id === id)!;
-  const loop = gapOf("6-1");
-  const between = ["1-2", "2-3", "3-4", "4-5"];
+  const [sel, setSel] = useState<Selection>({ kind: "gap", id: "6-1" });
+  const gapAfter = (i: number) => GAPS.find((g) => g.id === `${i + 1}-${i + 2}`);
+  const loop = GAPS.find((g) => g.id === "6-1")!;
+  const isGap = (id: string) => sel.kind === "gap" && sel.id === id;
 
   return (
-    <div>
-      <div className="flex flex-col items-stretch xl:flex-row xl:items-stretch">
-        {STEPS.map((step, i) => {
-          const Icon = step.icon;
-          const selected = sel.kind === "step" && sel.index === i;
-          const select = () => setSel({ kind: "step", index: i });
-          return (
-            <Fragment key={step.id}>
-              <motion.button
-                type="button"
-                onClick={select}
-                onMouseEnter={select}
-                onFocus={select}
-                aria-pressed={selected}
-                aria-current={selected ? "step" : undefined}
-                whileHover={{ y: -2 }}
-                className={cn(
-                  "flex min-w-0 flex-col gap-2 rounded-[22px] bg-card p-4 text-left outline-none transition-shadow focus-visible:ring-2 focus-visible:ring-ring xl:flex-1",
-                  step.highlight && "ring-2 ring-highlight",
-                  selected && "ring-2 ring-foreground",
-                )}
-              >
-                <span className="flex items-center gap-2">
-                  <IconCircle className={cn("border-0", step.highlight ? "bg-highlight text-highlight-foreground" : "bg-surface")}>
-                    <Icon />
-                  </IconCircle>
-                  <span className="text-xs font-medium text-muted-foreground tabular-nums">Step {i + 1}</span>
-                </span>
-                <span className="text-[17px] leading-tight font-medium tracking-tight">{step.title}</span>
-                <span className="text-xs font-medium text-foreground">{step.who}</span>
-                <span className="text-xs leading-snug text-muted-foreground">{step.what}</span>
-              </motion.button>
-              {i < STEPS.length - 1 && (
-                <div className="flex items-center justify-center py-1 xl:w-11 xl:shrink-0 xl:flex-col xl:gap-1 xl:py-0">
-                  {i < between.length ? (
-                    <div className="flex items-center gap-2 xl:flex-col xl:gap-1">
-                      <ArrowDown aria-hidden className="size-4 text-muted-foreground/60 xl:hidden" />
-                      <GapButton gap={gapOf(between[i])} selected={sel.kind === "gap" && sel.id === between[i]} onSelect={() => setSel({ kind: "gap", id: between[i] })} />
-                      <ArrowRight aria-hidden className="hidden size-4 text-muted-foreground/60 xl:block" />
-                    </div>
-                  ) : (
-                    <>
-                      <ArrowDown aria-hidden className="size-4 text-muted-foreground/60 xl:hidden" />
-                      <ArrowRight aria-hidden className="hidden size-4 text-muted-foreground/60 xl:block" />
-                    </>
-                  )}
-                </div>
-              )}
-            </Fragment>
-          );
-        })}
-      </div>
-
-      {/* Loop from Learn back to Schedule */}
-      <div className="mt-2 flex flex-col items-center xl:hidden">
-        <div aria-hidden className="h-6 border-l border-dashed border-muted-foreground/50" />
-        <GapButton gap={loop} selected={sel.kind === "gap" && sel.id === "6-1"} onSelect={() => setSel({ kind: "gap", id: "6-1" })} />
-        <HighlightPill className="mt-1">Learn → Schedule · closes the loop</HighlightPill>
-      </div>
-      <div className="relative mt-1 hidden h-14 xl:block" style={{ marginInline: "calc((100% - 220px) / 12)" }}>
-        <div aria-hidden className="absolute inset-x-0 top-0 bottom-3 rounded-b-2xl border-x border-b border-dashed border-muted-foreground/50" />
-        <ArrowUp aria-hidden className="absolute -top-1 -left-[9px] size-4 text-muted-foreground" />
-        <div className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-3">
-          <HighlightPill>closes the loop</HighlightPill>
-          <GapButton gap={loop} selected={sel.kind === "gap" && sel.id === "6-1"} onSelect={() => setSel({ kind: "gap", id: "6-1" })} className="bg-background hover:bg-background aria-pressed:bg-risk-high" />
+    <div className="space-y-3">
+      <section aria-labelledby="flow-title" className="overflow-hidden rounded-[22px] bg-card">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-5 pt-5 pb-4">
+          <h2 id="flow-title" className="text-base font-medium">Service flow · 6 steps</h2>
+          <ul className="flex items-center gap-4 text-xs text-muted-foreground" aria-label="Legend">
+            <li className="flex items-center gap-1.5"><span aria-hidden className="size-2.5 rounded-[3px] border border-risk-high/60" />Knowledge gap</li>
+            <li className="flex items-center gap-1.5"><span aria-hidden className="size-2.5 rounded-[3px] bg-highlight" />FieldBrain</li>
+          </ul>
         </div>
-      </div>
 
-      <Panel headingLevel={2} className="mt-6 min-h-44" bodyClassName="" id="flow-detail">
-        <motion.div aria-live="polite" key={sel.kind === "step" ? `s${sel.index}` : `g${sel.id}`} initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.18 }}>
-          {sel.kind === "step" ? (
-            <>
-              <h2 className="text-[17px] font-medium tracking-tight">Step {sel.index + 1} · {STEPS[sel.index].title} <span className="text-sm font-normal text-muted-foreground">({STEPS[sel.index].who})</span></h2>
-              <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm">
-                {STEPS[sel.index].bullets.map((b) => <li key={b}>{b}</li>)}
-              </ul>
-            </>
-          ) : (
-            (() => {
-              const g = gapOf(sel.id);
+        <ol className="grid border-t sm:grid-cols-2 lg:grid-cols-6">
+          {STEPS.map((s, i) => {
+            const prevGap = i > 0 ? gapAfter(i - 1) : undefined;
+            const active = sel.kind === "step" && sel.index === i;
+            return (
+              <li key={s.id} className="relative border-border max-sm:[&:not(:first-child)]:border-t sm:max-lg:even:border-l sm:max-lg:[&:nth-child(n+3)]:border-t lg:[&:not(:first-child)]:border-l">
+                {prevGap ? (
+                  <GapMarker gap={prevGap} selected={isGap(prevGap.id)} onSelect={() => setSel({ kind: "gap", id: prevGap.id })}
+                    className="absolute top-0 left-5 -translate-y-1/2 lg:top-[22px] lg:left-0 lg:-translate-x-1/2 lg:translate-y-0" />
+                ) : null}
+                <button
+                  type="button"
+                  onClick={() => setSel({ kind: "step", index: i })}
+                  aria-pressed={active}
+                  className={cn(
+                    "relative flex h-full w-full cursor-pointer flex-col items-start gap-1 p-5 text-left transition-colors duration-200 ",
+                    active ? "bg-surface" : "hover:bg-surface/60",
+                    "focus-visible:bg-surface focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none focus-visible:ring-inset",
+                  )}
+                >
+                  <span className="flex w-full items-center justify-between">
+                    <span className="font-mono text-xs text-muted-foreground tabular-nums">{pad(i + 1)}</span>
+                    <span className={cn("grid size-7 place-items-center rounded-md", s.highlight ? "bg-highlight text-highlight-foreground" : "text-muted-foreground")}>
+                      <s.icon aria-hidden className="size-4" />
+                    </span>
+                  </span>
+                  <span className="mt-3 text-base font-medium tracking-tight">{s.title}</span>
+                  <span className="text-xs text-muted-foreground">{s.who}</span>
+                  <span className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.what}</span>
+                  {active ? <span aria-hidden className="absolute inset-x-0 top-0 h-0.5 bg-foreground" /> : null}
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-t px-5 py-3.5 text-sm">
+          <RotateCcw aria-hidden className="size-4 text-muted-foreground" />
+          <span><span className="font-medium">Learn</span> should feed back into <span className="font-medium">Schedule</span>, closing the loop</span>
+          <GapMarker gap={loop} selected={isGap(loop.id)} onSelect={() => setSel({ kind: "gap", id: loop.id })} />
+        </div>
+      </section>
+
+      <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_360px]">
+        <section aria-labelledby="gaps-title" className="rounded-[22px] bg-card p-5">
+          <h2 id="gaps-title" className="text-base font-medium">Where knowledge gets lost</h2>
+          <p className="mt-0.5 text-xs text-muted-foreground">Select a gap to see the fix.</p>
+          <div aria-hidden className="mt-4 hidden grid-cols-[40px_150px_minmax(0,1fr)_minmax(0,1fr)] gap-4 border-b px-2 pb-2 text-xs text-muted-foreground md:grid">
+            <span>Gap</span><span>Between</span><span>What breaks</span><span>Proposed fix</span>
+          </div>
+          <ul className="mt-1 divide-y">
+            {GAPS.map((g) => {
+              const on = isGap(g.id);
               return (
-                <>
-                  <h2 className="text-[17px] font-medium tracking-tight">Gap {g.label}</h2>
-                  <dl className="mt-3 grid gap-4 text-sm sm:grid-cols-2">
-                    <div><dt className="font-semibold text-risk-high">What breaks</dt><dd className="mt-1">{g.breaks}</dd></div>
-                    <div><dt className="font-semibold text-ok">Proposed fix</dt><dd className="mt-1">{g.fix}</dd></div>
-                  </dl>
-                  <Link href={g.href} className="mt-4 inline-flex min-h-10 items-center gap-1 rounded-full bg-foreground px-5 text-sm font-medium text-background outline-none transition-opacity hover:opacity-85 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
-                    See it in the prototype <ArrowRight aria-hidden className="size-4" />
-                  </Link>
-                </>
+                <li key={g.id} className="py-1">
+                  <button
+                    type="button"
+                    onClick={() => setSel({ kind: "gap", id: g.id })}
+                    aria-pressed={on}
+                    className={cn(
+                      "grid w-full cursor-pointer gap-x-4 gap-y-1 rounded-xl px-2 py-2.5 text-left text-sm transition-colors duration-200 md:grid-cols-[40px_150px_minmax(0,1fr)_minmax(0,1fr)]",
+                      on ? "bg-surface" : "hover:bg-surface/60",
+                      focusRing,
+                    )}
+                  >
+                    <span className="font-mono text-xs font-semibold text-risk-high md:pt-0.5"><span className="sr-only">Gap </span>G{g.n}</span>
+                    <span className="font-medium">{between(g)}</span>
+                    <span className="text-muted-foreground"><span className="sr-only">What breaks: </span>{g.breaks}</span>
+                    <span><span className="sr-only">Proposed fix: </span>{g.fix}</span>
+                  </button>
+                </li>
               );
-            })()
-          )}
-        </motion.div>
-      </Panel>
+            })}
+          </ul>
+        </section>
+
+        <aside aria-live="polite" aria-label="Details" className="rounded-[22px] bg-card p-5 lg:sticky lg:top-6 lg:self-start">
+          <Detail sel={sel} />
+        </aside>
+      </div>
     </div>
   );
 }
