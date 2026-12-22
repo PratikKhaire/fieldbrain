@@ -78,7 +78,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
             byCustomer={s.findings.length >= SPLIT_MIN_FINDINGS ? clusterMonthlyByCustomer(id) : undefined}
           />
         </div>
-        <Panel id="phr" title="How technicians described it" className="lg:col-span-4" bodyClassName="space-y-4">
+        <Panel id="phr" scope="today" title="How technicians described it" className="lg:col-span-4" bodyClassName="space-y-4">
           <PhrasingList phrasings={c.phrasings} />
           <p className="text-sm text-muted-foreground">Same part, same failure, {c.phrasings.length} different ways of writing it.</p>
           <ExpertControls name={c.name} phrasings={c.phrasings.map((p) => p.text)} others={clusters.filter((o) => o.id !== id).map((o) => ({ id: o.id, name: o.name }))} />

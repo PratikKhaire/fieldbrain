@@ -7,7 +7,7 @@ import { emergingClusters } from "@/lib/data";
 export function Emerging() {
   const list = emergingClusters(3);
   return (
-    <Panel id="emerging" title="Emerging issues" subtitle="Fastest-growing clusters" expandHref={list[0] ? `/fieldbrain/clusters/${list[0].id}` : undefined} expandLabel="Open fastest-growing cluster">
+    <Panel id="emerging" scope="proposed" title="Emerging issues" subtitle="Fastest-growing clusters" expandHref={list[0] ? `/fieldbrain/clusters/${list[0].id}` : undefined} expandLabel="Open fastest-growing cluster">
       <ul className="grid gap-3 md:grid-cols-3">
         {list.map((c) => (
           <li key={c.id} className="flex flex-col gap-2 rounded-2xl bg-surface/60 p-4">

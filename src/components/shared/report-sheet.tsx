@@ -1,5 +1,6 @@
 "use client";
 
+import { ScopeTag } from "@/components/shared/panel";
 import { useState, type ReactNode } from "react";
 import { FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -165,7 +166,7 @@ function ReportBody({ reportId, highlight }: { reportId: string; highlight?: str
         <div><dt className="text-xs text-muted-foreground">Visit</dt><dd>{serviceTypeLabel(report.type)} · {formatDate(report.date)}</dd></div>
       </dl>
       <section aria-labelledby={`notes-${report.id}`}>
-        <h3 id={`notes-${report.id}`} className="mb-1 text-sm font-semibold">Technician notes</h3>
+        <h3 id={`notes-${report.id}`} className="mb-1 text-sm font-semibold">Technician notes<ScopeTag scope="today" className="ml-2" /></h3>
         <Legend />
         {report.notesEn ? (
           <>

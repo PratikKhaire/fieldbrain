@@ -135,7 +135,7 @@ export function LeaderTables({ list, focus, sort, dir, onSort }: { list: Finding
   });
   return (
     <>
-      <Section id="clusters-table" title="Top problem clusters" subtitle={`Recurring issues found across service reports (${clusters.length} clusters)`} focusKeys={["findings", "clusters"]} focus={focus} className="md:col-span-2 lg:col-span-4">
+      <Section id="clusters-table" scope="today" title="Top problem clusters" subtitle={`Recurring issues found across service reports (${clusters.length} clusters)`} focusKeys={["findings", "clusters"]} focus={focus} className="md:col-span-2 lg:col-span-4">
         <RTable caption="Problem clusters">
           <RHead>
             <RTh>Cluster</RTh><RTh>Family</RTh>

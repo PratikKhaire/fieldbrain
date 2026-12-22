@@ -14,14 +14,12 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { emergingClusters, filterFindings, getKpis, oem, parseFilters, reports } from "@/lib/data";
 import { parseRole } from "@/lib/roles";
 import { useUrlState } from "@/lib/use-url-state";
-import { cn } from "@/lib/utils";
 import { AccountOwners } from "./account-owners";
 import { Emerging } from "./emerging";
 import { EngineeringInsights, EngineeringView } from "./engineering-view";
 import { FleetInsights } from "./fleet-insights";
 import { LeaderBento, LeaderTables, type SortDir, type SortKey } from "./leader-view";
-import { NextJobCountdown } from "./next-job";
-import { PromoCard } from "./promo-card";
+import { NextJobPanel } from "./next-job";
 import { RiskLeaderboard } from "./risk-leaderboard";
 import { SalesView } from "./sales-view";
 import { accountOwners, nextJob } from "./selectors";
@@ -38,7 +36,6 @@ const PILL = "h-10 rounded-full px-4";
 export function HomeView() {
   const { params, set } = useUrlState();
   const [loading, setLoading] = useState(!shownOnce);
-  const [promo, setPromo] = useState(true);
   useEffect(() => {
     if (!loading) return;
     const t = setTimeout(() => { shownOnce = true; setLoading(false); }, LOADING_MS);
@@ -108,18 +105,17 @@ export function HomeView() {
       ) : (
         <>
           <div className={GRID}>
-            {promo ? <PromoCard job={job} onClose={() => setPromo(false)} /> : null}
-            {role === "leader" ? <LeaderBento list={list} filters={filters} focus={focus} promo={promo} /> : null}
-            {role === "engineering" ? <EngineeringView list={list} focus={focus} promo={promo} /> : null}
-            {role === "sales" ? <SalesView list={list} focus={focus} promo={promo} /> : null}
-            {role === "technician" ? <TechnicianView focus={focus} promo={promo} /> : null}
+            {role === "leader" ? <LeaderBento list={list} filters={filters} focus={focus} promo={false} /> : null}
+            {role === "engineering" ? <EngineeringView list={list} focus={focus} promo={false} /> : null}
+            {role === "sales" ? <SalesView list={list} focus={focus} promo={false} /> : null}
+            {role === "technician" ? <TechnicianView focus={focus} promo={false} /> : null}
             {role === "leader" ? (
-              <div className={cn("flex min-w-0 flex-col gap-3", !promo && "md:col-span-2 lg:col-span-1")}>
-                {job ? <NextJobCountdown job={job} /> : null}
+              <div className="flex min-w-0 flex-col gap-3 md:col-span-2 lg:col-span-1">
+                {job ? <NextJobPanel job={job} /> : null}
                 <AccountOwners owners={accountOwners(list)} />
               </div>
             ) : job ? (
-              <div className="flex min-w-0 flex-col md:col-span-2 lg:col-span-1"><NextJobCountdown job={job} /></div>
+              <div className="flex min-w-0 flex-col md:col-span-2 lg:col-span-1"><NextJobPanel job={job} /></div>
             ) : null}
           </div>
           {role === "leader" ? <FleetInsights list={list} filters={filters} focus={focus} /> : null}

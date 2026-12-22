@@ -41,7 +41,7 @@ export function SalesView({ list, focus, promo }: { list: Finding[]; focus: stri
           </RTable>
         )}
       </Section>
-      <Section id="opps" className={sp.main} title="Open opportunities" subtitle="Sales tasks created from clusters" focusKeys={["clusters"]} focus={focus}>
+      <Section id="opps" scope="proposed" className={sp.main} title="Open opportunities" subtitle="Sales tasks created from clusters" focusKeys={["clusters"]} focus={focus}>
         {tasks.length === 0 ? <p className="text-sm text-muted-foreground">No open sales tasks yet. Use “Create sales task” above.</p> : (
           <ul className="divide-y text-sm">
             {tasks.map((t) => (

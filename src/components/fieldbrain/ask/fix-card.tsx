@@ -10,6 +10,7 @@ export function FixCard({ clusterId }: { clusterId: string }) {
   const shares = new Map(partShares(clusterFindings).map((p) => [p.part.id, p]));
   return (
     <Panel
+      scope="today"
       id="fix"
       title={<span className="flex items-center gap-2.5"><IconCircle className="size-8"><Wrench /></IconCircle>How to fix it: {c.name}</span>}
       subtitle="From the top matching problem. For technicians preparing a visit."

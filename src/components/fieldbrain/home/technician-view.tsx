@@ -15,7 +15,7 @@ export function TechnicianView({ focus, promo }: { focus: string | null; promo: 
   const sp = spans(promo);
   return (
     <>
-      <Section id="upcoming" className={sp.wide} title="Issues to expect this week" subtitle="Problem clusters on the models of your next jobs" focusKeys={["clusters"]} focus={focus} expandHref="/jobs/job-1" expandLabel="Open next job">
+      <Section id="upcoming" scope="proposed" className={sp.wide} title="Issues to expect this week" subtitle="Problem clusters on the models of your next jobs" focusKeys={["clusters"]} focus={focus} expandHref="/jobs/job-1" expandLabel="Open next job">
         <ul className="divide-y text-sm">
           {issues.map((i) => (
             <li key={i.cluster.id} className="flex flex-wrap items-center justify-between gap-2 py-2.5">
@@ -30,7 +30,7 @@ export function TechnicianView({ focus, promo }: { focus: string | null; promo: 
           ))}
         </ul>
       </Section>
-      <Section id="seniors" className={sp.main} title="Learn from seniors" subtitle="Five well-written recent findings from senior technicians" focusKeys={["findings", "reports"]} focus={focus}>
+      <Section id="seniors" scope="proposed" className={sp.main} title="Learn from seniors" subtitle="Five well-written recent findings from senior technicians" focusKeys={["findings", "reports"]} focus={focus}>
         <ul>
           {seniors.map((s) => <SourceSentence key={s.finding.id} finding={s.finding} highlight={[]} />)}
         </ul>

@@ -15,7 +15,7 @@ const linkCls = "font-medium hover:underline focus-visible:ring-2 focus-visible:
 export function RiskLeaderboard({ list, focus, className }: { list: Finding[]; focus: string | null; className?: string }) {
   const rows = customerRiskRows(list);
   return (
-    <Section id="risk-table" title="Customer risk leaderboard" subtitle="Risk score = problems + 2 × high-severity problems + customer factors" focusKeys={["risk"]} focus={focus} className={cn("md:col-span-2 lg:col-span-4", className)}>
+    <Section id="risk-table" scope="today" title="Customer risk leaderboard" subtitle="Risk score = problems + 2 × high-severity problems + customer factors" focusKeys={["risk"]} focus={focus} className={cn("md:col-span-2 lg:col-span-4", className)}>
       <RTable caption={`All ${rows.length} customers ranked by risk score`}>
         <RHead>
           <RTh>Rank</RTh><RTh>Customer</RTh><RTh>Problems</RTh><RTh>High severity</RTh><RTh>Customer factors</RTh><RTh>Risk score</RTh><RTh>Top cluster</RTh><RTh><span className="sr-only">Action</span></RTh>

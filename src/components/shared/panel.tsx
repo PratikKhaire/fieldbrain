@@ -4,8 +4,23 @@ import { Maximize2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /** Design-system card: white, 22px radius, no border, title row with optional round expand link. */
-export function Panel({ title, subtitle, expandHref, expandLabel, actions, children, className, id, headingLevel = 2, bodyClassName }: {
-  title?: ReactNode; subtitle?: ReactNode; expandHref?: string; expandLabel?: string; actions?: ReactNode;
+export type Scope = "today" | "proposed";
+
+// Marks what FieldBrain does today vs. what this concept proposes.
+export function ScopeTag({ scope, className }: { scope: Scope; className?: string }) {
+  return (
+    <span className={cn(
+      "inline-flex h-5 shrink-0 items-center rounded-full px-2 align-middle text-[11px] font-medium tracking-normal whitespace-nowrap",
+      scope === "today" ? "border border-border bg-surface text-muted-foreground" : "bg-highlight text-highlight-foreground",
+      className,
+    )}>
+      {scope === "today" ? "In FieldBrain today" : "Proposed"}
+    </span>
+  );
+}
+
+export function Panel({ title, subtitle, expandHref, expandLabel, actions, children, className, id, headingLevel = 2, bodyClassName, scope }: {
+  title?: ReactNode; subtitle?: ReactNode; expandHref?: string; expandLabel?: string; actions?: ReactNode; scope?: Scope;
   children: ReactNode; className?: string; id?: string; headingLevel?: 2 | 3; bodyClassName?: string;
 }) {
   const H = headingLevel === 2 ? "h2" : "h3";
@@ -15,7 +30,7 @@ export function Panel({ title, subtitle, expandHref, expandLabel, actions, child
       {title || actions || expandHref ? (
         <div className="mb-4 flex items-start justify-between gap-3">
           <div className="min-w-0">
-            {title ? <H id={headingId} className="text-[17px] leading-tight font-medium tracking-tight">{title}</H> : null}
+            {title ? <H id={headingId} className={cn("text-[17px] leading-tight font-medium tracking-tight", scope && "flex flex-wrap items-center gap-x-2 gap-y-1")}>{title}{scope ? <ScopeTag scope={scope} /> : null}</H> : null}
             {subtitle ? <p className="mt-1 text-xs text-muted-foreground">{subtitle}</p> : null}
           </div>
           <div className="flex shrink-0 items-center gap-2">

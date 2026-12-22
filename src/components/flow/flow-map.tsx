@@ -1,4 +1,5 @@
 "use client";
+import { ScopeTag } from "@/components/shared/panel";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -137,7 +138,7 @@ export function FlowMap() {
 
       <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_360px]">
         <section aria-labelledby="gaps-title" className="rounded-[22px] bg-card p-5">
-          <h2 id="gaps-title" className="text-base font-medium">Where knowledge gets lost</h2>
+          <h2 id="gaps-title" className="text-base font-medium">Where knowledge gets lost<ScopeTag scope="proposed" className="ml-2 -translate-y-px" /></h2>
           <p className="mt-0.5 text-xs text-muted-foreground">Select a gap to see the fix.</p>
           <div aria-hidden className="mt-4 hidden grid-cols-[40px_150px_minmax(0,1fr)_minmax(0,1fr)] gap-4 border-b px-2 pb-2 text-xs text-muted-foreground md:grid">
             <span>Gap</span><span>Between</span><span>What breaks</span><span>Proposed fix</span>

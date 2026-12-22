@@ -29,7 +29,7 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
   const shown = rows.slice(from, from + PAGE);
 
   return (
-    <Panel id="ev" title="Evidence: source sentences" actions={
+    <Panel id="ev" scope="today" title="Evidence: source sentences" actions={
         <div className="flex flex-wrap gap-3">
           <div className="grid gap-1">
             <label htmlFor={`${id}-c`} className="text-xs text-muted-foreground">Customer</label>

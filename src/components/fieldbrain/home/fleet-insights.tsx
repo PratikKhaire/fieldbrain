@@ -50,7 +50,7 @@ export function ComponentParetoSection({ list, focus, className, children }: Sec
   const top3Pct = top3.at(-1)?.cumulativePct ?? 0;
   const summary = `Findings per component: ${bars.map((b) => `${b.name} ${b.count} (${b.high} high severity)`).join(", ")}. Top 3 components account for ${top3Pct}% of findings.`;
   return (
-    <Section id="pareto" className={className} title="Most problematic components" subtitle="Findings per component, top 8" focusKeys={["findings", "clusters"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="pareto" scope="today" className={className} title="Most problematic components" subtitle="Findings per component, top 8" focusKeys={["findings", "clusters"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {bars.length === 0 ? <Empty>No findings for these filters.</Empty> : (
         <>
           <p className="mb-3 text-sm">
@@ -74,7 +74,7 @@ export function RootCauseSection({ list, focus, className }: SectionProps) {
   const causes = rootCauseShares(list);
   const resp = responsibilityShares(list);
   return (
-    <Section id="root-cause" className={className} title="Root cause & responsibility" subtitle="Share of findings" focusKeys={["findings"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="root-cause" scope="today" className={className} title="Root cause & responsibility" subtitle="Share of findings" focusKeys={["findings"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {causes.length === 0 ? <Empty>No findings for these filters.</Empty> : (
         <>
           <ShareRows items={causes} noun="findings" />
@@ -92,7 +92,7 @@ export function CustomerFactorsSection({ filters, focus, className }: { filters:
   const factors = customerFactorShares(filters);
   const total = factors.reduce((a, f) => a + f.count, 0);
   return (
-    <Section id="customer-factors" className={className} title="Customer factors" subtitle={`${formatNumber(total)} noted in reports`} focusKeys={["risk"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="customer-factors" scope="today" className={className} title="Customer factors" subtitle={`${formatNumber(total)} noted in reports`} focusKeys={["risk"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {factors.length === 0 ? <Empty>No customer factors for these filters.</Empty> : <ShareRows items={factors} noun="customer factors" dot="bg-cat-customer" />}
     </Section>
   );
@@ -101,7 +101,7 @@ export function CustomerFactorsSection({ filters, focus, className }: { filters:
 export function PlantTypeSection({ list, focus, className }: SectionProps) {
   const types = machineTypeShares(list);
   return (
-    <Section id="plant-type" className={className} title="Issues by plant type" subtitle="Findings per compressor type" focusKeys={["findings"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="plant-type" scope="today" className={className} title="Issues by plant type" subtitle="Findings per compressor type" focusKeys={["findings"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {types.length === 0 ? <Empty>No findings for these filters.</Empty> : <ShareRows items={types} noun="findings" />}
     </Section>
   );
@@ -112,7 +112,7 @@ const FIX_COLOR: Record<string, string> = { repaired: "bg-foreground", replaced:
 export function FixTypeSection({ list, focus, className }: SectionProps) {
   const fixes = fixTypeShares(list);
   return (
-    <Section id="fix-type" className={className} title="Fix type distribution" subtitle="How findings were resolved" focusKeys={["reports"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="fix-type" scope="today" className={className} title="Fix type distribution" subtitle="How findings were resolved" focusKeys={["reports"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {fixes.length === 0 ? <Empty>No findings for these filters.</Empty> : (
         <>
           <div role="img" aria-label={`Fix types: ${fixes.map((f) => `${f.label} ${pct(f.pct)}`).join(", ")}`} className="flex h-3 w-full gap-0.5 overflow-hidden rounded-full bg-surface">
@@ -136,7 +136,7 @@ export function FixTypeSection({ list, focus, className }: SectionProps) {
 export function PartsUsedSection({ list, focus, className }: SectionProps) {
   const parts = partShares(list).slice(0, 6);
   return (
-    <Section id="parts-used" className={className} title="Parts used" subtitle="Share of part uses in these reports" focusKeys={["reports"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
+    <Section id="parts-used" scope="today" className={className} title="Parts used" subtitle="Share of part uses in these reports" focusKeys={["reports"]} focus={focus} expandHref={ASK} expandLabel="Open Ask FieldBrain">
       {parts.length === 0 ? <Empty>No parts used in these reports.</Empty> : (
         <ul className="space-y-3">
           {parts.map((p, i) => (

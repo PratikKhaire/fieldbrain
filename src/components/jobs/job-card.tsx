@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
-import { HighlightPill, IconCircle } from "@/components/shared/panel";
+import { HighlightPill, IconCircle, ScopeTag } from "@/components/shared/panel";
 import { SeverityBadge } from "@/components/shared/badges";
 
 const VOICE_NOTE = "Coupling shows visible wear, insert cracked";
@@ -144,7 +144,7 @@ export function JobCard({ brief }: { brief: JobBrief }) {
       </section>
 
       <section aria-labelledby="brief-title" className="space-y-4 rounded-[22px] bg-card p-5">
-        <h2 id="brief-title" className="flex items-center gap-3 text-[17px] font-medium tracking-tight"><IconCircle className="border-0 bg-highlight text-highlight-foreground"><Sparkles /></IconCircle> FieldBrain brief</h2>
+        <h2 id="brief-title" className="flex items-center gap-3 text-[17px] font-medium tracking-tight"><IconCircle className="border-0 bg-highlight text-highlight-foreground"><Sparkles /></IconCircle> FieldBrain brief<ScopeTag scope="proposed" /></h2>
 
         <Section title={`Similar issues on this model (${asset.model})`}>
           {brief.similar.length === 0 ? (

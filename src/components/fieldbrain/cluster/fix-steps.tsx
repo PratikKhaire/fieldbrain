@@ -18,6 +18,7 @@ export function FixStepsCard({ steps }: { steps: string[] }) {
   if (!steps.length) return null;
   return (
     <Panel
+      scope="today"
       id="fix"
       title={<span className="flex items-center gap-2.5"><IconCircle className="size-8"><Wrench /></IconCircle>How to fix it</span>}
       subtitle="Steps that resolved this problem in past reports. For technicians preparing a visit."

@@ -1,3 +1,4 @@
+import { ScopeTag } from "@/components/shared/panel";
 import { formatMonth, formatNumber } from "@/lib/format";
 import type { SearchStats } from "@/lib/search";
 
@@ -33,7 +34,7 @@ export function MatchesByMonth({ stats }: { stats: SearchStats }) {
   const titleId = "mbm-title";
   return (
     <section aria-labelledby={titleId} className="rounded-[22px] bg-card p-5">
-      <h2 id={titleId} className="text-[17px] leading-tight font-medium tracking-tight">Matches by month, {stats.year}</h2>
+      <h2 id={titleId} className="text-[17px] leading-tight font-medium tracking-tight">Matches by month, {stats.year}<ScopeTag scope="today" className="ml-2 -translate-y-px" /></h2>
       <p className="mt-1 text-xs text-muted-foreground">Sample data covers one year.</p>
       <div aria-hidden className="mt-4 grid h-28 grid-cols-12 items-end gap-1 sm:gap-2">
         {stats.monthly.map((m) => (
