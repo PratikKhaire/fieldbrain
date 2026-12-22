@@ -391,7 +391,7 @@ export function technicianCredit(list: Finding[] = findings): TechnicianCredit[]
 // ---- Fleet insights (component Pareto, root cause, customer factors, plant type, fix type, parts) ----
 
 export type FindingCategory = "high" | "medium" | "safety" | "customer";
-export const CATEGORY_LABEL: Record<FindingCategory, string> = { high: "High severity", medium: "Medium severity", safety: "Risk & safety note", customer: "Customer factor" };
+export const CATEGORY_LABEL: Record<FindingCategory, string> = { high: "Serious problem", medium: "Minor problem", safety: "Risk & safety note", customer: "Customer factor" };
 export const findingCategory = (f: Finding): FindingCategory => (SEVERITY_RANK[f.severity] >= SEVERITY_RANK.high ? "high" : "medium");
 
 export const ROOT_CAUSE_LABEL: Record<RootCause, string> = { maintenance: "Maintenance", process: "Process conditions", vendor: "Vendor", installation: "Installation", design: "Product design" };

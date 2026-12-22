@@ -7,13 +7,15 @@ import { ActionBar } from "@/components/fieldbrain/cluster/action-bar";
 import { CustomerRiskTable } from "@/components/fieldbrain/cluster/customer-risk-table";
 import { EvidenceList } from "@/components/fieldbrain/cluster/evidence-list";
 import { ExpertControls } from "@/components/fieldbrain/cluster/expert-controls";
+import { FixStepsCard } from "@/components/fieldbrain/cluster/fix-steps";
 import { SPLIT_MIN_FINDINGS, topModel } from "@/components/fieldbrain/cluster/helpers";
 import { PartsBar } from "@/components/fieldbrain/cluster/parts-bar";
 import { PhrasingList } from "@/components/fieldbrain/cluster/phrasing-list";
 import { RootCauseCard } from "@/components/fieldbrain/cluster/root-cause-card";
 import { TrendChart } from "@/components/fieldbrain/cluster/trend-chart";
-import { clusterCustomers, clusterMonthlyByCustomer, clusterPartUsage, clusterSummary, clusters, getCluster } from "@/lib/data";
+import { CLUSTER_TIER_LABEL, clusterCustomers, clusterMonthlyByCustomer, clusterPartUsage, clusterSummary, clusterTier, clusters, getCluster } from "@/lib/data";
 import { capitalize, formatEur, formatNumber } from "@/lib/format";
+import { cn } from "@/lib/utils";
 
 export const generateStaticParams = () => clusters.map((c) => ({ id: c.id }));
 
@@ -29,6 +31,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
     ["Estimated parts value", formatEur(s.estimatedPartsValueEur)],
   ];
   const chip = "inline-flex h-7 items-center rounded-full bg-surface px-3 text-xs font-medium";
+  const tier = clusterTier(s.findings.length);
   return (
     <div className="space-y-3">
       <header className="space-y-2">
@@ -46,6 +49,12 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
           <span className={chip}>{capitalize(c.family)}</span>
           <span className={chip}>{capitalize(c.component)}</span>
           <span className={chip}>{capitalize(c.confidence)} confidence</span>
+          {tier ? (
+            <span className={cn(chip, tier === "strong" && "bg-foreground text-background", tier === "emerging" && "bg-highlight text-highlight-foreground")}
+              title="Strong: 10+ findings · Emerging: 5–9 · Weak: 3–4">
+              {CLUSTER_TIER_LABEL[tier]} cluster
+            </span>
+          ) : null}
           <TrendBadge pct={s.trendPct} suffix="vs last quarter" />
         </div>
       </header>
@@ -77,6 +86,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
       </div>
 
       <RootCauseCard clusterId={id} rootCause={c.likelyRootCause} check={c.recommendedCheck} model={topModel(s.findings)} />
+      <FixStepsCard steps={c.fixSteps} />
       <CustomerRiskTable rows={clusterCustomers(id)} clusterId={id} />
       <PartsBar usage={clusterPartUsage(id)} />
       <EvidenceList findings={s.findings} terms={c.phrasings.map((p) => p.text)} />

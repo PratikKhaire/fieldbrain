@@ -1,6 +1,6 @@
 import Fuse, { type Expression, type FuseResult } from "fuse.js";
 import {
-  SEVERITIES, SEVERITY_RANK, clusters, computeTrendPct, findings, getAsset, getCluster, getCustomer, monthlyCounts,
+  MONTHS, SEVERITIES, SEVERITY_RANK, clusters, computeTrendPct, findings, getAsset, getCluster, getCustomer, monthlyCounts,
   customers as allCustomers,
 } from "@/lib/data";
 import { expandWord, queryWords } from "@/lib/synonyms";
@@ -17,7 +17,7 @@ export const UNCLASSIFIED = "unclassified";
 
 export type SortKey = "relevance" | "newest" | "severity";
 export interface SearchFilters { family?: string; cluster?: string; customer?: string; severity?: string }
-export interface SearchResult { finding: Finding; score: number; terms: string[] }
+export interface SearchResult { finding: Finding; score: number; match: number; terms: string[] }
 export interface SearchOutput { results: SearchResult[]; total: number; customers: number }
 export interface ResultGroup { clusterId: string; name: string; results: SearchResult[] }
 export interface Answer { lines: string[] }
@@ -116,6 +116,9 @@ function passes(f: Finding, filters: SearchFilters, skip?: keyof SearchFilters):
   );
 }
 
+// Fuse scores run 0 (perfect) to 1 (no match); show them as a 0-100 match percentage.
+export const matchPct = (score: number) => Math.max(0, Math.min(100, Math.round((1 - score) * 100)));
+
 export function sortResults(results: SearchResult[], sort: SortKey): SearchResult[] {
   const list = [...results];
   if (sort === "newest") list.sort((a, b) => b.finding.date.localeCompare(a.finding.date));
@@ -126,7 +129,7 @@ export function sortResults(results: SearchResult[], sort: SortKey): SearchResul
 
 export function search(query: string, filters: SearchFilters = {}, sort: SortKey = "relevance"): SearchOutput {
   const results = sortResults(
-    base(query).filter((r) => passes(r.finding, filters)).map(({ finding, score, terms }) => ({ finding, score, terms })),
+    base(query).filter((r) => passes(r.finding, filters)).map(({ finding, score, terms }) => ({ finding, score, match: matchPct(score), terms })),
     sort,
   );
   return {
@@ -210,4 +213,37 @@ export function buildAnswer(results: SearchResult[]): Answer {
 
 export function severityLabel(s: Severity): string {
   return s[0].toUpperCase() + s.slice(1);
+}
+
+export interface SearchStats {
+  matches: number;
+  component: string | null;
+  componentMatches: number;
+  componentTotal: number;
+  sharePct: number;
+  assets: number;
+  customers: number;
+  year: string;
+  monthly: { month: string; count: number }[];
+}
+
+// Share = matches on the most-matched component / every finding on that component (stays within 0-100%).
+export function searchStats(results: SearchResult[]): SearchStats {
+  const list = results.map((r) => r.finding);
+  const perComponent = new Map<string, number>();
+  for (const f of list) perComponent.set(f.component, (perComponent.get(f.component) ?? 0) + 1);
+  const top = Array.from(perComponent.entries()).sort((a, b) => b[1] - a[1])[0];
+  const component = top?.[0] ?? null;
+  const componentTotal = component ? findings.filter((f) => f.component === component).length : 0;
+  return {
+    matches: list.length,
+    component,
+    componentMatches: top?.[1] ?? 0,
+    componentTotal,
+    sharePct: componentTotal ? Math.round((top[1] / componentTotal) * 1000) / 10 : 0,
+    assets: new Set(list.map((f) => f.assetId)).size,
+    customers: new Set(list.map((f) => f.customerId)).size,
+    year: MONTHS[0].slice(0, 4),
+    monthly: monthlyCounts(list),
+  };
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { findings, getAsset } from "@/lib/data";
-import { SUGGESTED_QUERIES, buildAnswer, facetCounts, groupByCluster, search } from "@/lib/search";
+import { SUGGESTED_QUERIES, buildAnswer, facetCounts, groupByCluster, matchPct, search, searchStats } from "@/lib/search";
 
 const EXPECTED: Record<string, string> = {
   "high vibration and bearing wear": "bearing-wear",
@@ -63,5 +63,32 @@ describe("search", () => {
     expect(ans.lines.join(" ")).toContain(model);
     expect(ans.lines).toHaveLength(2);
     expect(buildAnswer([]).lines).toHaveLength(0);
+  });
+
+  it("match % comes from the Fuse score and stays within 0-100", () => {
+    expect(matchPct(0)).toBe(100);
+    expect(matchPct(0.25)).toBe(75);
+    expect(matchPct(0.123)).toBe(88);
+    expect(matchPct(1.5)).toBe(0);
+    expect(matchPct(-0.2)).toBe(100);
+    const out = search("seal leaking on pumps");
+    for (const r of out.results) {
+      expect(r.match).toBe(matchPct(r.score));
+      expect(r.match).toBeGreaterThanOrEqual(70);
+      expect(r.match).toBeLessThanOrEqual(100);
+    }
+  });
+
+  it("searchStats counts matches, share and monthly totals", () => {
+    const out = search("seal leaking on pumps");
+    const s = searchStats(out.results);
+    expect(s.matches).toBe(out.total);
+    expect(s.monthly.reduce((a, m) => a + m.count, 0)).toBe(out.total);
+    expect(s.monthly).toHaveLength(12);
+    expect(s.componentMatches).toBeLessThanOrEqual(s.componentTotal);
+    expect(s.sharePct).toBeGreaterThan(0);
+    expect(s.sharePct).toBeLessThanOrEqual(100);
+    expect(s.customers).toBe(out.customers);
+    expect(searchStats([]).component).toBeNull();
   });
 });

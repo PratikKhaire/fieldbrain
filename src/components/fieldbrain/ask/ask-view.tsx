@@ -7,13 +7,15 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/co
 import { EmptyState } from "@/components/shared/empty-state";
 import { PageHeader } from "@/components/shared/page-header";
 import { highlightTerms } from "@/lib/synonyms";
-import { SUGGESTED_QUERIES, buildAnswer, facetCounts, groupByCluster, search, type SearchFilters, type SortKey } from "@/lib/search";
+import { SUGGESTED_QUERIES, UNCLASSIFIED, buildAnswer, facetCounts, groupByCluster, search, searchStats, type SearchFilters, type SortKey } from "@/lib/search";
 import { useStore } from "@/lib/store";
 import { useUrlState } from "@/lib/use-url-state";
 import { AnswerCard } from "./answer-card";
 import { FILTER_LABELS, FilterPanel } from "./filter-rail";
+import { FixCard } from "./fix-card";
 import { ResultGroups } from "./result-groups";
 import { SaveSearchDialog } from "./save-search-dialog";
+import { MatchesByMonth, SearchStatsStrip } from "./search-stats";
 
 const SORTS: { value: SortKey; label: string }[] = [
   { value: "relevance", label: "Relevance" },
@@ -106,6 +108,9 @@ export function AskView() {
   const groups = useMemo(() => groupByCluster(out.results), [out.results]);
   const answer = useMemo(() => buildAnswer(out.results), [out.results]);
   const terms = useMemo(() => highlightTerms(query), [query]);
+  const stats = useMemo(() => searchStats(out.results), [out.results]);
+  // Fix steps follow the most-matched cluster (relevance order), not the current sort.
+  const topCluster = groups.find((g) => g.clusterId !== UNCLASSIFIED)?.clusterId ?? null;
 
   const countText = `${out.total} matching ${out.total === 1 ? "finding" : "findings"} across ${out.customers} ${out.customers === 1 ? "customer" : "customers"}`;
   const panel = <FilterPanel facets={facets} filters={filters} onChange={setFilter} onClear={clearFilters} />;
@@ -181,8 +186,13 @@ export function AskView() {
               />
             ) : (
               <>
-                <AnswerCard answer={answer} total={out.total} />
-                <div id="results" tabIndex={-1} className="scroll-mt-20 space-y-3 outline-none"><ResultGroups groups={groups} highlight={terms} /></div>
+                <SearchStatsStrip stats={stats} />
+                <div className="grid gap-3 xl:grid-cols-2">
+                  <AnswerCard answer={answer} total={out.total} />
+                  <MatchesByMonth stats={stats} />
+                </div>
+                {topCluster ? <FixCard clusterId={topCluster} /> : null}
+                <div id="results" tabIndex={-1} className="scroll-mt-20 space-y-3 outline-none"><ResultGroups groups={groups} highlight={terms} showMatch={!!query} /></div>
               </>
             )}
           </div>

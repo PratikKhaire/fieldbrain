@@ -51,7 +51,7 @@ export function EvidenceList({ findings, terms }: { findings: Finding[]; terms: 
         <div><EmptyState title="No findings match these filters" body="Try another customer or severity." /></div>
       ) : (
         <>
-          <ul className="mt-2">{shown.map((f) => <SourceSentence key={f.id} finding={f} highlight={terms} />)}</ul>
+          <ul className="mt-2">{shown.map((f) => <SourceSentence key={f.id} finding={f} highlight={terms} showCategory />)}</ul>
           <nav aria-label="Evidence pages" className="mt-3 flex items-center justify-between gap-2">
             <p className="text-sm text-muted-foreground" aria-live="polite">Showing {from + 1}–{from + shown.length} of {rows.length}</p>
             <div className="flex gap-2">

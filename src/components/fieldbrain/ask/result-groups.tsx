@@ -8,7 +8,7 @@ import { UNCLASSIFIED, type ResultGroup } from "@/lib/search";
 
 const PREVIEW = 5;
 
-function Group({ group, highlight }: { group: ResultGroup; highlight: string[] }) {
+function Group({ group, highlight, showMatch }: { group: ResultGroup; highlight: string[]; showMatch: boolean }) {
   const [all, setAll] = useState(false);
   const shown = all ? group.results : group.results.slice(0, PREVIEW);
   return (
@@ -16,7 +16,7 @@ function Group({ group, highlight }: { group: ResultGroup; highlight: string[] }
       expandHref={group.clusterId !== UNCLASSIFIED ? `/fieldbrain/clusters/${group.clusterId}` : undefined} expandLabel={`Open cluster ${group.name}`}>
       <ul>
         {shown.map((r) => (
-          <SourceSentence key={r.finding.id} finding={r.finding} highlight={highlight.length ? highlight : r.terms} />
+          <SourceSentence key={r.finding.id} finding={r.finding} highlight={highlight.length ? highlight : r.terms} match={showMatch ? r.match : undefined} />
         ))}
       </ul>
       {group.results.length > PREVIEW ? (
@@ -28,11 +28,11 @@ function Group({ group, highlight }: { group: ResultGroup; highlight: string[] }
   );
 }
 
-export function ResultGroups({ groups, highlight }: { groups: ResultGroup[]; highlight: string[] }) {
+export function ResultGroups({ groups, highlight, showMatch = false }: { groups: ResultGroup[]; highlight: string[]; showMatch?: boolean }) {
   return (
     <div className="space-y-3">
       {groups.map((g) => (
-        <Group key={g.clusterId} group={g} highlight={highlight} />
+        <Group key={g.clusterId} group={g} highlight={highlight} showMatch={showMatch} />
       ))}
     </div>
   );
