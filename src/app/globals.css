@@ -8,6 +8,10 @@
   --color-brand: var(--brand);
   --color-risk-high: var(--risk-high);
   --color-risk-med: var(--risk-med);
+  --color-cat-high: var(--cat-high);
+  --color-cat-medium: var(--cat-medium);
+  --color-cat-safety: var(--cat-safety);
+  --color-cat-customer: var(--cat-customer);
   --color-ok: var(--ok);
   --color-highlight: var(--highlight);
   --color-highlight-foreground: var(--highlight-foreground);
@@ -79,6 +83,11 @@
   --destructive: #B91C1C;
   --risk-high: #B91C1C;
   --risk-med: #92400E;
+  /* Finding categories: red high severity, yellow medium, blue risk & safety, purple customer factor */
+  --cat-high: #DC2626;
+  --cat-medium: #E8A100;
+  --cat-safety: #2563EB;
+  --cat-customer: #7C3AED;
   --ok: #15803D;
   --border: #E9E9E9;
   --input: #E3E3E3;
@@ -122,6 +131,10 @@
   --destructive: #F87171;
   --risk-high: #F87171;
   --risk-med: #FBBF24;
+  --cat-high: #F87171;
+  --cat-medium: #FBBF24;
+  --cat-safety: #60A5FA;
+  --cat-customer: #A78BFA;
   --ok: #4ADE80;
   --border: #262626;
   --input: #2E2E2E;

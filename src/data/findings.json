@@ -8,7 +8,10 @@
     "sentence": "Display shows intermittent sensor fault code E14",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-01-04"
+    "date": "2026-01-04",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0002",
@@ -19,7 +22,10 @@
     "sentence": "Oil weep at shaft at NDE",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-01-09"
+    "date": "2026-01-09",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0003",
@@ -30,7 +36,10 @@
     "sentence": "Filter blocked on suction side",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-01-10"
+    "date": "2026-01-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0004",
@@ -41,7 +50,10 @@
     "sentence": "Valve not sealing, seat damaged found during teardown",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-01-11"
+    "date": "2026-01-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0005",
@@ -52,7 +64,10 @@
     "sentence": "Pitting on valve seat on stage 1 discharge",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-01-15"
+    "date": "2026-01-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0006",
@@ -63,7 +78,10 @@
     "sentence": "Intake restricted, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-01-18"
+    "date": "2026-01-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0007",
@@ -75,6 +93,9 @@
     "severity": "low",
     "clusterId": "filter-clogging",
     "date": "2026-01-21",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired",
     "originalSentence": "Filter blokeret på sugesiden"
   },
   {
@@ -86,7 +107,10 @@
     "sentence": "Main bearing noise",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-01-23"
+    "date": "2026-01-23",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0009",
@@ -97,7 +121,10 @@
     "sentence": "Insert cracked, needs alignment check",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-01-26"
+    "date": "2026-01-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0010",
@@ -108,7 +135,10 @@
     "sentence": "Runs hot under load in afternoon shift",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-01-26"
+    "date": "2026-01-26",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0011",
@@ -119,7 +149,10 @@
     "sentence": "High vibration at bearing confirmed with stethoscope",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-01-27"
+    "date": "2026-01-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0012",
@@ -130,7 +163,10 @@
     "sentence": "Valve seat worn, approx 0.3 mm wear",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-02-03"
+    "date": "2026-02-03",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0013",
@@ -141,7 +177,10 @@
     "sentence": "DP across filter high, changed on site",
     "severity": "high",
     "clusterId": "filter-clogging",
-    "date": "2026-02-08"
+    "date": "2026-02-08",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0014",
@@ -152,7 +191,10 @@
     "sentence": "Drive coupling worn after 9k running hours",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-02-10"
+    "date": "2026-02-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0015",
@@ -163,7 +205,10 @@
     "sentence": "Bearing play observed under full load",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-02-11"
+    "date": "2026-02-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0016",
@@ -174,7 +219,10 @@
     "sentence": "Thermal trip",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-02-11"
+    "date": "2026-02-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0017",
@@ -185,7 +233,10 @@
     "sentence": "Pressure gauge glass cracked, reading still ok",
     "severity": "high",
     "clusterId": null,
-    "date": "2026-02-11"
+    "date": "2026-02-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0018",
@@ -196,7 +247,10 @@
     "sentence": "Seal leaking",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-02-14"
+    "date": "2026-02-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0019",
@@ -207,7 +261,10 @@
     "sentence": "DP across filter high",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-02-14"
+    "date": "2026-02-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0020",
@@ -218,7 +275,10 @@
     "sentence": "High vibration at bearing confirmed with stethoscope",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-02-15"
+    "date": "2026-02-15",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0021",
@@ -229,7 +289,10 @@
     "sentence": "Filter blocked (last change 14 months ago)",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-02-19"
+    "date": "2026-02-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0022",
@@ -240,7 +303,10 @@
     "sentence": "Valve not sealing, seat damaged on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-02-20"
+    "date": "2026-02-20",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0023",
@@ -251,7 +317,10 @@
     "sentence": "Intake restricted on suction side",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-02-23"
+    "date": "2026-02-23",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0024",
@@ -263,6 +332,9 @@
     "severity": "high",
     "clusterId": "valve-seat-wear",
     "date": "2026-02-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired",
     "originalSentence": "Sede valvola usurata sul lato mandata"
   },
   {
@@ -274,7 +346,10 @@
     "sentence": "High vibration at bearing at DE side",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-02-27"
+    "date": "2026-02-27",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0026",
@@ -285,7 +360,10 @@
     "sentence": "Belt guard rattling, one screw missing",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-03-05"
+    "date": "2026-03-05",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0027",
@@ -297,6 +375,9 @@
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
     "date": "2026-03-08",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired",
     "originalSentence": "Tætningen lækker ved NDE"
   },
   {
@@ -308,7 +389,10 @@
     "sentence": "High vibration at bearing",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-03-12"
+    "date": "2026-03-12",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0029",
@@ -319,7 +403,10 @@
     "sentence": "Valve seat worn found during teardown",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-03-12"
+    "date": "2026-03-12",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0030",
@@ -330,7 +417,10 @@
     "sentence": "Small air leak at quick coupler on outlet",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-03-15"
+    "date": "2026-03-15",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0031",
@@ -341,7 +431,10 @@
     "sentence": "Seat erosion on discharge valve on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-03-15"
+    "date": "2026-03-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0032",
@@ -352,7 +445,10 @@
     "sentence": "Valve not sealing, seat damaged at cyl 2",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-03-18"
+    "date": "2026-03-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0033",
@@ -363,7 +459,10 @@
     "sentence": "Display shows intermittent sensor fault code E14",
     "severity": "high",
     "clusterId": null,
-    "date": "2026-03-18"
+    "date": "2026-03-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0034",
@@ -374,7 +473,10 @@
     "sentence": "Fan not keeping up twice this week",
     "severity": "medium",
     "clusterId": "overheating",
-    "date": "2026-03-18"
+    "date": "2026-03-18",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0035",
@@ -385,7 +487,10 @@
     "sentence": "Bearing play observed under full load",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-03-20"
+    "date": "2026-03-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0036",
@@ -396,7 +501,10 @@
     "sentence": "Seal leaking on pump 2",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-03-24"
+    "date": "2026-03-24",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0037",
@@ -407,7 +515,10 @@
     "sentence": "Filter blocked on suction side",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-03-24"
+    "date": "2026-03-24",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0038",
@@ -418,7 +529,10 @@
     "sentence": "Misalignment at coupling, needs alignment check",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-03-26"
+    "date": "2026-03-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0039",
@@ -429,7 +543,10 @@
     "sentence": "Filter blocked, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-03-27"
+    "date": "2026-03-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0040",
@@ -440,7 +557,10 @@
     "sentence": "Intake restricted, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-03-28"
+    "date": "2026-03-28",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0041",
@@ -451,7 +571,10 @@
     "sentence": "Seal leaking, approx 3 drops/min",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-04-01"
+    "date": "2026-04-01",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0042",
@@ -462,7 +585,10 @@
     "sentence": "Hose clamp corroded on condensate drain line",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-04-02"
+    "date": "2026-04-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0043",
@@ -473,7 +599,10 @@
     "sentence": "Discharge temp high in afternoon shift",
     "severity": "medium",
     "clusterId": "overheating",
-    "date": "2026-04-07"
+    "date": "2026-04-07",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0044",
@@ -484,7 +613,10 @@
     "sentence": "Seat erosion on discharge valve on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-04-07"
+    "date": "2026-04-07",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0045",
@@ -495,7 +627,10 @@
     "sentence": "Runs hot under load, cooler fins dirty",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-04-11"
+    "date": "2026-04-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0046",
@@ -506,7 +641,10 @@
     "sentence": "Bearing running hot on crankcase",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-04-15"
+    "date": "2026-04-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0047",
@@ -517,7 +655,10 @@
     "sentence": "Auto drain valve sticking open now and then",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-04-15"
+    "date": "2026-04-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0048",
@@ -528,7 +669,10 @@
     "sentence": "Main bearing noise on crankcase",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-04-17"
+    "date": "2026-04-17",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0049",
@@ -539,7 +683,10 @@
     "sentence": "Coupling shows visible wear on motor side",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-04-21"
+    "date": "2026-04-21",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0050",
@@ -550,7 +697,10 @@
     "sentence": "Seat erosion on discharge valve at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-04-23"
+    "date": "2026-04-23",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0051",
@@ -561,7 +711,10 @@
     "sentence": "Filter blocked on suction side",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-04-26"
+    "date": "2026-04-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0052",
@@ -572,7 +725,10 @@
     "sentence": "Filter overdue, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-04-28"
+    "date": "2026-04-28",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0053",
@@ -583,7 +739,10 @@
     "sentence": "Filter blocked, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-05-02"
+    "date": "2026-05-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0054",
@@ -594,7 +753,10 @@
     "sentence": "Runs hot under load twice this week",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-05-03"
+    "date": "2026-05-03",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0055",
@@ -605,7 +767,10 @@
     "sentence": "Intake restricted on suction side",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-05-04"
+    "date": "2026-05-04",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0056",
@@ -616,7 +781,10 @@
     "sentence": "Seat erosion on discharge valve at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-05-05"
+    "date": "2026-05-05",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0057",
@@ -627,7 +795,10 @@
     "sentence": "High vibration at bearing under full load",
     "severity": "medium",
     "clusterId": "bearing-wear",
-    "date": "2026-05-07"
+    "date": "2026-05-07",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0058",
@@ -638,7 +809,10 @@
     "sentence": "Valve not sealing, seat damaged on cylinder head side",
     "severity": "critical",
     "clusterId": "valve-seat-wear",
-    "date": "2026-05-08"
+    "date": "2026-05-08",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0059",
@@ -649,7 +823,10 @@
     "sentence": "Misalignment at coupling",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-05-10"
+    "date": "2026-05-10",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0060",
@@ -660,7 +837,10 @@
     "sentence": "High vibration at bearing, vibration 7.1 mm/s",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-05-13"
+    "date": "2026-05-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0061",
@@ -671,7 +851,10 @@
     "sentence": "DP across filter high, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-05-13"
+    "date": "2026-05-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0062",
@@ -682,7 +865,10 @@
     "sentence": "Oil weep at shaft, approx 3 drops/min",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-05-16"
+    "date": "2026-05-16",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0063",
@@ -693,7 +879,10 @@
     "sentence": "Runs hot under load, cooler fins dirty",
     "severity": "medium",
     "clusterId": "overheating",
-    "date": "2026-05-18"
+    "date": "2026-05-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0064",
@@ -704,7 +893,10 @@
     "sentence": "Valve seat worn on stage 1 discharge",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-05-27"
+    "date": "2026-05-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0065",
@@ -715,7 +907,10 @@
     "sentence": "Bearing play observed",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-05-27"
+    "date": "2026-05-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0066",
@@ -726,7 +921,10 @@
     "sentence": "Filter overdue",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-06-02"
+    "date": "2026-06-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0067",
@@ -737,7 +935,10 @@
     "sentence": "Valve not sealing, seat damaged on stage 1 discharge",
     "severity": "low",
     "clusterId": "valve-seat-wear",
-    "date": "2026-06-04"
+    "date": "2026-06-04",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0068",
@@ -748,7 +949,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-06-04"
+    "date": "2026-06-04",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0069",
@@ -759,7 +963,10 @@
     "sentence": "Seal leaking on pump 2",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-06-04"
+    "date": "2026-06-04",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0070",
@@ -770,7 +977,10 @@
     "sentence": "Oil level slightly below min mark, topped up",
     "severity": "medium",
     "clusterId": null,
-    "date": "2026-06-07"
+    "date": "2026-06-07",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0071",
@@ -781,7 +991,10 @@
     "sentence": "Discharge temp high, 108 °C measured",
     "severity": "medium",
     "clusterId": "overheating",
-    "date": "2026-06-07"
+    "date": "2026-06-07",
+    "rootCause": "design",
+    "responsibility": "oem",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0072",
@@ -792,7 +1005,10 @@
     "sentence": "Seat erosion on discharge valve on cylinder head side",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-06-12"
+    "date": "2026-06-12",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0073",
@@ -803,7 +1019,10 @@
     "sentence": "Drive coupling worn, abnormal vibration observed at DE",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-06-12"
+    "date": "2026-06-12",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0074",
@@ -814,7 +1033,10 @@
     "sentence": "Pitting on valve seat found during teardown",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-06-14"
+    "date": "2026-06-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0075",
@@ -825,7 +1047,10 @@
     "sentence": "High vibration at bearing",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-06-14"
+    "date": "2026-06-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0076",
@@ -836,7 +1061,10 @@
     "sentence": "Anchor bolt missing on base frame",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-06-15"
+    "date": "2026-06-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0077",
@@ -847,7 +1075,10 @@
     "sentence": "Intake restricted, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-06-17"
+    "date": "2026-06-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0078",
@@ -858,7 +1089,10 @@
     "sentence": "Discharge temp high",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-06-19"
+    "date": "2026-06-19",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0079",
@@ -869,7 +1103,10 @@
     "sentence": "Motor cable insulation worn near gland",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-06-19"
+    "date": "2026-06-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0080",
@@ -880,7 +1117,10 @@
     "sentence": "Filter blocked (last change 14 months ago)",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-06-19"
+    "date": "2026-06-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0081",
@@ -891,7 +1131,10 @@
     "sentence": "DP across filter high (last change 14 months ago)",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-07-01"
+    "date": "2026-07-01",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0082",
@@ -902,7 +1145,10 @@
     "sentence": "Oil weep at shaft after restart",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-07-01"
+    "date": "2026-07-01",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0083",
@@ -913,7 +1159,10 @@
     "sentence": "High vibration at bearing confirmed with stethoscope",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-07-02"
+    "date": "2026-07-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0084",
@@ -924,7 +1173,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-07-05"
+    "date": "2026-07-05",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0085",
@@ -935,7 +1187,10 @@
     "sentence": "Pitting on valve seat on cylinder head side",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-07-05"
+    "date": "2026-07-05",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0086",
@@ -946,7 +1201,10 @@
     "sentence": "Insert cracked on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-07-10"
+    "date": "2026-07-10",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0087",
@@ -957,7 +1215,10 @@
     "sentence": "Seat erosion on discharge valve on stage 1 discharge",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-07-11"
+    "date": "2026-07-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0088",
@@ -968,7 +1229,10 @@
     "sentence": "Insert cracked, needs alignment check",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-07-13"
+    "date": "2026-07-13",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0089",
@@ -979,7 +1243,10 @@
     "sentence": "Seat erosion on discharge valve at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-07-13"
+    "date": "2026-07-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0090",
@@ -990,7 +1257,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-07-13"
+    "date": "2026-07-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0091",
@@ -1001,7 +1271,10 @@
     "sentence": "Coupling shows visible wear after 9k running hours",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-07-13"
+    "date": "2026-07-13",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0092",
@@ -1012,7 +1285,10 @@
     "sentence": "Oil weep at shaft, approx 3 drops/min",
     "severity": "low",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-07-15"
+    "date": "2026-07-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0093",
@@ -1023,7 +1299,10 @@
     "sentence": "Mechanical seal failure on pump 2",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-07-17"
+    "date": "2026-07-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0094",
@@ -1034,7 +1313,10 @@
     "sentence": "Filter blocked, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-07-17"
+    "date": "2026-07-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0095",
@@ -1045,7 +1327,10 @@
     "sentence": "Filter blocked (last change 14 months ago)",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-07-20"
+    "date": "2026-07-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0096",
@@ -1056,7 +1341,10 @@
     "sentence": "Main bearing noise",
     "severity": "medium",
     "clusterId": "bearing-wear",
-    "date": "2026-07-26"
+    "date": "2026-07-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0097",
@@ -1067,7 +1355,10 @@
     "sentence": "Fan not keeping up, 108 °C measured",
     "severity": "critical",
     "clusterId": "overheating",
-    "date": "2026-07-28"
+    "date": "2026-07-28",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0098",
@@ -1078,7 +1369,10 @@
     "sentence": "Pitting on valve seat",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-08-06"
+    "date": "2026-08-06",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0099",
@@ -1089,7 +1383,10 @@
     "sentence": "Discharge temp high",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-08-07"
+    "date": "2026-08-07",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0100",
@@ -1100,7 +1397,10 @@
     "sentence": "Valve seat worn on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-08-07"
+    "date": "2026-08-07",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0101",
@@ -1111,7 +1411,10 @@
     "sentence": "Motor cable insulation worn near gland",
     "severity": "medium",
     "clusterId": null,
-    "date": "2026-08-10"
+    "date": "2026-08-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0102",
@@ -1122,7 +1425,10 @@
     "sentence": "DP across filter high",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-08-10"
+    "date": "2026-08-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0103",
@@ -1133,7 +1439,10 @@
     "sentence": "High vibration at bearing under full load",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-08-11"
+    "date": "2026-08-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0104",
@@ -1144,7 +1453,10 @@
     "sentence": "Drive coupling worn",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-08-13"
+    "date": "2026-08-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0105",
@@ -1155,7 +1467,10 @@
     "sentence": "Loose terminal in control panel, tightened",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-08-13"
+    "date": "2026-08-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0106",
@@ -1166,7 +1481,10 @@
     "sentence": "Bearing running hot confirmed with stethoscope",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-08-13"
+    "date": "2026-08-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0107",
@@ -1177,7 +1495,10 @@
     "sentence": "Paint damage on enclosure side panel, cosmetic only",
     "severity": "medium",
     "clusterId": null,
-    "date": "2026-08-14"
+    "date": "2026-08-14",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0108",
@@ -1188,7 +1509,10 @@
     "sentence": "Seat erosion on discharge valve, approx 0.3 mm wear",
     "severity": "critical",
     "clusterId": "valve-seat-wear",
-    "date": "2026-08-16"
+    "date": "2026-08-16",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0109",
@@ -1199,7 +1523,10 @@
     "sentence": "Filter overdue on suction side",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-08-16"
+    "date": "2026-08-16",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0110",
@@ -1210,7 +1537,10 @@
     "sentence": "Coupling shows visible wear, needs alignment check",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-08-17"
+    "date": "2026-08-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0111",
@@ -1221,7 +1551,10 @@
     "sentence": "Seal leaking, approx 3 drops/min",
     "severity": "low",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-08-17"
+    "date": "2026-08-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0112",
@@ -1232,7 +1565,10 @@
     "sentence": "Insert cracked, needs alignment check",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-08-18"
+    "date": "2026-08-18",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0113",
@@ -1243,7 +1579,10 @@
     "sentence": "Filter blocked on suction side",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-08-18"
+    "date": "2026-08-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0114",
@@ -1254,7 +1593,10 @@
     "sentence": "Seal leaking, approx 3 drops/min",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-08-18"
+    "date": "2026-08-18",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0115",
@@ -1265,7 +1607,10 @@
     "sentence": "Drive coupling worn, needs alignment check",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-08-20"
+    "date": "2026-08-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0116",
@@ -1276,7 +1621,10 @@
     "sentence": "Runs hot under load, 108 °C measured",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-08-20"
+    "date": "2026-08-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0117",
@@ -1287,7 +1635,10 @@
     "sentence": "Main bearing noise, vibration 7.1 mm/s",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-08-20"
+    "date": "2026-08-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0118",
@@ -1298,7 +1649,10 @@
     "sentence": "Pressure gauge glass cracked, reading still ok",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-08-25"
+    "date": "2026-08-25",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0119",
@@ -1309,7 +1663,10 @@
     "sentence": "Oil weep at shaft after restart",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-08-27"
+    "date": "2026-08-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0120",
@@ -1320,7 +1677,10 @@
     "sentence": "Main bearing noise on crankcase",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-09-01"
+    "date": "2026-09-01",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0121",
@@ -1331,7 +1691,10 @@
     "sentence": "Insert cracked on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-09-02"
+    "date": "2026-09-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0122",
@@ -1342,7 +1705,10 @@
     "sentence": "Thermal trip, cooler fins dirty",
     "severity": "critical",
     "clusterId": "overheating",
-    "date": "2026-09-03"
+    "date": "2026-09-03",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0123",
@@ -1353,7 +1719,10 @@
     "sentence": "Bearing play observed on crankcase",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-09-03"
+    "date": "2026-09-03",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0124",
@@ -1364,7 +1733,10 @@
     "sentence": "Intake restricted (last change 14 months ago)",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-09-03"
+    "date": "2026-09-03",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0125",
@@ -1375,7 +1747,10 @@
     "sentence": "Hose clamp corroded on condensate drain line",
     "severity": "medium",
     "clusterId": null,
-    "date": "2026-09-04"
+    "date": "2026-09-04",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0126",
@@ -1386,7 +1761,10 @@
     "sentence": "Coupling shows visible wear on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-09-12"
+    "date": "2026-09-12",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0127",
@@ -1397,7 +1775,10 @@
     "sentence": "High vibration at bearing at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-09-13"
+    "date": "2026-09-13",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0128",
@@ -1408,7 +1789,10 @@
     "sentence": "Valve seat worn on stage 1 discharge",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-20"
+    "date": "2026-09-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0129",
@@ -1419,7 +1803,10 @@
     "sentence": "Drive coupling worn, abnormal vibration observed at DE",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-09-20"
+    "date": "2026-09-20",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0130",
@@ -1430,7 +1817,10 @@
     "sentence": "Drip at seal housing after restart",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-09-20"
+    "date": "2026-09-20",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0131",
@@ -1441,7 +1831,10 @@
     "sentence": "Coupling shows visible wear on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-09-21"
+    "date": "2026-09-21",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0132",
@@ -1452,7 +1845,10 @@
     "sentence": "Seat erosion on discharge valve, approx 0.3 mm wear",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-22"
+    "date": "2026-09-22",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0133",
@@ -1463,7 +1859,10 @@
     "sentence": "Valve seat worn at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-22"
+    "date": "2026-09-22",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0134",
@@ -1474,7 +1873,10 @@
     "sentence": "Pitting on valve seat, approx 0.3 mm wear",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-22"
+    "date": "2026-09-22",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0135",
@@ -1485,7 +1887,10 @@
     "sentence": "Oil weep at shaft, approx 3 drops/min",
     "severity": "low",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-09-22"
+    "date": "2026-09-22",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0136",
@@ -1496,7 +1901,10 @@
     "sentence": "Valve not sealing, seat damaged on stage 1 discharge",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0137",
@@ -1507,7 +1915,10 @@
     "sentence": "Filter overdue (last change 14 months ago)",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0138",
@@ -1518,7 +1929,10 @@
     "sentence": "Mechanical seal failure at NDE",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0139",
@@ -1529,7 +1943,10 @@
     "sentence": "Pitting on valve seat on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-24"
+    "date": "2026-09-24",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0140",
@@ -1540,7 +1957,10 @@
     "sentence": "Valve not sealing, seat damaged on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-09-25"
+    "date": "2026-09-25",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0141",
@@ -1551,7 +1971,10 @@
     "sentence": "High vibration at bearing at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-09-25"
+    "date": "2026-09-25",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0142",
@@ -1562,7 +1985,10 @@
     "sentence": "Discharge temp high",
     "severity": "critical",
     "clusterId": "overheating",
-    "date": "2026-09-27"
+    "date": "2026-09-27",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0143",
@@ -1573,7 +1999,10 @@
     "sentence": "Thermal trip, cooler fins dirty",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-10-03"
+    "date": "2026-10-03",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0144",
@@ -1584,7 +2013,10 @@
     "sentence": "Bearing play observed on crankcase",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-10-04"
+    "date": "2026-10-04",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0145",
@@ -1595,7 +2027,10 @@
     "sentence": "Insert cracked, abnormal vibration observed at DE",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-10-05"
+    "date": "2026-10-05",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0146",
@@ -1606,7 +2041,10 @@
     "sentence": "Main bearing noise, vibration 7.1 mm/s",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-10-05"
+    "date": "2026-10-05",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0147",
@@ -1617,7 +2055,10 @@
     "sentence": "Bearing play observed under full load",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-10-10"
+    "date": "2026-10-10",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0148",
@@ -1628,7 +2069,10 @@
     "sentence": "Seat erosion on discharge valve",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-10-10"
+    "date": "2026-10-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0149",
@@ -1639,7 +2083,10 @@
     "sentence": "Discharge temp high twice this week",
     "severity": "medium",
     "clusterId": "overheating",
-    "date": "2026-10-14"
+    "date": "2026-10-14",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0150",
@@ -1650,7 +2097,10 @@
     "sentence": "Valve not sealing, seat damaged on stage 1 discharge",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-10-14"
+    "date": "2026-10-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0151",
@@ -1661,7 +2111,10 @@
     "sentence": "Coupling shows visible wear",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-10-15"
+    "date": "2026-10-15",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0152",
@@ -1672,7 +2125,10 @@
     "sentence": "Oil weep at shaft on pump 2",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "rootCause": "design",
+    "responsibility": "oem",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0153",
@@ -1683,7 +2139,10 @@
     "sentence": "Filter blocked",
     "severity": "high",
     "clusterId": "filter-clogging",
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0154",
@@ -1694,7 +2153,10 @@
     "sentence": "Drive coupling worn on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-10-17"
+    "date": "2026-10-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0155",
@@ -1705,7 +2167,10 @@
     "sentence": "Pitting on valve seat",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-10-17"
+    "date": "2026-10-17",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0156",
@@ -1716,7 +2181,10 @@
     "sentence": "Valve seat worn at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-10-19"
+    "date": "2026-10-19",
+    "rootCause": "design",
+    "responsibility": "oem",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0157",
@@ -1727,7 +2195,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-10-19"
+    "date": "2026-10-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0158",
@@ -1738,7 +2209,10 @@
     "sentence": "Filter blocked",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-10-19"
+    "date": "2026-10-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0159",
@@ -1749,7 +2223,10 @@
     "sentence": "Drip at seal housing after restart",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-10-19"
+    "date": "2026-10-19",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0160",
@@ -1760,7 +2237,10 @@
     "sentence": "Valve seat worn on stage 1 discharge",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0161",
@@ -1771,7 +2251,10 @@
     "sentence": "Oil weep at shaft on pump 2",
     "severity": "low",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0162",
@@ -1782,7 +2265,10 @@
     "sentence": "Misalignment at coupling, abnormal vibration observed at DE",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-10-27"
+    "date": "2026-10-27",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0163",
@@ -1793,7 +2279,10 @@
     "sentence": "Valve seat worn, approx 0.3 mm wear",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0164",
@@ -1804,7 +2293,10 @@
     "sentence": "Valve not sealing, seat damaged on cylinder head side",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-03"
+    "date": "2026-11-03",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0165",
@@ -1815,7 +2307,10 @@
     "sentence": "Loose terminal in control panel, tightened",
     "severity": "medium",
     "clusterId": null,
-    "date": "2026-11-06"
+    "date": "2026-11-06",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0166",
@@ -1826,7 +2321,10 @@
     "sentence": "Mechanical seal failure",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-11-06"
+    "date": "2026-11-06",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0167",
@@ -1837,7 +2335,10 @@
     "sentence": "Bearing play observed, vibration 7.1 mm/s",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0168",
@@ -1848,7 +2349,10 @@
     "sentence": "Thermal trip",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0169",
@@ -1859,7 +2363,10 @@
     "sentence": "Pitting on valve seat, approx 0.3 mm wear",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-11"
+    "date": "2026-11-11",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0170",
@@ -1870,7 +2377,10 @@
     "sentence": "Pitting on valve seat found during teardown",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-11"
+    "date": "2026-11-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0171",
@@ -1881,7 +2391,10 @@
     "sentence": "Paint damage on enclosure side panel, cosmetic only",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-11-12"
+    "date": "2026-11-12",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0172",
@@ -1892,7 +2405,10 @@
     "sentence": "Insert cracked, needs alignment check",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-11-13"
+    "date": "2026-11-13",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0173",
@@ -1903,7 +2419,10 @@
     "sentence": "Auto drain valve sticking open now and then",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-11-14"
+    "date": "2026-11-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0174",
@@ -1914,7 +2433,10 @@
     "sentence": "Coupling shows visible wear, needs alignment check",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0175",
@@ -1925,7 +2447,10 @@
     "sentence": "Bearing play observed",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0176",
@@ -1936,7 +2461,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-11-18"
+    "date": "2026-11-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0177",
@@ -1947,7 +2475,10 @@
     "sentence": "Intake restricted",
     "severity": "medium",
     "clusterId": "filter-clogging",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0178",
@@ -1958,7 +2489,10 @@
     "sentence": "Bearing running hot",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0179",
@@ -1969,7 +2503,10 @@
     "sentence": "Thermal trip, 108 °C measured",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-11-24"
+    "date": "2026-11-24",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "escalated"
   },
   {
     "id": "fnd-0180",
@@ -1980,7 +2517,10 @@
     "sentence": "Coupling shows visible wear, abnormal vibration observed at DE",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0181",
@@ -1991,7 +2531,10 @@
     "sentence": "Seat erosion on discharge valve, approx 0.3 mm wear",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0182",
@@ -2002,7 +2545,10 @@
     "sentence": "Misalignment at coupling on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0183",
@@ -2013,7 +2559,10 @@
     "sentence": "Valve seat worn found during teardown",
     "severity": "medium",
     "clusterId": "valve-seat-wear",
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0184",
@@ -2024,7 +2573,10 @@
     "sentence": "High vibration at bearing on crankcase",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0185",
@@ -2035,7 +2587,10 @@
     "sentence": "DP across filter high on suction side",
     "severity": "high",
     "clusterId": "filter-clogging",
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0186",
@@ -2046,7 +2601,10 @@
     "sentence": "Seal leaking after restart",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0187",
@@ -2057,7 +2615,10 @@
     "sentence": "Oil weep at shaft, approx 3 drops/min",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0188",
@@ -2068,7 +2629,10 @@
     "sentence": "Misalignment at coupling on motor side",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0189",
@@ -2079,7 +2643,10 @@
     "sentence": "Valve seat worn",
     "severity": "critical",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0190",
@@ -2090,7 +2657,10 @@
     "sentence": "Misalignment at coupling, abnormal vibration observed at DE",
     "severity": "high",
     "clusterId": "coupling-wear",
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0191",
@@ -2101,7 +2671,10 @@
     "sentence": "Seat erosion on discharge valve found during teardown",
     "severity": "critical",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0192",
@@ -2112,7 +2685,10 @@
     "sentence": "Thermal trip twice this week",
     "severity": "critical",
     "clusterId": "overheating",
-    "date": "2026-12-03"
+    "date": "2026-12-03",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0193",
@@ -2123,7 +2699,10 @@
     "sentence": "Coupling shows visible wear after 9k running hours",
     "severity": "low",
     "clusterId": "coupling-wear",
-    "date": "2026-12-08"
+    "date": "2026-12-08",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0194",
@@ -2134,7 +2713,10 @@
     "sentence": "Main bearing noise on crankcase",
     "severity": "medium",
     "clusterId": "bearing-wear",
-    "date": "2026-12-10"
+    "date": "2026-12-10",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0195",
@@ -2145,7 +2727,10 @@
     "sentence": "Drip at seal housing on pump 2",
     "severity": "medium",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-12-11"
+    "date": "2026-12-11",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0196",
@@ -2156,7 +2741,10 @@
     "sentence": "Valve not sealing, seat damaged, approx 0.3 mm wear",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-12"
+    "date": "2026-12-12",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0197",
@@ -2167,7 +2755,10 @@
     "sentence": "Main bearing noise confirmed with stethoscope",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "rootCause": "vendor",
+    "responsibility": "supplier",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0198",
@@ -2178,7 +2769,10 @@
     "sentence": "Intake restricted, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0199",
@@ -2189,7 +2783,10 @@
     "sentence": "Safety label faded, needs replacement",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-12-14"
+    "date": "2026-12-14",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0200",
@@ -2200,7 +2797,10 @@
     "sentence": "Discharge temp high",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-12-15"
+    "date": "2026-12-15",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0201",
@@ -2211,7 +2811,10 @@
     "sentence": "Runs hot under load twice this week",
     "severity": "high",
     "clusterId": "overheating",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "rootCause": "process",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0202",
@@ -2222,7 +2825,10 @@
     "sentence": "Drip at seal housing at NDE",
     "severity": "high",
     "clusterId": "shaft-seal-leak",
-    "date": "2026-12-16"
+    "date": "2026-12-16",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0203",
@@ -2233,7 +2839,10 @@
     "sentence": "High vibration at bearing on crankcase",
     "severity": "critical",
     "clusterId": "bearing-wear",
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0204",
@@ -2244,7 +2853,10 @@
     "sentence": "Pitting on valve seat on stage 1 discharge",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0205",
@@ -2255,7 +2867,10 @@
     "sentence": "Valve seat worn on cylinder head side",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0206",
@@ -2266,7 +2881,10 @@
     "sentence": "Main bearing noise at DE side",
     "severity": "high",
     "clusterId": "bearing-wear",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0207",
@@ -2277,7 +2895,10 @@
     "sentence": "Valve seat worn at cyl 2",
     "severity": "high",
     "clusterId": "valve-seat-wear",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0208",
@@ -2288,7 +2909,10 @@
     "sentence": "Misalignment at coupling after 9k running hours",
     "severity": "medium",
     "clusterId": "coupling-wear",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "installation",
+    "responsibility": "service",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0209",
@@ -2299,7 +2923,10 @@
     "sentence": "Anchor bolt missing on base frame",
     "severity": "low",
     "clusterId": null,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "repaired"
   },
   {
     "id": "fnd-0210",
@@ -2310,7 +2937,10 @@
     "sentence": "Filter blocked",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   },
   {
     "id": "fnd-0211",
@@ -2321,6 +2951,9 @@
     "sentence": "Filter blocked, changed on site",
     "severity": "low",
     "clusterId": "filter-clogging",
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "rootCause": "maintenance",
+    "responsibility": "customer",
+    "fixType": "replaced"
   }
 ]

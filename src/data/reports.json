@@ -182,7 +182,7 @@
     "type": "inspection",
     "date": "2026-01-23",
     "summary": "Inspection of NA-200 NA200-24-3046: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise. Oil sample taken for analysis. Customer signed off.",
+    "notes": "Checked crankcase and running gear. Main bearing noise. Oil sample taken for analysis. Hot discharge line not insulated near walkway. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -230,7 +230,7 @@
     "type": "repair",
     "date": "2026-01-27",
     "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Recommend main bearing replacement within 4 weeks. No hot-surface warning near cylinder head. Customer informed.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -413,7 +413,7 @@
     "type": "inspection",
     "date": "2026-02-19",
     "summary": "Inspection of NP-80 NP80-22-5227: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Filter blocked (last change 14 months ago). Filter replaced. Discussed with maintenance head.",
+    "notes": "Routine check of pump intake. Filter blocked (last change 14 months ago). Filter replaced. Unit running 2,000 hours past recommended overhaul. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -434,7 +434,7 @@
     "type": "inspection",
     "date": "2026-02-20",
     "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on cylinder head side. Valve seat kit to be quoted. Oil change overdue by about 1,500 hours. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -468,7 +468,7 @@
     "type": "repair",
     "date": "2026-02-23",
     "summary": "Repair of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Intake restricted on suction side. Filter replaced. Customer informed.",
+    "notes": "Routine check of pump intake. Intake restricted on suction side. Filter replaced. Coupling guard missing after last motor swap. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -674,7 +674,7 @@
     "type": "preventive",
     "date": "2026-03-20",
     "summary": "Preventive of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Recommend main bearing replacement within 4 weeks. Customer signed off.",
+    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Recommend main bearing replacement within 4 weeks. Small leak at discharge flange, tightened. Bearing set advised in March not ordered, same noise returned. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -743,7 +743,7 @@
     "type": "preventive",
     "date": "2026-03-27",
     "summary": "Preventive of NP-80 NP80-25-6064: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Customer informed.",
+    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Unit running 2,000 hours past recommended overhaul. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -798,7 +798,7 @@
     "type": "inspection",
     "date": "2026-04-01",
     "summary": "Inspection of NP-40 NP40-24-2288: 1 finding, lead issue seal.",
-    "notes": "Inspected pump and seal area. Seal leaking, approx 3 drops/min. Seal kit to be quoted. Photos attached in FieldPro.",
+    "notes": "Inspected pump and seal area. Seal leaking, approx 3 drops/min. Seal kit to be quoted. High humidity at intake, condensate drains not checked. Photos attached in FieldPro.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -813,7 +813,7 @@
     "type": "preventive",
     "date": "2026-04-02",
     "summary": "Preventive of NA-500 NA500-25-8324: 1 finding, lead issue drain line.",
-    "notes": "General inspection of unit and auxiliaries. Hose clamp corroded on condensate drain line. Discussed with maintenance head.",
+    "notes": "General inspection of unit and auxiliaries. Hose clamp corroded on condensate drain line. Unit running 2,000 hours past recommended overhaul. Discussed with maintenance head.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -915,7 +915,7 @@
     "type": "preventive",
     "date": "2026-04-15",
     "summary": "Preventive of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing running hot on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "notes": "Checked crankcase and running gear. Bearing running hot on crankcase. Recommend main bearing replacement within 4 weeks. Valves running well past the 8,000-hour service interval. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -951,7 +951,7 @@
     "type": "inspection",
     "date": "2026-04-17",
     "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise on crankcase. Oil sample taken for analysis. Unit returned to service.",
+    "notes": "Checked crankcase and running gear. Main bearing noise on crankcase. Oil sample taken for analysis. Dryer bypassed by operators to keep pressure up. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -1019,7 +1019,7 @@
     "type": "repair",
     "date": "2026-04-23",
     "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve at cyl 2. Recommend valve seat kit replacement at next stop. Photos attached in FieldPro.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve at cyl 2. Recommend valve seat kit replacement at next stop. High humidity at intake, condensate drains not checked. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-valve-seat-kit",
@@ -1074,7 +1074,7 @@
     "type": "repair",
     "date": "2026-04-28",
     "summary": "Repair of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Filter overdue, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "notes": "Routine check of pump intake. Filter overdue, changed on site. Filter replaced. Planned overhaul deferred to next budget year. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -1123,7 +1123,7 @@
     "type": "inspection",
     "date": "2026-05-03",
     "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue cooling.",
-    "notes": "Checked cooling circuit and temperatures. Runs hot under load twice this week. Recommend cooler cleaning and fan check. Customer informed.",
+    "notes": "Checked cooling circuit and temperatures. Runs hot under load twice this week. Recommend cooler cleaning and fan check. Valve seat kit recommended at last visit was not ordered by the plant. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-pressure-switch",
@@ -1186,7 +1186,7 @@
     "type": "inspection",
     "date": "2026-05-07",
     "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. High vibration at bearing under full load. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing under full load. Recommend main bearing replacement within 4 weeks. Small leak at discharge flange, tightened. Oil change overdue by about 1,500 hours. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -1291,7 +1291,7 @@
     "type": "inspection",
     "date": "2026-05-16",
     "summary": "Inspection of NP-80 NP80-19-3585: 1 finding, lead issue seal.",
-    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Customer informed.",
+    "notes": "Inspected pump and seal area. Oil weep at shaft, approx 3 drops/min. Seal kit to be quoted. Valve seat kit recommended at last visit was not ordered by the plant. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-gasket-set",
@@ -1333,7 +1333,7 @@
     "type": "inspection",
     "date": "2026-05-27",
     "summary": "Inspection of NA-350 NA350-22-0344: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Valve seat kit to be quoted. Oil change overdue by about 1,500 hours. Customer signed off.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -1516,7 +1516,7 @@
     "type": "inspection",
     "date": "2026-06-12",
     "summary": "Inspection of NA-200 NA200-22-8074: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve on cylinder head side. Recommend valve seat kit replacement at next stop. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve on cylinder head side. Recommend valve seat kit replacement at next stop. Valves running well past the 8,000-hour service interval. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -1537,7 +1537,7 @@
     "type": "repair",
     "date": "2026-06-12",
     "summary": "Repair of NA-500 NA500-25-8324: 1 finding, lead issue drive.",
-    "notes": "Inspected drive assembly. Drive coupling worn, abnormal vibration observed at DE. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "notes": "Inspected drive assembly. Drive coupling worn, abnormal vibration observed at DE. Recommend replacing coupling within 4 weeks. No hot-surface warning near cylinder head. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-coupling-insert",
@@ -1558,7 +1558,7 @@
     "type": "preventive",
     "date": "2026-06-14",
     "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Bearing set advised in March not ordered, same noise returned. Customer signed off.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -1573,7 +1573,7 @@
     "type": "preventive",
     "date": "2026-06-14",
     "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. High vibration at bearing. Oil sample taken for analysis. Customer informed.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing. Oil sample taken for analysis. Intake air dusty, filter housing door left open. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-crank-bearing",
@@ -1609,7 +1609,7 @@
     "type": "preventive",
     "date": "2026-06-17",
     "summary": "Preventive of NP-80 NP80-21-4561: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Intake restricted, changed on site. Filter replaced. Customer informed.",
+    "notes": "Routine check of pump intake. Intake restricted, changed on site. Filter replaced. Valve seat kit recommended at last visit was not ordered by the plant. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -1630,7 +1630,7 @@
     "type": "repair",
     "date": "2026-06-19",
     "summary": "Repair of NA-200 NA200-25-8870: 1 finding, lead issue cooling.",
-    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Customer to improve room ventilation. Customer signed off.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Customer to improve room ventilation. Intake air dusty, filter housing door left open. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-cooling-fan",
@@ -1700,7 +1700,7 @@
     "type": "inspection",
     "date": "2026-07-02",
     "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Oil sample taken for analysis. Customer signed off.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing confirmed with stethoscope. Oil sample taken for analysis. Intake air dusty, filter housing door left open. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-crank-bearing",
@@ -1721,7 +1721,7 @@
     "type": "inspection",
     "date": "2026-07-05",
     "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Recommend main bearing replacement within 4 weeks. Burn marks on main contactor, arc flash risk flagged to electrician. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -1930,7 +1930,7 @@
     "type": "inspection",
     "date": "2026-07-17",
     "summary": "Inspection of NP-40 NP40-19-3110: 2 findings, lead issue seal.",
-    "notes": "Inspected pump and seal area. Mechanical seal failure on pump 2. Filter blocked, changed on site. Seal kit to be quoted. Customer informed.",
+    "notes": "Inspected pump and seal area. Mechanical seal failure on pump 2. Filter blocked, changed on site. Seal kit to be quoted. Spare seal kit from previous quote still not ordered. Customer informed.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -1993,7 +1993,7 @@
     "type": "preventive",
     "date": "2026-07-26",
     "summary": "Preventive of NA-200 NA200-20-0056: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise. Recommend main bearing replacement within 4 weeks. Customer informed.",
+    "notes": "Checked crankcase and running gear. Main bearing noise. Recommend main bearing replacement within 4 weeks. Small leak at discharge flange, tightened. Customer informed.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -2135,7 +2135,7 @@
     "type": "inspection",
     "date": "2026-08-13",
     "summary": "Inspection of NA-350 NA350-21-3887: 3 findings, lead issue drive.",
-    "notes": "Inspected drive assembly. Drive coupling worn. Loose terminal in control panel, tightened. Bearing running hot confirmed with stethoscope. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "notes": "Inspected drive assembly. Drive coupling worn. Loose terminal in control panel, tightened. Bearing running hot confirmed with stethoscope. Recommend replacing coupling within 4 weeks. Belt guard removed and not refitted. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-crank-bearing",
@@ -2158,7 +2158,7 @@
     "type": "repair",
     "date": "2026-08-14",
     "summary": "Repair of NA-200 NA200-21-2849: 1 finding, lead issue enclosure.",
-    "notes": "General inspection of unit and auxiliaries. Paint damage on enclosure side panel, cosmetic only. Customer signed off.",
+    "notes": "General inspection of unit and auxiliaries. Paint damage on enclosure side panel, cosmetic only. Unit run above rated discharge pressure during peak season. Customer signed off.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -2173,7 +2173,7 @@
     "type": "preventive",
     "date": "2026-08-16",
     "summary": "Preventive of NA-200 NA200-24-3046: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve, approx 0.3 mm wear. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Seat erosion on discharge valve, approx 0.3 mm wear. Valve seat kit to be quoted. Intake air dusty, filter housing door left open. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -2251,7 +2251,7 @@
     "type": "inspection",
     "date": "2026-08-18",
     "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue drive.",
-    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Photos attached in FieldPro.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Valves running well past the 8,000-hour service interval. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-coupling-insert",
@@ -2294,7 +2294,7 @@
     "type": "inspection",
     "date": "2026-08-20",
     "summary": "Inspection of NA-500 NA500-20-0408: 2 findings, lead issue drive.",
-    "notes": "Inspected drive assembly. Drive coupling worn, needs alignment check. Runs hot under load, 108 °C measured. Coupling insert to be ordered. Unit returned to service.",
+    "notes": "Inspected drive assembly. Drive coupling worn, needs alignment check. Runs hot under load, 108 °C measured. Coupling insert to be ordered. Unit run above rated discharge pressure during peak season. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-drive-coupling",
@@ -2393,7 +2393,7 @@
     "type": "inspection",
     "date": "2026-09-02",
     "summary": "Inspection of NA-200 NA200-20-0056: 1 finding, lead issue drive.",
-    "notes": "Inspected drive assembly. Insert cracked on motor side. Recommend replacing coupling within 4 weeks. Customer informed.",
+    "notes": "Inspected drive assembly. Insert cracked on motor side. Recommend replacing coupling within 4 weeks. Burn marks on main contactor, arc flash risk flagged to electrician. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-drive-coupling",
@@ -2435,7 +2435,7 @@
     "type": "inspection",
     "date": "2026-09-03",
     "summary": "Inspection of NA-350 NA350-25-5979: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Recommend main bearing replacement within 4 weeks. Discussed with maintenance head.",
+    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Recommend main bearing replacement within 4 weeks. Unit running 2,000 hours past recommended overhaul. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -2580,7 +2580,7 @@
     "type": "repair",
     "date": "2026-09-20",
     "summary": "Repair of NA-350 NA350-24-0187: 2 findings, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Drive coupling worn, abnormal vibration observed at DE. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on stage 1 discharge. Drive coupling worn, abnormal vibration observed at DE. Valve seat kit to be quoted. Gas leak at drain valve connection, isolated and re-sealed. Filter change postponed twice by plant maintenance. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-drive-coupling",
@@ -2617,7 +2617,7 @@
     "type": "inspection",
     "date": "2026-09-21",
     "summary": "Inspection of NA-500 NA500-23-8172: 1 finding, lead issue drive.",
-    "notes": "Inspected drive assembly. Coupling shows visible wear on motor side. Coupling insert to be ordered. Customer informed.",
+    "notes": "Inspected drive assembly. Coupling shows visible wear on motor side. Coupling insert to be ordered. Belt guard removed and not refitted. Intake air dusty, filter housing door left open. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-coupling-insert",
@@ -2680,7 +2680,7 @@
     "type": "inspection",
     "date": "2026-09-22",
     "summary": "Inspection of NA-350 NA350-25-9004: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Recommend valve seat kit replacement at next stop. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Recommend valve seat kit replacement at next stop. Small leak at discharge flange, tightened. Unit running 2,000 hours past recommended overhaul. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -2722,7 +2722,7 @@
     "type": "repair",
     "date": "2026-09-23",
     "summary": "Repair of NA-350 NA350-19-6075: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on stage 1 discharge. Recommend valve seat kit replacement at next stop. Unit returned to service.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged on stage 1 discharge. Recommend valve seat kit replacement at next stop. Low-oil trip interlock jumpered out by operators. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-valve-seat-kit",
@@ -2807,7 +2807,7 @@
     "type": "repair",
     "date": "2026-09-25",
     "summary": "Repair of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. High vibration at bearing at DE side. Oil sample taken for analysis. Discussed with maintenance head.",
+    "notes": "Checked crankcase and running gear. High vibration at bearing at DE side. Oil sample taken for analysis. Filter change postponed twice by plant maintenance. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -2841,7 +2841,7 @@
     "type": "preventive",
     "date": "2026-09-27",
     "summary": "Preventive of NA-350 NA350-22-0344: 1 finding, lead issue cooling.",
-    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Recommend cooler cleaning and fan check. Customer signed off.",
+    "notes": "Checked cooling circuit and temperatures. Discharge temp high. Recommend cooler cleaning and fan check. Unit running 2,000 hours past recommended overhaul. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-pressure-switch",
@@ -2896,7 +2896,7 @@
     "type": "preventive",
     "date": "2026-10-04",
     "summary": "Preventive of NA-350 NA350-22-0344: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Oil sample taken for analysis. Photos attached in FieldPro.",
+    "notes": "Checked crankcase and running gear. Bearing play observed on crankcase. Oil sample taken for analysis. Oil change overdue by about 1,500 hours. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -2938,7 +2938,7 @@
     "type": "inspection",
     "date": "2026-10-05",
     "summary": "Inspection of NA-500 NA500-25-8324: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise, vibration 7.1 mm/s. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "notes": "Checked crankcase and running gear. Main bearing noise, vibration 7.1 mm/s. Recommend main bearing replacement within 4 weeks. Panel door left open with live terminals exposed, arc flash risk. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -2959,7 +2959,7 @@
     "type": "inspection",
     "date": "2026-10-10",
     "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Oil sample taken for analysis. Discussed with maintenance head.",
+    "notes": "Checked crankcase and running gear. Bearing play observed under full load. Oil sample taken for analysis. Unit run above rated discharge pressure during peak season. Discussed with maintenance head.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3121,7 +3121,7 @@
     "type": "preventive",
     "date": "2026-10-19",
     "summary": "Preventive of NA-350 NA350-22-0344: 2 findings, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn at cyl 2. Main bearing noise at DE side. Valve seat kit to be quoted. Discussed with maintenance head.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn at cyl 2. Main bearing noise at DE side. Valve seat kit to be quoted. Valves running well past the 8,000-hour service interval. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -3143,7 +3143,7 @@
     "type": "repair",
     "date": "2026-10-19",
     "summary": "Repair of NP-80 NP80-23-3144: 2 findings, lead issue intake.",
-    "notes": "Routine check of pump intake. Filter blocked. Drip at seal housing after restart. Advised customer to shorten filter interval. Unit returned to service.",
+    "notes": "Routine check of pump intake. Filter blocked. Drip at seal housing after restart. Advised customer to shorten filter interval. Enclosure door interlock bypassed with a cable tie. Unit returned to service.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3305,7 +3305,7 @@
     "type": "inspection",
     "date": "2026-11-06",
     "summary": "Inspection of NP-80 NP80-21-4561: 1 finding, lead issue seal.",
-    "notes": "Inspected pump and seal area. Mechanical seal failure. Seal kit to be quoted. Customer signed off.",
+    "notes": "Inspected pump and seal area. Mechanical seal failure. Seal kit to be quoted. Low-oil trip interlock jumpered out by operators. Spare seal kit from previous quote still not ordered. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-gasket-set",
@@ -3326,7 +3326,7 @@
     "type": "preventive",
     "date": "2026-11-10",
     "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed, vibration 7.1 mm/s. Oil sample taken for analysis. Customer informed.",
+    "notes": "Checked crankcase and running gear. Bearing play observed, vibration 7.1 mm/s. Oil sample taken for analysis. Belt guard removed and not refitted. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-crank-bearing",
@@ -3362,7 +3362,7 @@
     "type": "inspection",
     "date": "2026-11-11",
     "summary": "Inspection of NA-350 NA350-24-0187: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat, approx 0.3 mm wear. Valve seat kit to be quoted. Coupling guard missing after last motor swap. Unit run above rated discharge pressure during peak season. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -3383,7 +3383,7 @@
     "type": "repair",
     "date": "2026-11-11",
     "summary": "Repair of NA-350 NA350-25-9004: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Customer signed off.",
+    "notes": "Opened valve covers on stage 1 and 2. Pitting on valve seat found during teardown. Valve seat kit to be quoted. Enclosure door interlock bypassed with a cable tie. Customer signed off.",
     "partsUsed": [
       {
         "partId": "part-valve-seat-kit",
@@ -3432,7 +3432,7 @@
     "type": "inspection",
     "date": "2026-11-13",
     "summary": "Inspection of NA-350 NA350-21-3887: 1 finding, lead issue drive.",
-    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Unit returned to service.",
+    "notes": "Inspected drive assembly. Insert cracked, needs alignment check. Recommend replacing coupling within 4 weeks. Oil change overdue by about 1,500 hours. Unit returned to service.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3447,7 +3447,7 @@
     "type": "inspection",
     "date": "2026-11-14",
     "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue drain valve.",
-    "notes": "General inspection of unit and auxiliaries. Auto drain valve sticking open now and then. Unit returned to service.",
+    "notes": "General inspection of unit and auxiliaries. Auto drain valve sticking open now and then. No hot-surface warning near cylinder head. Intake air dusty, filter housing door left open. Unit returned to service.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3477,7 +3477,7 @@
     "type": "preventive",
     "date": "2026-11-16",
     "summary": "Preventive of NA-350 NA350-24-0187: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing play observed. Recommend main bearing replacement within 4 weeks. Unit returned to service.",
+    "notes": "Checked crankcase and running gear. Bearing play observed. Recommend main bearing replacement within 4 weeks. High humidity at intake, condensate drains not checked. Unit returned to service.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3492,7 +3492,7 @@
     "type": "inspection",
     "date": "2026-11-18",
     "summary": "Inspection of NA-350 NA350-19-6075: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Discussed with maintenance head.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Hot discharge line not insulated near walkway. Planned overhaul deferred to next budget year. Discussed with maintenance head.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3528,7 +3528,7 @@
     "type": "inspection",
     "date": "2026-11-23",
     "summary": "Inspection of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Bearing running hot. Recommend main bearing replacement within 4 weeks. Photos attached in FieldPro.",
+    "notes": "Checked crankcase and running gear. Bearing running hot. Recommend main bearing replacement within 4 weeks. Valve seat kit recommended at last visit was not ordered by the plant. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -3600,7 +3600,7 @@
     "type": "repair",
     "date": "2026-11-26",
     "summary": "Repair of NA-500 NA500-25-8324: 2 findings, lead issue drive.",
-    "notes": "Inspected drive assembly. Misalignment at coupling on motor side. Valve seat worn found during teardown. Coupling insert to be ordered. Photos attached in FieldPro.",
+    "notes": "Inspected drive assembly. Misalignment at coupling on motor side. Valve seat worn found during teardown. Coupling insert to be ordered. Unit run above rated discharge pressure during peak season. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -3643,7 +3643,7 @@
     "type": "inspection",
     "date": "2026-11-28",
     "summary": "Inspection of NP-40 NP40-24-2288: 2 findings, lead issue intake.",
-    "notes": "Routine check of pump intake. DP across filter high on suction side. Seal leaking after restart. Advised customer to shorten filter interval. Unit returned to service.",
+    "notes": "Routine check of pump intake. DP across filter high on suction side. Seal leaking after restart. Advised customer to shorten filter interval. High humidity at intake, condensate drains not checked. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -3721,7 +3721,7 @@
     "type": "inspection",
     "date": "2026-12-02",
     "summary": "Inspection of NA-350 NA350-24-0187: 2 findings, lead issue drive.",
-    "notes": "Inspected drive assembly. Misalignment at coupling, abnormal vibration observed at DE. Seat erosion on discharge valve found during teardown. Coupling insert to be ordered. Discussed with maintenance head.",
+    "notes": "Inspected drive assembly. Misalignment at coupling, abnormal vibration observed at DE. Seat erosion on discharge valve found during teardown. Coupling insert to be ordered. Unit run above rated discharge pressure during peak season. Discussed with maintenance head.",
     "partsUsed": [
       {
         "partId": "part-coupling-insert",
@@ -3831,7 +3831,7 @@
     "type": "preventive",
     "date": "2026-12-11",
     "summary": "Preventive of NP-80 NP80-23-3144: 1 finding, lead issue seal.",
-    "notes": "Inspected pump and seal area. Drip at seal housing on pump 2. Recommend shaft seal replacement. Photos attached in FieldPro.",
+    "notes": "Inspected pump and seal area. Drip at seal housing on pump 2. Recommend shaft seal replacement. Valves running well past the 8,000-hour service interval. Photos attached in FieldPro.",
     "partsUsed": [],
     "language": "en",
     "findingIds": [
@@ -3846,7 +3846,7 @@
     "type": "inspection",
     "date": "2026-12-12",
     "summary": "Inspection of NA-500 NA500-22-1410: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged, approx 0.3 mm wear. Valve seat kit to be quoted. Photos attached in FieldPro.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve not sealing, seat damaged, approx 0.3 mm wear. Valve seat kit to be quoted. Hot discharge line not insulated near walkway. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-valve-seat-kit",
@@ -4009,7 +4009,7 @@
     "type": "inspection",
     "date": "2026-12-18",
     "summary": "Inspection of NA-200 NA200-25-8870: 1 finding, lead issue valves.",
-    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on cylinder head side. Valve seat kit to be quoted. Unit returned to service.",
+    "notes": "Opened valve covers on stage 1 and 2. Valve seat worn on cylinder head side. Valve seat kit to be quoted. Unit running 2,000 hours past recommended overhaul. Unit returned to service.",
     "partsUsed": [
       {
         "partId": "part-valve-plate",
@@ -4030,7 +4030,7 @@
     "type": "preventive",
     "date": "2026-12-18",
     "summary": "Preventive of NA-350 NA350-20-0581: 1 finding, lead issue crankcase.",
-    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Customer informed.",
+    "notes": "Checked crankcase and running gear. Main bearing noise at DE side. Oil sample taken for analysis. Belt guard removed and not refitted. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-main-bearing",
@@ -4078,7 +4078,7 @@
     "type": "inspection",
     "date": "2026-12-18",
     "summary": "Inspection of NP-40 NP40-22-5467: 2 findings, lead issue base frame.",
-    "notes": "General inspection of unit and auxiliaries. Anchor bolt missing on base frame. Filter blocked. Customer informed.",
+    "notes": "General inspection of unit and auxiliaries. Anchor bolt missing on base frame. Filter blocked. Intake air dusty, filter housing door left open. Customer informed.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",
@@ -4100,7 +4100,7 @@
     "type": "inspection",
     "date": "2026-12-18",
     "summary": "Inspection of NP-80 NP80-23-3144: 1 finding, lead issue intake.",
-    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Photos attached in FieldPro.",
+    "notes": "Routine check of pump intake. Filter blocked, changed on site. Filter replaced. Burn marks on main contactor, arc flash risk flagged to electrician. Photos attached in FieldPro.",
     "partsUsed": [
       {
         "partId": "part-oil-filter",

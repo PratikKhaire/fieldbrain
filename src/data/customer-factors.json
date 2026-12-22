@@ -1,0 +1,425 @@
+[
+  {
+    "id": "cf-001",
+    "reportId": "rep-0092",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "date": "2026-07-02",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-002",
+    "reportId": "rep-0125",
+    "assetId": "ast-na500-20-0408",
+    "customerId": "cus-fjord",
+    "date": "2026-08-20",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-003",
+    "reportId": "rep-0157",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "date": "2026-10-04",
+    "sentence": "Oil change overdue by about 1,500 hours",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-004",
+    "reportId": "rep-0154",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "date": "2026-09-27",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-005",
+    "reportId": "rep-0168",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "date": "2026-10-19",
+    "sentence": "Valves running well past the 8,000-hour service interval",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-006",
+    "reportId": "rep-0191",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "date": "2026-11-23",
+    "sentence": "Valve seat kit recommended at last visit was not ordered by the plant",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-007",
+    "reportId": "rep-0181",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-11-11",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-008",
+    "reportId": "rep-0132",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "date": "2026-09-03",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-009",
+    "reportId": "rep-0044",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "date": "2026-04-02",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-010",
+    "reportId": "rep-0207",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "date": "2026-12-11",
+    "sentence": "Valves running well past the 8,000-hour service interval",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-011",
+    "reportId": "rep-0088",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "date": "2026-06-17",
+    "sentence": "Valve seat kit recommended at last visit was not ordered by the plant",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-012",
+    "reportId": "rep-0105",
+    "assetId": "ast-np40-19-3110",
+    "customerId": "cus-torque",
+    "date": "2026-07-17",
+    "sentence": "Spare seal kit from previous quote still not ordered",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-013",
+    "reportId": "rep-0197",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "date": "2026-11-28",
+    "sentence": "High humidity at intake, condensate drains not checked",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-014",
+    "reportId": "rep-0056",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "date": "2026-04-23",
+    "sentence": "High humidity at intake, condensate drains not checked",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-015",
+    "reportId": "rep-0052",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-04-17",
+    "sentence": "Dryer bypassed by operators to keep pressure up",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-016",
+    "reportId": "rep-0186",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "date": "2026-11-14",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-017",
+    "reportId": "rep-0201",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-12-02",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-018",
+    "reportId": "rep-0119",
+    "assetId": "ast-na200-24-3046",
+    "customerId": "cus-medline",
+    "date": "2026-08-16",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-019",
+    "reportId": "rep-0085",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-06-14",
+    "sentence": "Bearing set advised in March not ordered, same noise returned",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-020",
+    "reportId": "rep-0188",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-11-16",
+    "sentence": "High humidity at intake, condensate drains not checked",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-021",
+    "reportId": "rep-0024",
+    "assetId": "ast-na350-25-5979",
+    "customerId": "cus-torque",
+    "date": "2026-02-20",
+    "sentence": "Oil change overdue by about 1,500 hours",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-022",
+    "reportId": "rep-0070",
+    "assetId": "ast-np80-19-3585",
+    "customerId": "cus-torque",
+    "date": "2026-05-16",
+    "sentence": "Valve seat kit recommended at last visit was not ordered by the plant",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-023",
+    "reportId": "rep-0043",
+    "assetId": "ast-np40-24-2288",
+    "customerId": "cus-bluewave",
+    "date": "2026-04-01",
+    "sentence": "High humidity at intake, condensate drains not checked",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-024",
+    "reportId": "rep-0216",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "date": "2026-12-18",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-025",
+    "reportId": "rep-0185",
+    "assetId": "ast-na350-21-3887",
+    "customerId": "cus-torque",
+    "date": "2026-11-13",
+    "sentence": "Oil change overdue by about 1,500 hours",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-026",
+    "reportId": "rep-0062",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "date": "2026-05-03",
+    "sentence": "Valve seat kit recommended at last visit was not ordered by the plant",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-027",
+    "reportId": "rep-0086",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-06-14",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-028",
+    "reportId": "rep-0023",
+    "assetId": "ast-np80-22-5227",
+    "customerId": "cus-bluewave",
+    "date": "2026-02-19",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-029",
+    "reportId": "rep-0143",
+    "assetId": "ast-na500-23-8172",
+    "customerId": "cus-rhein",
+    "date": "2026-09-21",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-030",
+    "reportId": "rep-0146",
+    "assetId": "ast-na350-25-9004",
+    "customerId": "cus-rhein",
+    "date": "2026-09-22",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-031",
+    "reportId": "rep-0152",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-09-25",
+    "sentence": "Filter change postponed twice by plant maintenance",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-032",
+    "reportId": "rep-0118",
+    "assetId": "ast-na200-21-2849",
+    "customerId": "cus-alpen",
+    "date": "2026-08-14",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-033",
+    "reportId": "rep-0160",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "date": "2026-10-10",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-034",
+    "reportId": "rep-0083",
+    "assetId": "ast-na200-22-8074",
+    "customerId": "cus-silkline",
+    "date": "2026-06-12",
+    "sentence": "Valves running well past the 8,000-hour service interval",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-035",
+    "reportId": "rep-0219",
+    "assetId": "ast-np40-22-5467",
+    "customerId": "cus-medline",
+    "date": "2026-12-18",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-036",
+    "reportId": "rep-0123",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "date": "2026-08-18",
+    "sentence": "Valves running well past the 8,000-hour service interval",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-037",
+    "reportId": "rep-0089",
+    "assetId": "ast-na200-25-8870",
+    "customerId": "cus-rhein",
+    "date": "2026-06-19",
+    "sentence": "Intake air dusty, filter housing door left open",
+    "kind": "air_quality"
+  },
+  {
+    "id": "cf-038",
+    "reportId": "rep-0037",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "date": "2026-03-20",
+    "sentence": "Bearing set advised in March not ordered, same noise returned",
+    "kind": "parts_not_ordered"
+  },
+  {
+    "id": "cf-039",
+    "reportId": "rep-0050",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "date": "2026-04-15",
+    "sentence": "Valves running well past the 8,000-hour service interval",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-040",
+    "reportId": "rep-0141",
+    "assetId": "ast-na350-24-0187",
+    "customerId": "cus-kaveri",
+    "date": "2026-09-20",
+    "sentence": "Filter change postponed twice by plant maintenance",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-041",
+    "reportId": "rep-0040",
+    "assetId": "ast-np80-25-6064",
+    "customerId": "cus-rhein",
+    "date": "2026-03-27",
+    "sentence": "Unit running 2,000 hours past recommended overhaul",
+    "kind": "past_service_hours"
+  },
+  {
+    "id": "cf-042",
+    "reportId": "rep-0072",
+    "assetId": "ast-na350-22-0344",
+    "customerId": "cus-medline",
+    "date": "2026-05-27",
+    "sentence": "Oil change overdue by about 1,500 hours",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-043",
+    "reportId": "rep-0189",
+    "assetId": "ast-na350-19-6075",
+    "customerId": "cus-medline",
+    "date": "2026-11-18",
+    "sentence": "Planned overhaul deferred to next budget year",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-044",
+    "reportId": "rep-0059",
+    "assetId": "ast-np80-23-3144",
+    "customerId": "cus-bluewave",
+    "date": "2026-04-28",
+    "sentence": "Planned overhaul deferred to next budget year",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-045",
+    "reportId": "rep-0065",
+    "assetId": "ast-na350-20-0581",
+    "customerId": "cus-kaveri",
+    "date": "2026-05-07",
+    "sentence": "Oil change overdue by about 1,500 hours",
+    "kind": "deferred_maintenance"
+  },
+  {
+    "id": "cf-046",
+    "reportId": "rep-0195",
+    "assetId": "ast-na500-25-8324",
+    "customerId": "cus-kaveri",
+    "date": "2026-11-26",
+    "sentence": "Unit run above rated discharge pressure during peak season",
+    "kind": "non_compliance"
+  },
+  {
+    "id": "cf-047",
+    "reportId": "rep-0178",
+    "assetId": "ast-np80-21-4561",
+    "customerId": "cus-kaveri",
+    "date": "2026-11-06",
+    "sentence": "Spare seal kit from previous quote still not ordered",
+    "kind": "parts_not_ordered"
+  }
+]

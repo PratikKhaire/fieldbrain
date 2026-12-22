@@ -2,8 +2,8 @@ import { faker } from "@faker-js/faker";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type {
-  Asset, Cluster, Customer, EquipmentFamily, Finding, Job, Oem, Part, PartAction,
-  ServiceReport, ServiceType, Severity, Technician,
+  Asset, Cluster, Customer, CustomerFactor, CustomerFactorKind, EquipmentFamily, Finding, FixType, Job, Oem, Part, PartAction,
+  ReportNote, Responsibility, RootCause, SafetyKind, ServiceReport, ServiceType, Severity, Technician,
 } from "../src/types";
 
 faker.seed(42);
@@ -81,6 +81,7 @@ for (const c of customers) {
       site: `${siteNames[i % siteNames.length]}, ${c.city}`,
       commissionedOn,
       runningHours: (2026 - 2000 - yy) * faker.number.int({ min: 3800, max: 6200 }) + faker.number.int({ min: 200, max: 3000 }),
+      machineType: family === "pump" ? "centrifugal" : model === "NA-500" ? "rotary_screw" : "reciprocating",
     });
   });
 }
@@ -301,6 +302,18 @@ for (let i = 0; i < 40; i++) {
 
 built.sort((a, b) => a.report.date.localeCompare(b.report.date) || a.report.assetId.localeCompare(b.report.assetId));
 
+const ROOT_CAUSES: RootCause[] = ["maintenance", "process", "vendor", "installation", "design"];
+const ROOT_WEIGHTS: Record<string, number[]> = {
+  "valve-seat-wear": [0.6, 0.22, 0.06, 0.02, 0.1],
+  "bearing-wear": [0.74, 0.08, 0.06, 0.08, 0.04],
+  "coupling-wear": [0.45, 0.03, 0.07, 0.42, 0.03],
+  "shaft-seal-leak": [0.62, 0.14, 0.14, 0.05, 0.05],
+  overheating: [0.55, 0.33, 0.02, 0.02, 0.08],
+  "filter-clogging": [0.86, 0.12, 0.01, 0.005, 0.005],
+  other: [0.7, 0.1, 0.08, 0.1, 0.02],
+};
+const RESPONSIBILITY: Record<RootCause, Responsibility> = { maintenance: "customer", process: "customer", vendor: "supplier", installation: "service", design: "oem" };
+
 const reports: ServiceReport[] = [];
 const findings: Finding[] = [];
 built.forEach((b, i) => {
@@ -309,7 +322,10 @@ built.forEach((b, i) => {
   for (const f of b.findings) {
     const id = `fnd-${String(findings.length + 1).padStart(4, "0")}`;
     findingIds.push(id);
-    findings.push({ id, reportId, assetId: b.report.assetId, customerId: b.report.customerId, component: f.component, sentence: f.sentence, severity: f.severity, clusterId: f.clusterId, date: b.report.date });
+    const rootCause = pickWeighted(ROOT_CAUSES, ROOT_WEIGHTS[f.clusterId ?? "other"]);
+    const usedOwnPart = !!f.spec && b.report.partsUsed.some((p) => f.spec!.partIds.includes(p.partId) && p.action === "replaced");
+    const fixType: FixType = usedOwnPart ? "replaced" : (f.severity === "critical" || f.severity === "high") && faker.number.float() < 0.18 ? "escalated" : "repaired";
+    findings.push({ id, reportId, assetId: b.report.assetId, customerId: b.report.customerId, component: f.component, sentence: f.sentence, severity: f.severity, clusterId: f.clusterId, date: b.report.date, rootCause, responsibility: RESPONSIBILITY[rootCause], fixType });
   }
   reports.push({ id: reportId, ...b.report, findingIds });
 });
@@ -344,6 +360,57 @@ for (const t of translated) {
   report.notes = `${t.local[0]} ${t.local[1]}. ${t.local[2]} ${t.local[3]}`;
 }
 
+// Risk & safety notes and customer factors, appended to reports that already have findings.
+const SAFETY: { kind: SafetyKind; floor: boolean; family?: EquipmentFamily; text: string[] }[] = [
+  { kind: "gas_leak", floor: true, text: ["Small leak at discharge flange, tightened", "Gas leak at drain valve connection, isolated and re-sealed"] },
+  { kind: "arc_flash", floor: true, text: ["Panel door left open with live terminals exposed, arc flash risk", "Burn marks on main contactor, arc flash risk flagged to electrician"] },
+  { kind: "bypassed_interlock", floor: true, text: ["Enclosure door interlock bypassed with a cable tie", "Low-oil trip interlock jumpered out by operators"] },
+  { kind: "missing_guard", floor: false, text: ["Coupling guard missing after last motor swap", "Belt guard removed and not refitted"] },
+  { kind: "hot_surface", floor: false, text: ["Hot discharge line not insulated near walkway", "No hot-surface warning near cylinder head"] },
+];
+const FACTORS: { kind: CustomerFactorKind; text: string[] }[] = [
+  { kind: "parts_not_ordered", text: ["Valve seat kit recommended at last visit was not ordered by the plant", "Spare seal kit from previous quote still not ordered", "Bearing set advised in March not ordered, same noise returned"] },
+  { kind: "deferred_maintenance", text: ["Oil change overdue by about 1,500 hours", "Filter change postponed twice by plant maintenance", "Planned overhaul deferred to next budget year"] },
+  { kind: "past_service_hours", text: ["Unit running 2,000 hours past recommended overhaul", "Valves running well past the 8,000-hour service interval"] },
+  { kind: "non_compliance", text: ["Dryer bypassed by operators to keep pressure up", "Unit run above rated discharge pressure during peak season"] },
+  { kind: "air_quality", text: ["Intake air dusty, filter housing door left open", "High humidity at intake, condensate drains not checked"] },
+];
+const FACTOR_WEIGHT: Record<string, number> = { "cus-kaveri": 5, "cus-medline": 4, "cus-rhein": 3, "cus-torque": 2, "cus-bluewave": 2, "cus-silkline": 1, "cus-alpen": 1, "cus-fjord": 1 };
+const withFindings = reports.filter((r) => r.findingIds.length > 0 && r.language === "en");
+const pickReport = () => pickWeighted(withFindings, withFindings.map((r) => FACTOR_WEIGHT[r.customerId] ?? 1));
+// Insert before the closing sentence ("Customer informed." etc.).
+const appendNote = (r: ServiceReport, sentence: string) => {
+  const i = r.notes.lastIndexOf(". ") + 2;
+  r.notes = `${r.notes.slice(0, i)}${sentence}. ${r.notes.slice(i)}`;
+};
+const notes: ReportNote[] = [];
+for (let i = 0; i < 26; i++) {
+  const r = pickReport();
+  const spec = faker.helpers.arrayElement(SAFETY);
+  const sentence = faker.helpers.arrayElement(spec.text);
+  if (notes.some((n) => n.reportId === r.id)) continue;
+  appendNote(r, sentence);
+  notes.push({ id: `note-${String(notes.length + 1).padStart(3, "0")}`, reportId: r.id, assetId: r.assetId, customerId: r.customerId, date: r.date, sentence, type: "safety", kind: spec.kind, floor: spec.floor });
+}
+const customerFactors: CustomerFactor[] = [];
+for (let i = 0; i < 60; i++) {
+  const r = pickReport();
+  const spec = faker.helpers.arrayElement(FACTORS);
+  const sentence = faker.helpers.arrayElement(spec.text);
+  if (customerFactors.some((n) => n.reportId === r.id)) continue;
+  appendNote(r, sentence);
+  customerFactors.push({ id: `cf-${String(customerFactors.length + 1).padStart(3, "0")}`, reportId: r.id, assetId: r.assetId, customerId: r.customerId, date: r.date, sentence, kind: spec.kind });
+}
+
+const FIX_STEPS: Record<string, string[]> = {
+  "valve-seat-wear": ["Isolate and depressurise the stage, lock out the drive.", "Remove valve covers and lift out suction and discharge valves.", "Measure seat wear; replace the seat kit above 0.25 mm.", "Lap the seat face, fit new valve plate if cracked.", "Torque covers to spec and leak-test at rated pressure."],
+  "bearing-wear": ["Log vibration at DE and NDE before stopping.", "Drain oil and check for metal particles.", "Check for soft foot under the base and correct with shims.", "Replace main bearings as a set; renew gaskets.", "Refill with fresh oil and re-check vibration under load."],
+  "coupling-wear": ["Lock out the motor and remove the coupling guard.", "Check alignment with a laser tool.", "Replace the coupling insert.", "Re-align to within 0.05 mm and refit the guard.", "Run 30 minutes and re-check vibration."],
+  "shaft-seal-leak": ["Isolate the pump and drain the casing.", "Check shaft run-out and sleeve wear.", "Replace the mechanical seal kit.", "Flush the seal chamber before start-up.", "Watch for drips for the first hour of running."],
+  overheating: ["Check discharge temperature against the rated limit.", "Clean the cooler fins and check fan rotation.", "Check thermostatic valve and oil level.", "Replace the fan if the blade is damaged.", "Confirm temperature is stable at full load."],
+  "filter-clogging": ["Read the differential pressure across the filter.", "Replace the suction filter element.", "Inspect the strainer and clean the housing.", "Check the intake for dust sources.", "Agree a shorter filter interval with the plant."],
+};
+
 const clusters: Cluster[] = specs.map((s) => {
   const fs = findings.filter((f) => f.clusterId === s.id);
   const monthlyCounts = MONTHS.map((month) => ({ month, count: fs.filter((f) => f.date.startsWith(month)).length }));
@@ -355,7 +422,7 @@ const clusters: Cluster[] = specs.map((s) => {
   return {
     id: s.id, name: s.name, family: s.family, component: s.component, phrasings, confidence: s.confidence,
     findingIds: fs.map((f) => f.id), monthlyCounts, likelyRootCause: s.likelyRootCause, recommendedCheck: s.recommendedCheck,
-    partIds: s.partIds, trendPct: prev3 === 0 ? 0 : Math.round(((last3 - prev3) / prev3) * 100),
+    partIds: s.partIds, trendPct: prev3 === 0 ? 0 : Math.round(((last3 - prev3) / prev3) * 100), fixSteps: FIX_STEPS[s.id],
   };
 });
 
@@ -377,6 +444,9 @@ write("reports", reports);
 write("findings", findings);
 write("clusters", clusters);
 write("jobs", jobs);
+write("notes", notes);
+write("customer-factors", customerFactors);
 
+console.log(`safety=${notes.length} (floor ${notes.filter((n) => n.floor).length}) customerFactors=${customerFactors.length}`);
 console.log(`assets=${assets.length} reports=${reports.length} findings=${findings.length} unclustered=${findings.filter((f) => !f.clusterId).length}`);
 for (const c of clusters) console.log(`${c.name}: ${c.findingIds.length} findings, trend ${c.trendPct}%`);

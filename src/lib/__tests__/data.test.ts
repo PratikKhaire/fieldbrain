@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   assets, technicians, technicianCredit,
-  clusters, clusterSummary, computeTrendPct, customerRiskRows, customersAtRisk, DEFAULT_FILTERS, filterFindings,
+  clusters, clusterSummary, clusterTier, componentPareto, computeTrendPct, customerFactors, customerRiskRows, customersAtRisk, DEFAULT_FILTERS, filterFindings,
+  partShares, rootCauseShares, safetyNotes,
   findings, getKpis, jobBrief, monthlyCounts, reports,
 } from "@/lib/data";
 
@@ -37,15 +38,24 @@ describe("selectors", () => {
     expect(computeTrendPct(m)).toBe(33);
     expect(computeTrendPct([{ count: 0 }])).toBe(0);
   });
-  it("keeps risk scores in range and breakdown parts summing to the score", () => {
+  it("scores risk as problems + 2 × high severity + customer factors", () => {
     for (const r of customerRiskRows()) {
-      expect(r.score).toBeGreaterThanOrEqual(0);
-      expect(r.score).toBeLessThanOrEqual(100);
       const b = r.breakdown;
-      expect(Math.abs(b.highCritical + b.clusters + b.recency + b.assets - r.score)).toBeLessThanOrEqual(1);
+      expect(r.score).toBe(b.problems + b.safetyFloor + 2 * (b.highSeverity + b.safetyFloor) + b.customerFactors);
     }
-    expect(customersAtRisk().length).toBeGreaterThan(0);
+    expect(customersAtRisk().map((r) => r.customer.name)).toEqual(["Kaveri Foods", "Torque Auto Parts", "Medline Pharma"]);
   });
+
+  it("adds safety notes, customer factors and insight breakdowns", () => {
+    expect(safetyNotes.every((n) => n.floor === ["gas_leak", "arc_flash", "bypassed_interlock"].includes(n.kind))).toBe(true);
+    for (const n of [...safetyNotes, ...customerFactors]) expect(reports.find((r) => r.id === n.reportId)!.notes).toContain(n.sentence);
+    expect(rootCauseShares()[0].key).toBe("maintenance");
+    expect(componentPareto()[0]).toMatchObject({ component: "Valves", count: 46 });
+    expect(Math.round(partShares().reduce((a, p) => a + p.pct, 0))).toBe(100);
+    expect([clusterTier(12), clusterTier(7), clusterTier(3), clusterTier(2)]).toEqual(["strong", "emerging", "weak", null]);
+    expect(clusters.every((c) => c.fixSteps.length >= 4)).toBe(true);
+  });
+
   it("returns KPIs consistent with the filtered findings", () => {
     const kpis = getKpis(DEFAULT_FILTERS);
     expect(kpis.find((k) => k.key === "reports")!.value).toBe(220);

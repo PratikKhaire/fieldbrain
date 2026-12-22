@@ -128,7 +128,14 @@
       "part-valve-plate",
       "part-gasket-set"
     ],
-    "trendPct": 31
+    "trendPct": 31,
+    "fixSteps": [
+      "Isolate and depressurise the stage, lock out the drive.",
+      "Remove valve covers and lift out suction and discharge valves.",
+      "Measure seat wear; replace the seat kit above 0.25 mm.",
+      "Lap the seat face, fit new valve plate if cracked.",
+      "Torque covers to spec and leak-test at rated pressure."
+    ]
   },
   {
     "id": "bearing-wear",
@@ -251,7 +258,14 @@
       "part-crank-bearing",
       "part-gasket-set"
     ],
-    "trendPct": 18
+    "trendPct": 18,
+    "fixSteps": [
+      "Log vibration at DE and NDE before stopping.",
+      "Drain oil and check for metal particles.",
+      "Check for soft foot under the base and correct with shims.",
+      "Replace main bearings as a set; renew gaskets.",
+      "Refill with fresh oil and re-check vibration under load."
+    ]
   },
   {
     "id": "coupling-wear",
@@ -364,7 +378,14 @@
       "part-coupling-insert",
       "part-drive-coupling"
     ],
-    "trendPct": 9
+    "trendPct": 9,
+    "fixSteps": [
+      "Lock out the motor and remove the coupling guard.",
+      "Check alignment with a laser tool.",
+      "Replace the coupling insert.",
+      "Re-align to within 0.05 mm and refit the guard.",
+      "Run 30 minutes and re-check vibration."
+    ]
   },
   {
     "id": "shaft-seal-leak",
@@ -472,7 +493,14 @@
       "part-shaft-seal",
       "part-gasket-set"
     ],
-    "trendPct": -11
+    "trendPct": -11,
+    "fixSteps": [
+      "Isolate the pump and drain the casing.",
+      "Check shaft run-out and sleeve wear.",
+      "Replace the mechanical seal kit.",
+      "Flush the seal chamber before start-up.",
+      "Watch for drips for the first hour of running."
+    ]
   },
   {
     "id": "overheating",
@@ -578,7 +606,14 @@
       "part-pressure-switch",
       "part-air-filter"
     ],
-    "trendPct": 40
+    "trendPct": 40,
+    "fixSteps": [
+      "Check discharge temperature against the rated limit.",
+      "Clean the cooler fins and check fan rotation.",
+      "Check thermostatic valve and oil level.",
+      "Replace the fan if the blade is damaged.",
+      "Confirm temperature is stable at full load."
+    ]
   },
   {
     "id": "filter-clogging",
@@ -694,6 +729,13 @@
     "partIds": [
       "part-oil-filter"
     ],
-    "trendPct": -12
+    "trendPct": -12,
+    "fixSteps": [
+      "Read the differential pressure across the filter.",
+      "Replace the suction filter element.",
+      "Inspect the strainer and clean the housing.",
+      "Check the intake for dust sources.",
+      "Agree a shorter filter interval with the plant."
+    ]
   }
 ]

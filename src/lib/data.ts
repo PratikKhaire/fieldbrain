@@ -7,9 +7,12 @@ import oemJson from "@/data/oem.json";
 import partsJson from "@/data/parts.json";
 import reportsJson from "@/data/reports.json";
 import techniciansJson from "@/data/technicians.json";
+import notesJson from "@/data/notes.json";
+import customerFactorsJson from "@/data/customer-factors.json";
 import { expandWord, queryWords } from "@/lib/synonyms";
 import type {
-  Asset, Cluster, Customer, EquipmentFamily, Finding, Job, Oem, Part, PartAction, ServiceReport, Severity, Technician,
+  Asset, Cluster, Customer, CustomerFactor, CustomerFactorKind, EquipmentFamily, Finding, FixType, Job, MachineType, Oem, Part, PartAction,
+  ReportNote, Responsibility, RootCause, SafetyKind, ServiceReport, Severity, Technician,
 } from "@/types";
 
 export const oem = (oemJson as Oem[])[0];
@@ -21,6 +24,8 @@ export const reports = reportsJson as ServiceReport[];
 export const findings = findingsJson as Finding[];
 export const clusters = clustersJson as Cluster[];
 export const jobs = jobsJson as Job[];
+export const safetyNotes = notesJson as ReportNote[];
+export const customerFactors = customerFactorsJson as CustomerFactor[];
 
 // Fixed "today" for the sample data, so the numbers never drift.
 export const AS_OF = "2026-12-19";
@@ -124,38 +129,23 @@ export function highestSeverity(list: Finding[]): Severity {
   return list.reduce<Severity>((best, f) => (SEVERITY_RANK[f.severity] > SEVERITY_RANK[best] ? f.severity : best), "low");
 }
 
-export interface RiskBreakdown {
-  highCritical: number; clusters: number; recency: number; assets: number;
-  raw: { highCritical90: number; distinctClusters: number; daysSinceLast: number | null; assetsAffected: number; assetsTotal: number };
-}
+// Industrility's customer risk score: problems + 2 × high-severity problems + customer factors.
+// Safety-floor notes (gas leak, arc flash, bypassed interlock) count as high-severity problems.
+export interface RiskBreakdown { problems: number; highSeverity: number; safetyFloor: number; customerFactors: number }
 export interface CustomerRisk { customer: Customer; score: number; breakdown: RiskBreakdown }
 
-const RISK_CAPS = { highCritical90: 16, clusters: 6, recencyDays: 30 } as const;
+export const riskScoreOf = (b: RiskBreakdown) => b.problems + b.safetyFloor + 2 * (b.highSeverity + b.safetyFloor) + b.customerFactors;
 
 export function customerRisk(customerId: string): CustomerRisk {
   const customer = customerMap.get(customerId)!;
   const fs = findings.filter((f) => f.customerId === customerId);
-  const recent = fs.filter((f) => daysAgo(f.date) <= 90);
-  const highCritical90 = recent.filter((f) => SEVERITY_RANK[f.severity] >= SEVERITY_RANK.high).length;
-  const distinctClusters = new Set(recent.filter((f) => f.clusterId).map((f) => f.clusterId)).size;
-  const last = fs.reduce<string | null>((m, f) => (!m || f.date > m ? f.date : m), null);
-  const daysSinceLast = last ? daysAgo(last) : null;
-  const assetsTotal = assets.filter((a) => a.customerId === customerId).length;
-  const assetsAffected = new Set(recent.map((f) => f.assetId)).size;
-
-  const highCritical = 40 * Math.min(highCritical90 / RISK_CAPS.highCritical90, 1);
-  const clustersPart = 30 * Math.min(distinctClusters / RISK_CAPS.clusters, 1);
-  const recency = daysSinceLast === null ? 0 : 20 * Math.max(0, 1 - daysSinceLast / RISK_CAPS.recencyDays);
-  const assetsPart = assetsTotal ? 10 * (assetsAffected / assetsTotal) : 0;
-  const r1 = (n: number) => Math.round(n * 10) / 10;
-  return {
-    customer,
-    score: Math.round(highCritical + clustersPart + recency + assetsPart),
-    breakdown: {
-      highCritical: r1(highCritical), clusters: r1(clustersPart), recency: r1(recency), assets: r1(assetsPart),
-      raw: { highCritical90, distinctClusters, daysSinceLast, assetsAffected, assetsTotal },
-    },
+  const breakdown: RiskBreakdown = {
+    problems: fs.length,
+    highSeverity: fs.filter((f) => SEVERITY_RANK[f.severity] >= SEVERITY_RANK.high).length,
+    safetyFloor: safetyNotes.filter((n) => n.customerId === customerId && n.floor).length,
+    customerFactors: customerFactors.filter((n) => n.customerId === customerId).length,
   };
+  return { customer, score: riskScoreOf(breakdown), breakdown };
 }
 
 export const RISK_THRESHOLD = 60;
@@ -174,8 +164,8 @@ export function customerRiskRows(list: Finding[] = findings): CustomerRiskRow[] 
       for (const f of fs) if (f.clusterId) counts.set(f.clusterId, (counts.get(f.clusterId) ?? 0) + 1);
       const topId = [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
       const topCluster = topId ? clusterMap.get(topId)! : null;
-      const { highCritical90, distinctClusters } = risk.breakdown.raw;
-      const reason = `${highCritical90} high/critical findings and ${distinctClusters} problem clusters in 90 days`;
+      const { highSeverity, safetyFloor, customerFactors: cfs } = risk.breakdown;
+      const reason = `${highSeverity + safetyFloor} high-severity problems and ${cfs} customer factors`;
       return { ...risk, topCluster, assetsAffected: new Set(fs.map((f) => f.assetId)).size, reason, findingCount: fs.length };
     })
     .sort((a, b) => b.score - a.score);
@@ -397,3 +387,89 @@ export function technicianCredit(list: Finding[] = findings): TechnicianCredit[]
   }
   return [...byTech.values()].sort((a, b) => b.valueEur - a.valueEur);
 }
+
+// ---- Fleet insights (component Pareto, root cause, customer factors, plant type, fix type, parts) ----
+
+export type FindingCategory = "high" | "medium" | "safety" | "customer";
+export const CATEGORY_LABEL: Record<FindingCategory, string> = { high: "High severity", medium: "Medium severity", safety: "Risk & safety note", customer: "Customer factor" };
+export const findingCategory = (f: Finding): FindingCategory => (SEVERITY_RANK[f.severity] >= SEVERITY_RANK.high ? "high" : "medium");
+
+export const ROOT_CAUSE_LABEL: Record<RootCause, string> = { maintenance: "Maintenance", process: "Process conditions", vendor: "Vendor", installation: "Installation", design: "Product design" };
+export const RESPONSIBILITY_LABEL: Record<Responsibility, string> = { customer: "Customer", supplier: "Supplier", service: "Service team", oem: "OEM" };
+export const FIX_TYPE_LABEL: Record<FixType, string> = { repaired: "Repaired", replaced: "Replaced", escalated: "Escalated" };
+export const MACHINE_TYPE_LABEL: Record<MachineType, string> = { reciprocating: "Reciprocating", rotary_screw: "Rotary screw", centrifugal: "Centrifugal" };
+export const CUSTOMER_FACTOR_LABEL: Record<CustomerFactorKind, string> = {
+  parts_not_ordered: "Parts not ordered", deferred_maintenance: "Deferred maintenance", past_service_hours: "Past service hours",
+  non_compliance: "Non-compliance", air_quality: "Air quality",
+};
+export const SAFETY_LABEL: Record<SafetyKind, string> = { gas_leak: "Gas leak", arc_flash: "Arc flash", bypassed_interlock: "Bypassed interlock", missing_guard: "Missing guard", hot_surface: "Hot surface" };
+
+export interface Share<K extends string = string> { key: K; label: string; count: number; pct: number }
+function shares<K extends string>(keys: K[], labels: Record<K, string>): Share<K>[] {
+  const total = keys.length || 1;
+  const counts = new Map<K, number>();
+  for (const k of keys) counts.set(k, (counts.get(k) ?? 0) + 1);
+  return [...counts.entries()].map(([key, count]) => ({ key, label: labels[key], count, pct: Math.round((count / total) * 1000) / 10 })).sort((a, b) => b.count - a.count);
+}
+
+export interface ComponentRow { component: string; count: number; high: number; cumulativePct: number }
+export function componentPareto(list: Finding[] = findings): ComponentRow[] {
+  const map = new Map<string, { count: number; high: number }>();
+  for (const f of list) {
+    const m = map.get(f.component) ?? { count: 0, high: 0 };
+    m.count++; if (SEVERITY_RANK[f.severity] >= SEVERITY_RANK.high) m.high++;
+    map.set(f.component, m);
+  }
+  let run = 0;
+  return [...map.entries()].sort((a, b) => b[1].count - a[1].count).map(([component, m]) => {
+    run += m.count;
+    return { component, ...m, cumulativePct: Math.round((run / (list.length || 1)) * 100) };
+  });
+}
+
+export const rootCauseShares = (list: Finding[] = findings) => shares(list.map((f) => f.rootCause), ROOT_CAUSE_LABEL);
+export const responsibilityShares = (list: Finding[] = findings) => shares(list.map((f) => f.responsibility), RESPONSIBILITY_LABEL);
+export const fixTypeShares = (list: Finding[] = findings) => shares(list.map((f) => f.fixType), FIX_TYPE_LABEL);
+export const machineTypeShares = (list: Finding[] = findings) => shares(list.map((f) => assetMap.get(f.assetId)!.machineType), MACHINE_TYPE_LABEL);
+
+// Notes and factors from the same reports as the filtered findings' period/family/model.
+const inFilters = (f: Filters) => {
+  const months = new Set(periodMonths(f.period));
+  return (n: { assetId: string; date: string }) => {
+    const a = assetMap.get(n.assetId)!;
+    return months.has(n.date.slice(0, 7)) && (f.family === "all" || a.family === f.family) && (f.model === "all" || a.model === f.model);
+  };
+};
+export const filterCustomerFactors = (f: Filters) => customerFactors.filter(inFilters(f));
+export const filterSafetyNotes = (f: Filters) => safetyNotes.filter(inFilters(f));
+export const customerFactorShares = (f: Filters) => shares(filterCustomerFactors(f).map((n) => n.kind), CUSTOMER_FACTOR_LABEL);
+
+export interface PartShare { part: Part; uses: number; pct: number; topAction: PartAction; topActionPct: number }
+export function partShares(list: Finding[] = findings): PartShare[] {
+  const reportIds = new Set(list.map((f) => f.reportId));
+  const rows = new Map<string, { uses: number; actions: Map<PartAction, number> }>();
+  let total = 0;
+  for (const r of reports) {
+    if (!reportIds.has(r.id)) continue;
+    for (const p of r.partsUsed) {
+      const row = rows.get(p.partId) ?? { uses: 0, actions: new Map() };
+      row.uses++; total++;
+      row.actions.set(p.action, (row.actions.get(p.action) ?? 0) + 1);
+      rows.set(p.partId, row);
+    }
+  }
+  return [...rows.entries()].map(([id, r]) => {
+    const [topAction, n] = [...r.actions.entries()].sort((a, b) => b[1] - a[1])[0];
+    return { part: partMap.get(id)!, uses: r.uses, pct: Math.round((r.uses / (total || 1)) * 1000) / 10, topAction, topActionPct: Math.round((n / r.uses) * 100) };
+  }).sort((a, b) => b.uses - a.uses);
+}
+
+// Cluster tiers from the blog: Strong 10+, Emerging 5-9, Weak 3-4.
+export type ClusterTier = "strong" | "emerging" | "weak";
+export const clusterTier = (count: number): ClusterTier | null => (count >= 10 ? "strong" : count >= 5 ? "emerging" : count >= 3 ? "weak" : null);
+export const CLUSTER_TIER_LABEL: Record<ClusterTier, string> = { strong: "Strong", emerging: "Emerging", weak: "Weak" };
+
+export const notesForReport = (reportId: string) => ({
+  safety: safetyNotes.filter((n) => n.reportId === reportId),
+  factors: customerFactors.filter((n) => n.reportId === reportId),
+});

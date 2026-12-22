@@ -7,7 +7,8 @@
     "customerId": "cus-kaveri",
     "site": "Plant 1, Pune",
     "commissionedOn": "2024-12-21",
-    "runningHours": 11111
+    "runningHours": 11111,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na350-20-0581",
@@ -17,7 +18,8 @@
     "customerId": "cus-kaveri",
     "site": "Plant 2, Pune",
     "commissionedOn": "2020-11-17",
-    "runningHours": 33257
+    "runningHours": 33257,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na500-25-8324",
@@ -27,7 +29,8 @@
     "customerId": "cus-kaveri",
     "site": "Utility block, Pune",
     "commissionedOn": "2025-03-06",
-    "runningHours": 5292
+    "runningHours": 5292,
+    "machineType": "rotary_screw"
   },
   {
     "id": "ast-np40-22-4320",
@@ -37,7 +40,8 @@
     "customerId": "cus-kaveri",
     "site": "Main compressor room, Pune",
     "commissionedOn": "2022-04-18",
-    "runningHours": 17554
+    "runningHours": 17554,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np80-21-4561",
@@ -47,7 +51,8 @@
     "customerId": "cus-kaveri",
     "site": "Packaging hall, Pune",
     "commissionedOn": "2021-10-06",
-    "runningHours": 27029
+    "runningHours": 27029,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na350-19-6075",
@@ -57,7 +62,8 @@
     "customerId": "cus-medline",
     "site": "Plant 1, Hyderabad",
     "commissionedOn": "2019-03-02",
-    "runningHours": 45450
+    "runningHours": 45450,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na200-24-3046",
@@ -67,7 +73,8 @@
     "customerId": "cus-medline",
     "site": "Plant 2, Hyderabad",
     "commissionedOn": "2024-02-20",
-    "runningHours": 10253
+    "runningHours": 10253,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na350-22-0344",
@@ -77,7 +84,8 @@
     "customerId": "cus-medline",
     "site": "Utility block, Hyderabad",
     "commissionedOn": "2022-11-08",
-    "runningHours": 22633
+    "runningHours": 22633,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-np40-22-5467",
@@ -87,7 +95,8 @@
     "customerId": "cus-medline",
     "site": "Main compressor room, Hyderabad",
     "commissionedOn": "2022-03-28",
-    "runningHours": 25475
+    "runningHours": 25475,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na350-25-5979",
@@ -97,7 +106,8 @@
     "customerId": "cus-torque",
     "site": "Plant 1, Chennai",
     "commissionedOn": "2025-12-03",
-    "runningHours": 4596
+    "runningHours": 4596,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na350-21-3887",
@@ -107,7 +117,8 @@
     "customerId": "cus-torque",
     "site": "Plant 2, Chennai",
     "commissionedOn": "2021-04-24",
-    "runningHours": 24266
+    "runningHours": 24266,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na500-22-1410",
@@ -117,7 +128,8 @@
     "customerId": "cus-torque",
     "site": "Utility block, Chennai",
     "commissionedOn": "2022-10-03",
-    "runningHours": 27039
+    "runningHours": 27039,
+    "machineType": "rotary_screw"
   },
   {
     "id": "ast-na200-20-0056",
@@ -127,7 +139,8 @@
     "customerId": "cus-torque",
     "site": "Main compressor room, Chennai",
     "commissionedOn": "2020-10-20",
-    "runningHours": 35660
+    "runningHours": 35660,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-np80-19-3585",
@@ -137,7 +150,8 @@
     "customerId": "cus-torque",
     "site": "Packaging hall, Chennai",
     "commissionedOn": "2019-02-25",
-    "runningHours": 38198
+    "runningHours": 38198,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np40-19-3110",
@@ -147,7 +161,8 @@
     "customerId": "cus-torque",
     "site": "Process area, Chennai",
     "commissionedOn": "2019-04-21",
-    "runningHours": 39995
+    "runningHours": 39995,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na500-22-1196",
@@ -157,7 +172,8 @@
     "customerId": "cus-bluewave",
     "site": "Plant 1, Bharuch",
     "commissionedOn": "2022-09-22",
-    "runningHours": 22947
+    "runningHours": 22947,
+    "machineType": "rotary_screw"
   },
   {
     "id": "ast-np80-22-5227",
@@ -167,7 +183,8 @@
     "customerId": "cus-bluewave",
     "site": "Plant 2, Bharuch",
     "commissionedOn": "2022-06-01",
-    "runningHours": 16524
+    "runningHours": 16524,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np80-23-3144",
@@ -177,7 +194,8 @@
     "customerId": "cus-bluewave",
     "site": "Utility block, Bharuch",
     "commissionedOn": "2023-07-26",
-    "runningHours": 14543
+    "runningHours": 14543,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np40-24-2288",
@@ -187,7 +205,8 @@
     "customerId": "cus-bluewave",
     "site": "Main compressor room, Bharuch",
     "commissionedOn": "2024-01-09",
-    "runningHours": 11178
+    "runningHours": 11178,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na200-24-6334",
@@ -197,7 +216,8 @@
     "customerId": "cus-bluewave",
     "site": "Packaging hall, Bharuch",
     "commissionedOn": "2024-11-23",
-    "runningHours": 11194
+    "runningHours": 11194,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na200-22-8074",
@@ -207,7 +227,8 @@
     "customerId": "cus-silkline",
     "site": "Plant 1, Surat",
     "commissionedOn": "2022-11-09",
-    "runningHours": 17094
+    "runningHours": 17094,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-np40-21-8180",
@@ -217,7 +238,8 @@
     "customerId": "cus-silkline",
     "site": "Plant 2, Surat",
     "commissionedOn": "2021-11-01",
-    "runningHours": 26499
+    "runningHours": 26499,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na350-20-1199",
@@ -227,7 +249,8 @@
     "customerId": "cus-silkline",
     "site": "Utility block, Surat",
     "commissionedOn": "2020-05-27",
-    "runningHours": 29109
+    "runningHours": 29109,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na350-23-3636",
@@ -237,7 +260,8 @@
     "customerId": "cus-alpen",
     "site": "Plant 1, Verona",
     "commissionedOn": "2023-12-27",
-    "runningHours": 14804
+    "runningHours": 14804,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na200-21-2849",
@@ -247,7 +271,8 @@
     "customerId": "cus-alpen",
     "site": "Plant 2, Verona",
     "commissionedOn": "2021-01-18",
-    "runningHours": 25374
+    "runningHours": 25374,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-np40-20-9082",
@@ -257,7 +282,8 @@
     "customerId": "cus-alpen",
     "site": "Utility block, Verona",
     "commissionedOn": "2020-03-05",
-    "runningHours": 32810
+    "runningHours": 32810,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np80-20-6721",
@@ -267,7 +293,8 @@
     "customerId": "cus-alpen",
     "site": "Main compressor room, Verona",
     "commissionedOn": "2020-10-07",
-    "runningHours": 34518
+    "runningHours": 34518,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na350-23-6335",
@@ -277,7 +304,8 @@
     "customerId": "cus-fjord",
     "site": "Plant 1, Aarhus",
     "commissionedOn": "2023-07-03",
-    "runningHours": 18513
+    "runningHours": 18513,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na500-20-0408",
@@ -287,7 +315,8 @@
     "customerId": "cus-fjord",
     "site": "Plant 2, Aarhus",
     "commissionedOn": "2020-08-19",
-    "runningHours": 24668
+    "runningHours": 24668,
+    "machineType": "rotary_screw"
   },
   {
     "id": "ast-np80-20-6452",
@@ -297,7 +326,8 @@
     "customerId": "cus-fjord",
     "site": "Utility block, Aarhus",
     "commissionedOn": "2020-03-20",
-    "runningHours": 31191
+    "runningHours": 31191,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np40-19-3411",
@@ -307,7 +337,8 @@
     "customerId": "cus-fjord",
     "site": "Main compressor room, Aarhus",
     "commissionedOn": "2019-02-26",
-    "runningHours": 42264
+    "runningHours": 42264,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-na500-23-8172",
@@ -317,7 +348,8 @@
     "customerId": "cus-rhein",
     "site": "Plant 1, Stuttgart",
     "commissionedOn": "2023-07-15",
-    "runningHours": 13600
+    "runningHours": 13600,
+    "machineType": "rotary_screw"
   },
   {
     "id": "ast-na350-25-9004",
@@ -327,7 +359,8 @@
     "customerId": "cus-rhein",
     "site": "Plant 2, Stuttgart",
     "commissionedOn": "2025-08-10",
-    "runningHours": 6871
+    "runningHours": 6871,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-na200-25-8870",
@@ -337,7 +370,8 @@
     "customerId": "cus-rhein",
     "site": "Utility block, Stuttgart",
     "commissionedOn": "2025-10-18",
-    "runningHours": 4654
+    "runningHours": 4654,
+    "machineType": "reciprocating"
   },
   {
     "id": "ast-np80-25-6064",
@@ -347,7 +381,8 @@
     "customerId": "cus-rhein",
     "site": "Main compressor room, Stuttgart",
     "commissionedOn": "2025-01-03",
-    "runningHours": 5607
+    "runningHours": 5607,
+    "machineType": "centrifugal"
   },
   {
     "id": "ast-np40-20-5487",
@@ -357,6 +392,7 @@
     "customerId": "cus-rhein",
     "site": "Packaging hall, Stuttgart",
     "commissionedOn": "2020-09-19",
-    "runningHours": 28222
+    "runningHours": 28222,
+    "machineType": "centrifugal"
   }
 ]
