@@ -5,6 +5,7 @@ import { useState } from "react";
 import { ArrowRight, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { PrismArt } from "@/components/shared/prism-art";
 import { GAPS, STEPS, type FlowGap } from "./flow-data";
 
 type Selection = { kind: "step"; index: number } | { kind: "gap"; id: string };
@@ -75,8 +76,8 @@ export function FlowMap() {
 
   return (
     <div className="space-y-3">
-      <section aria-labelledby="flow-title" className="overflow-hidden rounded-[22px] bg-card">
-        <div className="flex flex-wrap items-center justify-between gap-3 px-5 pt-5 pb-4">
+      <section aria-labelledby="flow-title" className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-1">
           <h2 id="flow-title" className="text-base font-medium">Service flow · 6 steps</h2>
           <ul className="flex items-center gap-4 text-xs text-muted-foreground" aria-label="Legend">
             <li className="flex items-center gap-1.5"><span aria-hidden className="size-2.5 rounded-[3px] border border-risk-high/60" />Knowledge gap</li>
@@ -84,43 +85,50 @@ export function FlowMap() {
           </ul>
         </div>
 
-        <ol className="grid border-t sm:grid-cols-2 lg:grid-cols-6">
+        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
           {STEPS.map((s, i) => {
             const prevGap = i > 0 ? gapAfter(i - 1) : undefined;
             const active = sel.kind === "step" && sel.index === i;
             return (
-              <li key={s.id} className="relative border-border max-sm:[&:not(:first-child)]:border-t sm:max-lg:even:border-l sm:max-lg:[&:nth-child(n+3)]:border-t lg:[&:not(:first-child)]:border-l">
+              <li key={s.id} className="relative">
                 {prevGap ? (
                   <GapMarker gap={prevGap} selected={isGap(prevGap.id)} onSelect={() => setSel({ kind: "gap", id: prevGap.id })}
-                    className="absolute top-0 left-5 -translate-y-1/2 lg:top-[22px] lg:left-0 lg:-translate-x-1/2 lg:translate-y-0" />
+                    className="absolute -top-1.5 left-5 -translate-y-1/2 lg:top-[22px] lg:-left-1.5 lg:-translate-x-1/2 lg:translate-y-0" />
                 ) : null}
                 <button
                   type="button"
                   onClick={() => setSel({ kind: "step", index: i })}
                   aria-pressed={active}
                   className={cn(
-                    "relative flex h-full w-full cursor-pointer flex-col items-start gap-1 p-5 text-left transition-colors duration-200 ",
-                    active ? "bg-surface" : "hover:bg-surface/60",
-                    "focus-visible:bg-surface focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none focus-visible:ring-inset",
+                    "group/step relative isolate flex h-full min-h-[208px] w-full cursor-pointer flex-col items-start gap-1 overflow-hidden rounded-[22px] bg-card p-5 text-left transition-shadow duration-300",
+                    "hover:shadow-[0_8px_24px_-12px_rgb(16_16_16/0.18)] focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-none",
+                    active && "ring-1 ring-foreground/80",
                   )}
                 >
+                  <span aria-hidden className={cn(
+                    "absolute inset-0 -z-10 bg-[linear-gradient(180deg,#DCEBFF_0%,#F4F1EC_45%,#FCE3A6_100%)] transition-opacity duration-300 ease-out dark:bg-[linear-gradient(180deg,#2A2F3A_0%,#26262A_45%,#3A3220_100%)] motion-reduce:transition-none",
+                    active ? "opacity-100" : "opacity-0 group-hover/step:opacity-100 group-focus-visible/step:opacity-100",
+                  )} />
+                  <PrismArt className={cn(
+                    "pointer-events-none absolute -right-5 -bottom-6 -z-10 size-20 transition-[opacity,transform] duration-300 ease-out motion-reduce:transition-none",
+                    active ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0 group-hover/step:translate-y-0 group-hover/step:opacity-100",
+                  )} />
                   <span className="flex w-full items-center justify-between">
-                    <span className="font-mono text-xs text-muted-foreground tabular-nums">{pad(i + 1)}</span>
-                    <span className={cn("grid size-7 place-items-center rounded-md", s.highlight ? "bg-highlight text-highlight-foreground" : "text-muted-foreground")}>
+                    <span className="font-mono text-xs text-muted-foreground tabular-nums">Step {pad(i + 1)}</span>
+                    <span className={cn("grid size-7 place-items-center rounded-full", s.highlight ? "bg-highlight text-highlight-foreground" : "bg-surface text-muted-foreground group-hover/step:bg-card/70", active && !s.highlight && "bg-card/70")}>
                       <s.icon aria-hidden className="size-4" />
                     </span>
                   </span>
-                  <span className="mt-3 text-base font-medium tracking-tight">{s.title}</span>
+                  <span className="mt-3 text-[20px] leading-tight font-medium tracking-tight">{s.title}</span>
                   <span className="text-xs text-muted-foreground">{s.who}</span>
-                  <span className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.what}</span>
-                  {active ? <span aria-hidden className="absolute inset-x-0 top-0 h-0.5 bg-foreground" /> : null}
+                  <span className="mt-2 max-w-[22ch] text-sm leading-relaxed text-muted-foreground">{s.what}</span>
                 </button>
               </li>
             );
           })}
         </ol>
 
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 border-t px-5 py-3.5 text-sm">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-[22px] bg-card px-5 py-3.5 text-sm">
           <RotateCcw aria-hidden className="size-4 text-muted-foreground" />
           <span><span className="font-medium">Learn</span> should feed back into <span className="font-medium">Schedule</span>, closing the loop</span>
           <GapMarker gap={loop} selected={isGap(loop.id)} onSelect={() => setSel({ kind: "gap", id: loop.id })} />
