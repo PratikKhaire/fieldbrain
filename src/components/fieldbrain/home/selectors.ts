@@ -1,5 +1,5 @@
 import {
-  MONTHS, getAsset, getCustomer, getJob, upcomingJobs, filterReports, monthlyCounts, customerRiskRows, salesOpportunities, RISK_THRESHOLD,
+  MONTHS, componentPareto, getAsset, getCustomer, getJob, upcomingJobs, filterReports, monthlyCounts, customerRiskRows, salesOpportunities, RISK_THRESHOLD,
   type ClusterSummary, type Filters,
 } from "@/lib/data";
 import { formatMonth } from "@/lib/format";
@@ -85,4 +85,17 @@ export function nextJob(): NextJob | null {
   const model = asset?.model ?? "Service";
   const name = customer?.name ?? "Customer";
   return { id: job.id, href: `/jobs/${job.id}`, hour: h || 0, minute: m || 0, hhmm, customer: name, model, line: `${name} · ${model} ${job.type}` };
+}
+
+export interface ParetoBar { name: string; count: number; high: number; rest: number; cumulativePct: number; other: boolean }
+
+/** Top components by findings; the tail is grouped as "Other". */
+export function paretoBars(list: Finding[], n = 8): ParetoBar[] {
+  const rows = componentPareto(list);
+  const top = rows.slice(0, n).map((r) => ({ name: r.component, count: r.count, high: r.high, rest: r.count - r.high, cumulativePct: r.cumulativePct, other: false }));
+  const tail = rows.slice(n);
+  if (tail.length === 0) return top;
+  const count = tail.reduce((a, r) => a + r.count, 0);
+  const high = tail.reduce((a, r) => a + r.high, 0);
+  return [...top, { name: `Other (${tail.length})`, count, high, rest: count - high, cumulativePct: 100, other: true }];
 }

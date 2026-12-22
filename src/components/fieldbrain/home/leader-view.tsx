@@ -7,7 +7,7 @@ import { Gauge } from "@/components/shared/gauge";
 import { IconCircle, ProgressLine } from "@/components/shared/panel";
 import { RiskScorePill } from "@/components/shared/risk-score-pill";
 import { ActionDialog } from "@/components/shared/action-dialog";
-import { clusters, clusterSummaries, computeTrendPct, monthlyCounts, RISK_HIGH, RISK_THRESHOLD, type Filters } from "@/lib/data";
+import { clusters, clusterSummaries, customerRiskRows, computeTrendPct, monthlyCounts, RISK_HIGH, RISK_THRESHOLD, type Filters } from "@/lib/data";
 import type { Finding } from "@/types";
 import { formatNumber } from "@/lib/format";
 import { cn } from "@/lib/utils";
@@ -15,6 +15,7 @@ import { OverviewChart } from "./overview-chart";
 import { RBody, RHead, RRow, RTable, RTd, RTh } from "./responsive-table";
 import { Section } from "./section";
 import { CreditTable } from "./credit-table";
+import { RiskLeaderboard } from "./risk-leaderboard";
 import { atRiskRows, clusterStatus, overviewSeries, peakPoint, spans, topClusterShares } from "./selectors";
 
 export type SortKey = "trend" | "findings";
@@ -47,6 +48,7 @@ export function LeaderBento({ list, filters, focus, promo }: { list: Finding[]; 
   const status = clusterStatus(summaries);
   const shares = topClusterShares(summaries, total);
   const risk = atRiskRows(list).slice(0, 3);
+  const maxScore = customerRiskRows(list)[0]?.score || 1;
   const chartSummary = `Monthly findings and reports. ${peak ? `Peak month ${peak.label} with ${peak.findings} findings.` : "No findings."} ${series.map((p) => `${p.label}: ${p.findings} findings, ${p.reports} reports`).join("; ")}.`;
   return (
     <>
@@ -115,7 +117,7 @@ export function LeaderBento({ list, filters, focus, promo }: { list: Finding[]; 
                   </div>
                   <RiskScorePill score={r.score} breakdown={r.breakdown} />
                 </div>
-                <div className="mt-2"><ProgressLine value={r.score / 100} tone={r.score >= RISK_HIGH ? "risk" : r.score >= RISK_THRESHOLD ? "highlight" : "ok"} label={`${r.customer.name} risk score`} /></div>
+                <div className="mt-2"><ProgressLine value={r.score / maxScore} tone={r.score >= RISK_HIGH ? "risk" : r.score >= RISK_THRESHOLD ? "highlight" : "ok"} label={`${r.customer.name} risk score`} /></div>
               </li>
             ))}
           </ul>
@@ -125,13 +127,12 @@ export function LeaderBento({ list, filters, focus, promo }: { list: Finding[]; 
   );
 }
 
-/** Full tables of the leader view (below the bento): clusters with sort + Assign owner, customers at risk. */
+/** Full tables of the leader view (below the bento): clusters with sort + Assign owner, customer risk leaderboard. */
 export function LeaderTables({ list, focus, sort, dir, onSort }: { list: Finding[]; focus: string | null; sort: SortKey; dir: SortDir; onSort: (k: SortKey) => void }) {
   const rows = clusterSummaries(list).sort((a, b) => {
     const d = sort === "trend" ? a.trendPct - b.trendPct : a.findings.length - b.findings.length;
     return dir === "desc" ? -d : d;
   });
-  const risk = atRiskRows(list);
   return (
     <>
       <Section id="clusters-table" title="Top problem clusters" subtitle={`Recurring issues found across service reports (${clusters.length} clusters)`} focusKeys={["findings", "clusters"]} focus={focus} className="md:col-span-2 lg:col-span-4">
@@ -158,30 +159,7 @@ export function LeaderTables({ list, focus, sort, dir, onSort }: { list: Finding
           </RBody>
         </RTable>
       </Section>
-      <Section id="risk-table" title="Customers at risk" subtitle={`Risk score ${RISK_THRESHOLD} or higher`} focusKeys={["risk"]} focus={focus} className="md:col-span-2 lg:col-span-4">
-        {risk.length === 0 ? <p className="text-sm text-muted-foreground">No customers at risk for these filters.</p> : (
-          <RTable caption="Customers at risk">
-            <RHead>
-              <RTh>Customer</RTh><RTh>City</RTh><RTh>Risk</RTh><RTh>Top cluster</RTh><RTh>Assets affected</RTh><RTh>Owner</RTh><RTh><span className="sr-only">Action</span></RTh>
-            </RHead>
-            <RBody>
-              {risk.map((r) => (
-                <RRow key={r.customer.id}>
-                  <RTd label="Customer"><span className="font-medium">{r.customer.name}</span></RTd>
-                  <RTd label="City">{r.customer.city}</RTd>
-                  <RTd label="Risk"><RiskScorePill score={r.score} breakdown={r.breakdown} /></RTd>
-                  <RTd label="Top cluster">{r.topCluster ? <Link href={`/fieldbrain/clusters/${r.topCluster.id}`} className={linkCls}>{r.topCluster.name}</Link> : "—"}</RTd>
-                  <RTd label="Assets affected">{r.topCluster ? <Link href={`/fieldbrain/ask?cluster=${r.topCluster.id}`} className="tabular-nums hover:underline">{r.assetsAffected}</Link> : <span className="tabular-nums">{r.assetsAffected}</span>}</RTd>
-                  <RTd label="Owner">{r.customer.accountOwner}</RTd>
-                  <RTd label="Action">
-                    {r.topCluster ? <ActionDialog kind="sales_task" clusterId={r.topCluster.id} customerId={r.customer.id} title="Assign owner" className="rounded-full">Assign owner</ActionDialog> : "—"}
-                  </RTd>
-                </RRow>
-              ))}
-            </RBody>
-          </RTable>
-        )}
-      </Section>
+      <RiskLeaderboard list={list} focus={focus} />
       <CreditTable list={list} focus={focus} />
     </>
   );

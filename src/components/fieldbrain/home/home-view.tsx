@@ -17,10 +17,12 @@ import { useUrlState } from "@/lib/use-url-state";
 import { cn } from "@/lib/utils";
 import { AccountOwners } from "./account-owners";
 import { Emerging } from "./emerging";
-import { EngineeringView } from "./engineering-view";
+import { EngineeringInsights, EngineeringView } from "./engineering-view";
+import { FleetInsights } from "./fleet-insights";
 import { LeaderBento, LeaderTables, type SortDir, type SortKey } from "./leader-view";
 import { NextJobCountdown } from "./next-job";
 import { PromoCard } from "./promo-card";
+import { RiskLeaderboard } from "./risk-leaderboard";
 import { SalesView } from "./sales-view";
 import { accountOwners, nextJob } from "./selectors";
 import { TechnicianView } from "./technician-view";
@@ -120,6 +122,9 @@ export function HomeView() {
               <div className="flex min-w-0 flex-col md:col-span-2 lg:col-span-1"><NextJobCountdown job={job} /></div>
             ) : null}
           </div>
+          {role === "leader" ? <FleetInsights list={list} filters={filters} focus={focus} /> : null}
+          {role === "engineering" ? <EngineeringInsights list={list} focus={focus} /> : null}
+          {role === "sales" ? <div className={GRID}><RiskLeaderboard list={list} focus={focus} /></div> : null}
           <Emerging />
           {role === "leader" ? (
             <div className={GRID}><LeaderTables list={list} focus={focus} sort={sort} dir={dir} onSort={onSort} /></div>
